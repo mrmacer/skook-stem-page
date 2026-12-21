@@ -104,6 +104,7 @@
 
   function formatLocation(event) {
     if (!event.location) return "";
+    if (event.locationStatus === "tbd") return `${event.location} (specific location TBD)`;
     if (event.locationStatus === "tentative" && event.locationNote) {
       return `${event.location} (${event.locationNote}; tentative)`;
     }
@@ -132,16 +133,33 @@
       ...(event.opportunities || []).includes("judges") ? ["🤝 Judges needed"] : [],
       ...(event.audiences || []).map(audience => `🎓 ${audience}`)
     ].filter(Boolean);
+    const facts = (event.facts || []).map(fact => `<li><strong>${escapeHtml(fact.label)}:</strong> ${escapeHtml(fact.value)}</li>`).join("");
     const sessionBlocks = (event.sessionBlocks || []).map(block => `<li><strong>${escapeHtml(block.label)}:</strong> ${escapeHtml(block.startTime)}–${escapeHtml(block.endTime)}</li>`).join("");
     const actions = [];
+    if (event.flyerUrl) {
+      actions.push(`<a class="btn btn-secondary btn-sm" href="${escapeHtml(event.flyerUrl)}" target="_blank" rel="noopener noreferrer">View Flyer (PDF)</a>`);
+    }
     const registrationIsConfirmedOpen = event.registrationStatus === "confirmed-open";
-    if (allowRegistration && event.registrationUrl && registrationIsConfirmedOpen) actions.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(event.registrationUrl)}" target="_blank" rel="noopener noreferrer">Register</a>`);
+    if (allowRegistration && event.registrationUrl && registrationIsConfirmedOpen) {
+      actions.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(event.registrationUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(event.registrationLabel || "Register")}</a>`);
+    }
+    if (allowRegistration && event.interestUrl && event.interestStatus === "confirmed") {
+      actions.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(event.interestUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(event.interestLabel || "Express team interest")}</a>`);
+    }
     if (event.detailsUrl) actions.push(`<a class="btn btn-secondary btn-sm" href="${escapeHtml(event.detailsUrl)}">Details</a>`);
-    const registrationNote = allowRegistration && event.registrationStatus === "unverified"
-      ? '<p class="event-registration-note">Registration status has not been confirmed.</p>'
+    const registrationNote = allowRegistration && event.registrationNote
+      ? `<p class="event-registration-note">${escapeHtml(event.registrationNote)}</p>`
+      : allowRegistration && event.registrationStatus === "unverified"
+        ? '<p class="event-registration-note">Registration status has not been confirmed.</p>'
       : allowRegistration && event.registrationStatus === "closed"
         ? '<p class="event-registration-note">Registration is closed.</p>'
         : "";
+    const ppidReminder = event.ppidReminder
+      ? '<p class="event-registration-note">Have your PDE PPID available for professional development credit.</p>'
+      : "";
+    const judgeContact = event.judgeContact
+      ? `<p class="event-judge-contact">Volunteer judges: <a href="mailto:${escapeHtml(event.judgeContact)}">${escapeHtml(event.judgeContact)}</a></p>`
+      : "";
     return `<article class="event-card${featured ? " event-card-featured" : ""}" data-event-id="${escapeHtml(event.id)}">
       <div class="event-date-box" aria-label="${escapeHtml(formatDate(event))}">
         <div class="event-date-month" aria-hidden="true">${escapeHtml(box.month)}</div>
@@ -151,9 +169,12 @@
         <div class="event-category">${escapeHtml(event.category)}</div>
         <h3 class="event-title">${escapeHtml(event.title)}</h3>
         <p class="event-meta"><span class="sr-only">Date: </span>${escapeHtml(formatDate(event))}${meta.length ? ` <span aria-hidden="true">·</span> ${meta.map(escapeHtml).join(" <span aria-hidden=\"true\">·</span> ")}` : ""}</p>
+        ${facts ? `<ul class="event-facts" aria-label="Event details">${facts}</ul>` : ""}
         ${sessionBlocks ? `<ul class="event-session-blocks" aria-label="Session times">${sessionBlocks}</ul>` : ""}
         ${event.description ? `<p class="event-description">${escapeHtml(event.description)}</p>` : ""}
         ${registrationNote}
+        ${ppidReminder}
+        ${judgeContact}
         ${actions.length ? `<div class="event-card-actions">${actions.join("")}</div>` : ""}
       </div>
     </article>`;

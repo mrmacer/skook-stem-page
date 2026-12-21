@@ -10,6 +10,7 @@
   white-space: nowrap;
   border: 0;
 }
+
 .event-list {
   display: grid;
   gap: 18px;
@@ -73,6 +74,19 @@
   line-height: 1.5;
 }
 
+.event-facts {
+  display: grid;
+  gap: 4px;
+  margin: 10px 0 0;
+  color: var(--gray-600);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.event-facts strong {
+  color: var(--gray-700);
+}
+
 .event-audience {
   color: var(--gray-500);
 }
@@ -85,6 +99,13 @@
 }
 
 .event-registration-note {
+  margin: 10px 0 0;
+  color: var(--gray-600);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.event-judge-contact {
   margin: 10px 0 0;
   color: var(--gray-600);
   font-size: 0.8125rem;

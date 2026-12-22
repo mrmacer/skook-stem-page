@@ -1,0 +1,7 @@
+docs/
+scripts/
+.github/
+.codex/
+.vercel/
+**/__pycache__/
+*.pyc

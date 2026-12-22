@@ -1,6 +1,6 @@
 # STATS — STEM@Skook29 EdTech & AI Resource Library
 
-Generated 2026-12-21 by build_dataset.py. Do not hand-edit.
+Generated 2026-12-22 by build_dataset.py. Do not hand-edit.
 
 **Total records: 82**  |  **Collections: 17**  |  **Excluded (documented): 9**
 

@@ -25,7 +25,7 @@ import subprocess
 import sys
 from collections import Counter
 
-TODAY = "2026-12-21"
+TODAY = "2026-12-22"
 DEFAULT_VERIFIED_DATE = "2026-07-24"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dist")
 BROWSER_OUT = os.path.abspath(os.path.join(OUT, "..", "..", "..", "js", "ai-edtech-library"))
@@ -90,6 +90,10 @@ def R(id, title, organization, url, recordClass, description, categories, audien
             DEFAULT_VERIFIED_DATE if verificationMethod == "live-check" else "pending-first-verification"),
         "verificationMethod": verificationMethod,
         "confidence": confidence,
+        "usefulnessRating": kw.pop("usefulnessRating", None),
+        "usefulnessRationale": kw.pop("usefulnessRationale", None),
+        "usefulnessAudience": kw.pop("usefulnessAudience", None),
+        "usefulnessReviewedAt": kw.pop("usefulnessReviewedAt", None),
         "curatorNote": kw.pop("curatorNote", ""),
         "relatedResources": kw.pop("relatedResources", []),
     }
@@ -1481,6 +1485,139 @@ R("res-rel-ai-planning-protocols-2026", "AI Planning Protocols for District Lead
 ]
 
 # =====================================================================
+# OWNER-APPROVED USEFULNESS RATINGS — 2026-12-22 REVIEW BATCH
+#
+# Keep this small approval batch in the canonical maintenance source. The
+# generated JSON, CSV, and browser JavaScript are regenerated below; none of
+# those derived files should be edited independently.
+# =====================================================================
+
+APPROVED_USEFULNESS = {
+    "fw-pde-implementing-ai": {
+        "rating": 5,
+        "audience": "PA district and building administrators, technology and curriculum leaders",
+        "rationale": "A strong first working document for a Pennsylvania district because it turns AI adoption into concrete questions about vendor terms, data control, accessibility, policy, professional learning, and human review. It is immediately useful for framing a leadership meeting or procurement conversation.",
+    },
+    "cur-commonsense-ai": {
+        "rating": 5,
+        "audience": "Middle and high school teachers and instructional coaches",
+        "rationale": "Free, short, classroom-ready lessons address how AI works, bias, deepfakes, and responsible use with little preparation. They are close to a Monday-morning classroom resource, although local teachers should still check grade fit and sequence.",
+    },
+    "dc-cor": {
+        "rating": 5,
+        "audience": "Middle and high school teachers and instructional coaches",
+        "rationale": "Free lessons and assessments built around lateral reading give teachers a concrete, repeatable way to help students evaluate sources and synthetic or misleading media. It is exceptionally actionable for information evaluation, while remaining narrower than a complete AI-literacy curriculum.",
+    },
+    "ct-teachable-machine": {
+        "rating": 5,
+        "audience": "Teachers and students exploring machine learning through a bounded project",
+        "rationale": "Browser-based image, sound, and pose training makes an abstract machine-learning concept immediately tangible in a short, hands-on activity without requiring an account. Camera and microphone permissions, dataset bias, and device policy still need explicit classroom handling.",
+    },
+    "fw-teachai-toolkit": {
+        "rating": 4,
+        "audience": "District administrators, curriculum leaders, coaches, and boards",
+        "rationale": "The toolkit provides adaptable sample language, communication templates, and policy considerations, shortening the path from a blank page to a reviewable district draft. It requires local legal, stakeholder, and implementation review and is not a finished policy.",
+    },
+    "fw-ai4k12": {
+        "rating": 4,
+        "audience": "Teachers, curriculum directors, and instructional coaches",
+        "rationale": "The Five Big Ideas and grade-band progression charts give educators a usable spine for deciding what AI literacy means across grades and for mapping lessons to concepts. It is a framework and resource directory, not a complete curriculum or turnkey sequence.",
+    },
+    "fw-digitalpromise-ai-literacy": {
+        "rating": 4,
+        "audience": "Curriculum directors, coaches, and teachers",
+        "rationale": "Digital Promise's current AI and emerging-technology work gives educators and systems leaders a practical way to organize AI-literacy conversations, research, and district use cases without reducing the work to tool training. Local alignment and current-page verification remain necessary.",
+    },
+    "cur-codeorg-ai": {
+        "rating": 4,
+        "audience": "Elementary through high-school teachers and computer-science leads",
+        "rationale": "Structured curriculum and teacher-managed platform support a multi-grade progression from how AI works to ethics and hands-on activity, especially where a district already uses Code.org. Student accounts, platform setup, and the multi-week scope require local implementation and privacy review.",
+    },
+    "cur-experience-ai": {
+        "rating": 4,
+        "audience": "Middle and high school teachers and instructional coaches",
+        "rationale": "Free lessons, plans, slides, worksheets, videos, and educator training supply a technically grounded path for teaching machine-learning concepts without student accounts. The technical focus may need adaptation for younger learners, non-CS classes, or local standards.",
+    },
+    "dc-commonsense-digcit": {
+        "rating": 4,
+        "audience": "K–12 teachers and instructional coaches",
+        "rationale": "The free grade-banded curriculum provides a broad foundation for privacy, communication, media balance, digital footprints, and online behavior that should precede tool-specific AI instruction. It is not an AI-specific scope and sequence, so teachers must select relevant lessons.",
+    },
+    "tool-magicschool": {
+        "rating": 4,
+        "audience": "Teachers, coaches, and districts piloting teacher-facing AI",
+        "rationale": "A broad set of teacher workflows can reduce preparation time and support differentiation when an educator keeps review and judgment in the loop. Outputs need accuracy and bias review, and privacy terms, free limits, and district requirements can change.",
+    },
+    "tool-schoolai": {
+        "rating": 4,
+        "audience": "Teachers and districts piloting monitored AI spaces",
+        "rationale": "Teacher-created Spaces and monitoring controls offer a practical route for structured, teacher-mediated AI activity rather than unbounded student tool use. Chat quality depends on teacher design, and current compliance documentation and learning-outcome evidence need district review.",
+    },
+    "tool-brisk": {
+        "rating": 4,
+        "audience": "Teachers using browser-based planning and feedback tools",
+        "rationale": "Its extension-based workflow makes common planning, feedback, and differentiation tasks available where educators already work, which is a clear low-friction pilot advantage. Extension permissions, generated-output quality, detector limitations, and free-plan changes require review.",
+    },
+    "tool-chatgpt-teachers": {
+        "rating": 4,
+        "audience": "Individual teachers and instructional coaches",
+        "rationale": "A teacher-facing workspace can support planning, drafting, and adaptation without positioning students as direct users, making it useful for bounded teacher workflows. Eligibility, pricing, data handling, and district approval require current confirmation; it is not a student platform.",
+    },
+    "tool-claude-teachers": {
+        "rating": 4,
+        "audience": "Individual teachers and school or district teams evaluating teacher-facing AI",
+        "rationale": "Verified educators have concrete workflows for lesson planning, differentiation, standards-connected drafting, and teacher-only preparation, while schools can evaluate a separate school or district offering. The evidence is provider documentation and early feedback rather than independent classroom-outcome evidence.",
+    },
+    "tool-notebooklm": {
+        "rating": 4,
+        "audience": "Teachers and approved district users working from bounded source sets",
+        "rationale": "Source-grounded notebooks can help a teacher synthesize a selected packet of documents and prepare questions or summaries without relying on an open-ended knowledge base. Outputs can flatten nuance, and Workspace service settings and district controls must be checked before sensitive use.",
+    },
+    "acc-cast-udl": {
+        "rating": 4,
+        "audience": "Teachers, coaches, and curriculum leaders",
+        "rationale": "The UDL Guidelines 3.0 framework gives educators a reusable planning lens for reducing barriers and designing multiple ways to engage, represent learning, and demonstrate understanding. It is a planning framework, not a lesson bank; impact depends on deliberate local application.",
+    },
+    "acc-immersive-reader": {
+        "rating": 4,
+        "audience": "Teachers supporting reading access and multilingual learners",
+        "rationale": "A reading-access layer with familiar tools can be applied directly to classroom text to support decoding, focus, and language access. Availability and feature behavior depend on the host product, and it should complement rather than replace broader accessibility design.",
+    },
+    "int-aias": {
+        "rating": 4,
+        "audience": "Teachers and curriculum leaders designing transparent AI-use expectations",
+        "rationale": "The five-level scale, downloadable templates, worked example, and implementation guide give educators an immediately usable way to declare permitted AI use and align assessment criteria to what students must demonstrate. It is a transparency framework, not a complete assessment system, and adoption claims are publisher-reported.",
+    },
+    "ct-scratch": {
+        "rating": 4,
+        "audience": "Elementary through high-school teachers and students building creative-computing projects",
+        "rationale": "Scratch provides a familiar creative environment for iterative construction and expression, and it can serve as a foundation for AI-creation projects through extensions and companion tools. Account and child-privacy choices require district review, and AI-specific learning requires a carefully designed project.",
+    },
+    "acc-pattan": {
+        "rating": 3,
+        "audience": "Pennsylvania special-education teachers, coaches, and administrators",
+        "rationale": "PaTTAN is valuable as a Pennsylvania professional-learning and technical-assistance network for special education, assistive technology, and implementation guidance. Its usefulness is need-dependent, and finding the right current training or resource may require navigation rather than a single ready-made lesson.",
+    },
+    "int-mla-cccc": {
+        "rating": 3,
+        "audience": "Secondary and higher-education writing teachers and curriculum leaders",
+        "rationale": "The joint task force offers a useful discussion and policy starting point for writing assignments, authorship, and responsible AI use where teachers need language and assessment guidance rather than a tool. It is not a turnkey sequence and is more directly relevant to writing instruction than to elementary or technical courses.",
+    },
+    "priv-commonsense-privacy": {
+        "rating": 3,
+        "audience": "Technology directors, privacy officers, district leaders, and teachers",
+        "rationale": "Independent product evaluations provide a practical first screen for data collection, sharing, advertising, and safety before a tool pilot. This is a procurement and triage resource, not a classroom activity; coverage and evaluation dates vary by product.",
+    },
+}
+
+for resource in RECORDS:
+    approved = APPROVED_USEFULNESS.get(resource["id"])
+    if approved:
+        resource["usefulnessRating"] = approved["rating"]
+        resource["usefulnessRationale"] = approved["rationale"]
+        resource["usefulnessAudience"] = approved["audience"]
+        resource["usefulnessReviewedAt"] = "2026-12-22"
+
 # FEATURED COLLECTIONS
 # =====================================================================
 
@@ -1621,6 +1758,14 @@ def validate():
             if set(recs) - allowed_shared:
                 errors.append(f"Unexpected duplicate URL {u}: {recs}")
     for r in RECORDS:
+        rating = r.get("usefulnessRating")
+        if rating is not None:
+            if isinstance(rating, bool) or not isinstance(rating, int) or not 1 <= rating <= 5:
+                errors.append(f"{r['id']}: usefulnessRating must be an integer from 1 to 5 or null")
+            if not r.get("usefulnessRationale"):
+                errors.append(f"{r['id']}: rated resource requires usefulnessRationale")
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(r.get("usefulnessReviewedAt", ""))):
+                errors.append(f"{r['id']}: rated resource requires usefulnessReviewedAt as YYYY-MM-DD")
         for f in REQUIRED_FIELDS:
             if r.get(f) in (None, "", []):
                 errors.append(f"{r['id']}: missing required field '{f}'")

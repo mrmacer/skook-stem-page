@@ -87,13 +87,38 @@
   function usefulnessMarkup(resource) {
     const label = "Practical Usefulness";
     if (!resource.usefulnessRating) return "";
+    const detailsId = `usefulness-details-${resource.id}`;
     const stars = Array.from({ length: 5 }, (_, index) => `<span class="usefulness-star ${index < resource.usefulnessRating ? "filled" : "empty"}" aria-hidden="true">${index < resource.usefulnessRating ? "★" : "☆"}</span>`).join("");
-    return `<div class="usefulness-rating" aria-label="${label}: ${resource.usefulnessRating} out of 5. Curator assessment. Why it's useful: ${escapeHtml(resource.usefulnessRationale)}. Best for: ${escapeHtml(resource.usefulnessAudience)}">
-      <div class="usefulness-heading"><strong>${label}</strong><span class="usefulness-clarifier">· Curator Assessment</span></div>
-      <div class="usefulness-score"><span class="usefulness-stars">${stars}</span><strong>${resource.usefulnessRating}/5</strong><span class="sr-only">${resource.usefulnessRating} out of 5 stars</span></div>
-      <p class="usefulness-rationale"><strong>Why it's useful:</strong> ${escapeHtml(resource.usefulnessRationale)}</p>
-      ${resource.usefulnessAudience ? `<p class="usefulness-audience"><strong>Best for:</strong> ${escapeHtml(resource.usefulnessAudience)}</p>` : ""}
+    const title = escapeHtml(resource.title);
+    const rating = escapeHtml(resource.usefulnessRating);
+    return `<div class="usefulness-rating">
+      <button type="button" class="usefulness-toggle" aria-expanded="false" aria-controls="${detailsId}" aria-label="Show why ${title} received ${rating} out of 5 stars" data-resource-title="${title}" data-rating="${rating}">
+        <span class="usefulness-stars" aria-hidden="true">${stars}</span>
+        <span class="usefulness-score">${rating}/5</span>
+        <span class="usefulness-chevron" aria-hidden="true">⌄</span>
+      </button>
+      <div id="${detailsId}" class="usefulness-details" hidden>
+        <div class="usefulness-heading"><strong>${label}</strong><span class="usefulness-clarifier">· Curator Assessment</span></div>
+        <p class="usefulness-rationale"><strong>Why it's useful:</strong> ${escapeHtml(resource.usefulnessRationale)}</p>
+        ${resource.usefulnessAudience ? `<p class="usefulness-audience"><strong>Best for:</strong> ${escapeHtml(resource.usefulnessAudience)}</p>` : ""}
+        <p class="usefulness-note">An editorial assessment of usefulness, not a community rating or evidence of effectiveness.</p>
+      </div>
     </div>`;
+  }
+
+  function bindUsefulnessControls() {
+    document.querySelectorAll(".usefulness-toggle").forEach((button) => {
+      button.addEventListener("click", () => {
+        const panel = byId(button.getAttribute("aria-controls"));
+        if (!panel) return;
+        const expanded = button.getAttribute("aria-expanded") === "true";
+        const nextExpanded = !expanded;
+        panel.hidden = !nextExpanded;
+        button.setAttribute("aria-expanded", String(nextExpanded));
+        const action = nextExpanded ? "Hide" : "Show";
+        button.setAttribute("aria-label", `${action} why ${button.dataset.resourceTitle} received ${button.dataset.rating} out of 5 stars`);
+      });
+    });
   }
 
   function initializeStats() {
@@ -260,6 +285,7 @@
     byId("emptyResults").hidden = results.length !== 0;
     byId("resultCount").textContent = `Showing ${results.length} of ${steelsResources.length} resources`;
     renderActiveFilters();
+    bindUsefulnessControls();
     document.querySelectorAll(".related-button").forEach((button) => button.addEventListener("click", () => showRelatedResource(button.dataset.relatedId)));
   }
 

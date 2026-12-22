@@ -54,7 +54,11 @@ const steelsResources = [
       "steels-foundation-boxes",
       "steels-assessment-toolkit",
       "pde-science-standards-page"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "steels-foundation-boxes",
@@ -99,7 +103,11 @@ const steelsResources = [
     "relatedResources": [
       "sas-steels-hub",
       "nap-framework"
-    ]
+    ],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The Foundation Boxes unpack a standard’s practices, core ideas, crosscutting concepts, and context so teachers can see what a three-dimensional expectation is asking for.",
+    "usefulnessAudience": "Teachers and coaches who are new to a STEELS standard",
+    "usefulnessReviewedAt": "2026-12-21"
   },
   {
     "id": "steels-curriculum-frameworks",
@@ -142,7 +150,11 @@ const steelsResources = [
     "notes": "Access via STEELS Hub navigation. Pair with district scope-and-sequence work.",
     "relatedResources": [
       "sas-steels-hub"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "steels-assessment-toolkit",
@@ -189,7 +201,11 @@ const steelsResources = [
     "relatedResources": [
       "sas-steels-hub",
       "snap-assessments"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "steels-safety-guide",
@@ -229,7 +245,11 @@ const steelsResources = [
     "notes": "Access via STEELS Hub. Administrators: this is your walkthrough/liability companion for hands-on science.",
     "relatedResources": [
       "sas-steels-hub"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "pde-science-standards-page",
@@ -268,7 +288,11 @@ const steelsResources = [
     "notes": "The citable source for board presentations and compliance questions. Verified via direct search.",
     "relatedResources": [
       "sas-steels-hub"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "pdesas-portal",
@@ -315,7 +339,11 @@ const steelsResources = [
     "notes": "Free account optional for saving materials. The standards-code browser behind future search-by-standard features.",
     "relatedResources": [
       "sas-steels-hub"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "pa-gateway-to-green",
@@ -357,7 +385,11 @@ const steelsResources = [
     "relatedResources": [
       "dcnr-watershed-education",
       "stroud-education-curricula"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "dcnr-watershed-education",
@@ -409,7 +441,11 @@ const steelsResources = [
       "stroud-education-curricula",
       "pfbc-education-portal",
       "pa-gateway-to-green"
-    ]
+    ],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The program combines watershed curriculum, field investigation, equipment, and an educator workshop pathway for sustained environmental learning.",
+    "usefulnessAudience": "Pennsylvania middle- and high-school educators planning watershed learning",
+    "usefulnessReviewedAt": "2026-12-21"
   },
   {
     "id": "dcnr-educator-pd",
@@ -452,7 +488,11 @@ const steelsResources = [
     "relatedResources": [
       "dcnr-watershed-education",
       "project-learning-tree"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "pa-envirothon",
@@ -502,7 +542,11 @@ const steelsResources = [
     "relatedResources": [
       "schuylkill-conservation-district",
       "dcnr-watershed-education"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "pfbc-education-portal",
@@ -548,7 +592,11 @@ const steelsResources = [
     "relatedResources": [
       "dcnr-watershed-education",
       "macroinvertebrates-org"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "schuylkill-conservation-district",
@@ -593,7 +641,11 @@ const steelsResources = [
       "pa-envirothon",
       "stroud-education-curricula",
       "hawk-mountain"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "stroud-education-curricula",
@@ -652,7 +704,11 @@ const steelsResources = [
       "stroud-wikiwatershed",
       "dcnr-watershed-education",
       "macroinvertebrates-org"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "stroud-wikiwatershed",
@@ -707,7 +763,11 @@ const steelsResources = [
       "stroud-education-curricula",
       "codap",
       "usgs-water-science-school"
-    ]
+    ],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Model My Watershed and related tools let students analyze real geospatial, runoff, monitoring, and stream-health data in investigations with a clear environmental context.",
+    "usefulnessAudience": "Middle- and high-school teachers planning data-rich watershed investigations",
+    "usefulnessReviewedAt": "2026-12-21"
   },
   {
     "id": "da-vinci-steels-pd",
@@ -752,7 +812,11 @@ const steelsResources = [
     "relatedResources": [
       "sas-steels-hub",
       "ambitious-science-teaching"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "hawk-mountain",
@@ -799,7 +863,11 @@ const steelsResources = [
     "relatedResources": [
       "schuylkill-conservation-district",
       "pa-envirothon"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "nasa-learning-resources",
@@ -846,7 +914,11 @@ const steelsResources = [
     "relatedResources": [
       "noaa-education",
       "usgs-water-science-school"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "noaa-data-in-classroom",
@@ -893,7 +965,11 @@ const steelsResources = [
     "relatedResources": [
       "noaa-education",
       "codap"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "noaa-education",
@@ -935,7 +1011,11 @@ const steelsResources = [
     "relatedResources": [
       "noaa-data-in-classroom",
       "nasa-learning-resources"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "usgs-water-science-school",
@@ -983,7 +1063,11 @@ const steelsResources = [
     "relatedResources": [
       "stroud-wikiwatershed",
       "noaa-education"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "epa-students-educators",
@@ -1024,7 +1108,11 @@ const steelsResources = [
     "relatedResources": [
       "noaa-education",
       "pa-gateway-to-green"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "smithsonian-makerspaces",
@@ -1068,7 +1156,11 @@ const steelsResources = [
     "relatedResources": [
       "teachengineering",
       "exploratorium-tinkering"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "globe-program",
@@ -1115,7 +1207,11 @@ const steelsResources = [
     "relatedResources": [
       "stroud-wikiwatershed",
       "noaa-data-in-classroom"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "nextgenscience-org",
@@ -1156,7 +1252,11 @@ const steelsResources = [
       "ngss-quality-examples",
       "sas-steels-hub",
       "nap-framework"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "ngss-quality-examples",
@@ -1198,7 +1298,11 @@ const steelsResources = [
     "relatedResources": [
       "nextgenscience-org",
       "openscied"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "stem-teaching-tools",
@@ -1242,7 +1346,11 @@ const steelsResources = [
     "relatedResources": [
       "ambitious-science-teaching",
       "wonder-of-science"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "openscied",
@@ -1296,7 +1404,11 @@ const steelsResources = [
       "ngss-storylines",
       "ngss-quality-examples",
       "stem-teaching-tools"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "wonder-of-science",
@@ -1345,7 +1457,11 @@ const steelsResources = [
     "relatedResources": [
       "stem-teaching-tools",
       "snap-assessments"
-    ]
+    ],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Its standard-organized phenomena, inquiry resources, and CER tools give teachers a fast way to connect an observable event to student reasoning.",
+    "usefulnessAudience": "K–12 teachers planning phenomena and sensemaking",
+    "usefulnessReviewedAt": "2026-12-21"
   },
   {
     "id": "ambitious-science-teaching",
@@ -1387,7 +1503,11 @@ const steelsResources = [
     "relatedResources": [
       "stem-teaching-tools",
       "da-vinci-steels-pd"
-    ]
+    ],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Its four practice sets—planning, eliciting, supporting, and pressing—give a usable structure for making student ideas and changing explanations visible.",
+    "usefulnessAudience": "K–12 teachers, teacher educators, and professional-learning teams",
+    "usefulnessReviewedAt": "2026-12-21"
   },
   {
     "id": "nap-framework",
@@ -1429,7 +1549,11 @@ const steelsResources = [
     "relatedResources": [
       "steels-foundation-boxes",
       "nextgenscience-org"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "snap-assessments",
@@ -1475,7 +1599,11 @@ const steelsResources = [
     "relatedResources": [
       "steels-assessment-toolkit",
       "wonder-of-science"
-    ]
+    ],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "SNAP offers short and instructionally embedded performance assessments with rubrics that help teams practice collecting evidence of integrated dimensions.",
+    "usefulnessAudience": "Assessment teams, instructional coaches, and teachers building three-dimensional assessments",
+    "usefulnessReviewedAt": "2026-12-21"
   },
   {
     "id": "phet",
@@ -1528,7 +1656,11 @@ const steelsResources = [
     "relatedResources": [
       "concord-consortium",
       "codap"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "concord-consortium",
@@ -1572,7 +1704,11 @@ const steelsResources = [
       "codap",
       "phet",
       "stroud-education-curricula"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "codap",
@@ -1622,7 +1758,11 @@ const steelsResources = [
       "concord-consortium",
       "stroud-wikiwatershed",
       "noaa-data-in-classroom"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "teachengineering",
@@ -1674,7 +1814,11 @@ const steelsResources = [
       "smithsonian-makerspaces",
       "exploratorium-tinkering",
       "pblworks"
-    ]
+    ],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Its searchable library supports a practical path from grade, topic, or standard to activities with materials, procedures, and engineering-design context.",
+    "usefulnessAudience": "K–12 teachers looking for adaptable engineering activities",
+    "usefulnessReviewedAt": "2026-12-21"
   },
   {
     "id": "nsta",
@@ -1717,7 +1861,11 @@ const steelsResources = [
     "relatedResources": [
       "stem-teaching-tools",
       "ambitious-science-teaching"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "pblworks",
@@ -1759,7 +1907,11 @@ const steelsResources = [
     "relatedResources": [
       "teachengineering",
       "ngss-storylines"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "project-learning-tree",
@@ -1800,7 +1952,11 @@ const steelsResources = [
     "relatedResources": [
       "dcnr-educator-pd",
       "schuylkill-conservation-district"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "exploratorium-tinkering",
@@ -1841,7 +1997,11 @@ const steelsResources = [
     "relatedResources": [
       "smithsonian-makerspaces",
       "teachengineering"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "pbs-learningmedia",
@@ -1886,7 +2046,11 @@ const steelsResources = [
     "relatedResources": [
       "wonder-of-science",
       "hhmi-biointeractive"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "mystery-science",
@@ -1927,7 +2091,11 @@ const steelsResources = [
     "relatedResources": [
       "wonder-of-science",
       "openscied"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "hhmi-biointeractive",
@@ -1973,7 +2141,11 @@ const steelsResources = [
     "relatedResources": [
       "snap-assessments",
       "pbs-learningmedia"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "ngss-storylines",
@@ -2017,7 +2189,11 @@ const steelsResources = [
     "relatedResources": [
       "openscied",
       "wonder-of-science"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "macroinvertebrates-org",
@@ -2063,7 +2239,11 @@ const steelsResources = [
       "stroud-education-curricula",
       "pfbc-education-portal",
       "pa-envirothon"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "code-org",
@@ -2107,7 +2287,11 @@ const steelsResources = [
       "cs-unplugged",
       "scratch",
       "csta-standards"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "cs-unplugged",
@@ -2147,7 +2331,11 @@ const steelsResources = [
     "relatedResources": [
       "code-org",
       "scratch"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "scratch",
@@ -2189,7 +2377,11 @@ const steelsResources = [
       "code-org",
       "cs-unplugged",
       "phet"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "csta-standards",
@@ -2231,7 +2423,11 @@ const steelsResources = [
     "relatedResources": [
       "code-org",
       "pdesas-portal"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "steels-vocabulary-appendix",
@@ -2278,7 +2474,11 @@ const steelsResources = [
     "relatedResources": [
       "sas-steels-hub",
       "steels-curriculum-frameworks"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "steels-content-progressions-ccc",
@@ -2318,7 +2518,11 @@ const steelsResources = [
     "relatedResources": [
       "sas-steels-hub",
       "steels-curriculum-frameworks"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "steels-content-progressions-sep",
@@ -2359,7 +2563,11 @@ const steelsResources = [
     "relatedResources": [
       "sas-steels-hub",
       "steels-curriculum-frameworks"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "steels-classroom-implementation-descriptors",
@@ -2408,7 +2616,11 @@ const steelsResources = [
       "steels-implementation-descriptors-guidance",
       "steels-coaching-tool",
       "sas-steels-hub"
-    ]
+    ],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The descriptors provide shared teacher-and-student language for recognizing phenomenon-driven, multidimensional, and student-centered STEELS practice.",
+    "usefulnessAudience": "Instructional coaches, school leaders, and teacher teams",
+    "usefulnessReviewedAt": "2026-12-21"
   },
   {
     "id": "steels-implementation-descriptors-guidance",
@@ -2450,7 +2662,11 @@ const steelsResources = [
     "relatedResources": [
       "steels-classroom-implementation-descriptors",
       "steels-coaching-tool-guidance"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "steels-coaching-tool",
@@ -2493,7 +2709,11 @@ const steelsResources = [
     "relatedResources": [
       "steels-coaching-tool-guidance",
       "steels-classroom-implementation-descriptors"
-    ]
+    ],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Its pre-observation, observation, and post-observation cycle gives coaches a concrete structure for evidence-based, non-evaluative reflection on STEELS instruction.",
+    "usefulnessAudience": "Instructional coaches, school leaders, and teacher leaders",
+    "usefulnessReviewedAt": "2026-12-21"
   },
   {
     "id": "steels-coaching-tool-guidance",
@@ -2535,7 +2755,11 @@ const steelsResources = [
     "relatedResources": [
       "steels-coaching-tool",
       "steels-classroom-implementation-descriptors"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   }
 ];
 

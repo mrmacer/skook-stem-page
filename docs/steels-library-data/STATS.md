@@ -2,7 +2,7 @@
 
 Generated: 2026-12-21
 
-**Total resources: 56**  |  PA-specific: 24  |  Featured: 20  |  Collections: 20
+**Total resources: 56**  |  PA-specific: 24  |  Featured: 20  |  Collections: 20  |  Usefulness ratings: 9
 
 ## By Grade Band
 - K-2: 41

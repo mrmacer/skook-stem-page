@@ -38,7 +38,6 @@
   const FEATURED_COLLECTION_IDS = ["new-to-steels", "ready-monday-morning", "environmental-literacy", "engineering", "assessment", "schuylkill-county"];
   const TRAINING_IDS = ["dcnr-watershed-education", "dcnr-educator-pd", "project-learning-tree", "da-vinci-steels-pd"];
   const NOAA_WARNING = "Some modules may be temporarily unavailable following a site migration. Check availability before assigning.";
-
   const state = {
     query: "", collection: null, grades: new Set(), domains: new Set(),
     types: new Set(), access: new Set(), paOnly: false
@@ -83,6 +82,18 @@
     if (!value) return "Not recorded";
     const date = new Date(`${value}T12:00:00`);
     return Number.isNaN(date.getTime()) ? value : new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric" }).format(date);
+  }
+
+  function usefulnessMarkup(resource) {
+    const label = "Practical Usefulness";
+    if (!resource.usefulnessRating) return "";
+    const stars = Array.from({ length: 5 }, (_, index) => `<span class="usefulness-star ${index < resource.usefulnessRating ? "filled" : "empty"}" aria-hidden="true">${index < resource.usefulnessRating ? "★" : "☆"}</span>`).join("");
+    return `<div class="usefulness-rating" aria-label="${label}: ${resource.usefulnessRating} out of 5. Curator assessment. Why it's useful: ${escapeHtml(resource.usefulnessRationale)}. Best for: ${escapeHtml(resource.usefulnessAudience)}">
+      <div class="usefulness-heading"><strong>${label}</strong><span class="usefulness-clarifier">· Curator Assessment</span></div>
+      <div class="usefulness-score"><span class="usefulness-stars">${stars}</span><strong>${resource.usefulnessRating}/5</strong><span class="sr-only">${resource.usefulnessRating} out of 5 stars</span></div>
+      <p class="usefulness-rationale"><strong>Why it's useful:</strong> ${escapeHtml(resource.usefulnessRationale)}</p>
+      ${resource.usefulnessAudience ? `<p class="usefulness-audience"><strong>Best for:</strong> ${escapeHtml(resource.usefulnessAudience)}</p>` : ""}
+    </div>`;
   }
 
   function initializeStats() {
@@ -227,6 +238,7 @@
       <h3>${escapeHtml(resource.title)}</h3>
       <p class="resource-publisher">${escapeHtml(resource.publisher)}</p>
       <p class="resource-description">${escapeHtml(resource.description)}</p>
+      ${usefulnessMarkup(resource)}
       <div class="metadata-block">
         <p><strong>Grades:</strong> ${asArray(resource.gradeBands).map((value) => escapeHtml(value.replace("-", "–"))).join(", ")}</p>
         <p><strong>Domains:</strong> ${asArray(resource.steelsDomains).map((value) => escapeHtml(DOMAIN_LABELS[value] || value)).join(", ")}</p>

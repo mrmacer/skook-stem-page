@@ -16,7 +16,8 @@ def R(id, title, description, publisher, url, gradeBands, steelsDomains,
       disciplinaryCoreIdeas=None, sciencePractices=None, crosscuttingConcepts=None,
       keywords=None, recommendedPathways=None, estimatedTime="Varies",
       confidence="High", notes="", relatedResources=None, reviewDate=None,
-      workshop=None):
+      workshop=None, usefulnessRating=None, usefulnessRationale=None,
+      usefulnessAudience=None, usefulnessReviewedAt=None):
     return {
         "id": id, "title": title, "description": description,
         "publisher": publisher, "url": url,
@@ -30,6 +31,10 @@ def R(id, title, description, publisher, url, gradeBands, steelsDomains,
         "estimatedTime": estimatedTime, "reviewDate": reviewDate or DEFAULT_REVIEW_DATE,
         "confidence": confidence, "notes": notes,
         "relatedResources": relatedResources or [],
+        "usefulnessRating": usefulnessRating,
+        "usefulnessRationale": usefulnessRationale,
+        "usefulnessAudience": usefulnessAudience,
+        "usefulnessReviewedAt": usefulnessReviewedAt,
         **({"workshop": workshop} if workshop else {})
     }
 
@@ -56,7 +61,11 @@ R("steels-foundation-boxes", "STEELS Foundation Boxes & Webinar",
   recommendedPathways=["beginner-teacher","instructional-coach"],
   estimatedTime="45–60 min webinar; reference thereafter",
   notes="Access via the STEELS Hub navigation (Standards section). The single best answer to 'what does this standard actually ask for?'",
-  relatedResources=["sas-steels-hub","nap-framework"]),
+  relatedResources=["sas-steels-hub","nap-framework"],
+  usefulnessRating=4,
+  usefulnessRationale="The Foundation Boxes unpack a standard’s practices, core ideas, crosscutting concepts, and context so teachers can see what a three-dimensional expectation is asking for.",
+  usefulnessAudience="Teachers and coaches who are new to a STEELS standard",
+  usefulnessReviewedAt="2026-12-21"),
 
 R("steels-curriculum-frameworks", "STEELS Curriculum Frameworks",
   "PDE-developed frameworks for Science, Technology & Engineering, and Environmental Literacy & Sustainability that guide standards-based curriculum design, including big ideas, concepts, and competencies by grade level.",
@@ -137,7 +146,11 @@ R("dcnr-watershed-education", "DCNR Watershed Education Program",
   recommendedPathways=["instructional-coach"],
   estimatedTime="1–2 day workshop; year-long classroom program",
   notes="EXPLICIT STEELS alignment stated by DCNR — rare and valuable. Includes on-loan water testing equipment and a statewide student data-sharing database. Verified 2026-07-24.",
-  relatedResources=["stroud-education-curricula","pfbc-education-portal","pa-gateway-to-green"]),
+  relatedResources=["stroud-education-curricula","pfbc-education-portal","pa-gateway-to-green"],
+  usefulnessRating=4,
+  usefulnessRationale="The program combines watershed curriculum, field investigation, equipment, and an educator workshop pathway for sustained environmental learning.",
+  usefulnessAudience="Pennsylvania middle- and high-school educators planning watershed learning",
+  usefulnessReviewedAt="2026-12-21"),
 
 R("dcnr-educator-pd", "PA State Parks Educator Professional Development",
   "DCNR's professional development menu for classroom and non-formal educators: Watershed Education workshops, Project Learning Tree, PA Songbirds (K-8), GO Teach, and more — all addressing PA academic standards including STEELS.",
@@ -212,7 +225,11 @@ R("stroud-wikiwatershed", "WikiWatershed / Model My Watershed",
   recommendedPathways=["middle","high"],
   estimatedTime="1–3 class periods per investigation",
   notes="Students can model their OWN school's watershed — instant place-based relevance for every IU29 district. Account optional for saving work.",
-  relatedResources=["stroud-education-curricula","codap","usgs-water-science-school"]),
+  relatedResources=["stroud-education-curricula","codap","usgs-water-science-school"],
+  usefulnessRating=4,
+  usefulnessRationale="Model My Watershed and related tools let students analyze real geospatial, runoff, monitoring, and stream-health data in investigations with a clear environmental context.",
+  usefulnessAudience="Middle- and high-school teachers planning data-rich watershed investigations",
+  usefulnessReviewedAt="2026-12-21"),
 
 R("da-vinci-steels-pd", "Da Vinci Science Center STEELS Professional Development",
   "Act 48-approved, STEELS-explicit professional development from PA's regional NGSX provider: Becoming a Next Generation Science Teacher courses, the PLANS pathway for administrators and instructional leaders, and traveling science programs with co-teaching support.",
@@ -386,7 +403,11 @@ R("wonder-of-science", "The Wonder of Science",
   recommendedPathways=["beginner-teacher","elementary","middle"],
   estimatedTime="Phenomena: 5-min hooks; CER tasks: 1 period",
   notes="Probably the fastest on-ramp for a teacher who's never taught 3-D. Phenomena indexed by performance expectation — map to STEELS via the NGSS crosswalk.",
-  relatedResources=["stem-teaching-tools","snap-assessments"]),
+  relatedResources=["stem-teaching-tools","snap-assessments"],
+  usefulnessRating=4,
+  usefulnessRationale="Its standard-organized phenomena, inquiry resources, and CER tools give teachers a fast way to connect an observable event to student reasoning.",
+  usefulnessAudience="K–12 teachers planning phenomena and sensemaking",
+  usefulnessReviewedAt="2026-12-21"),
 
 R("ambitious-science-teaching", "Ambitious Science Teaching",
   "A coherent framework of core teaching practices — planning for engagement, eliciting student ideas, supporting sensemaking, and pressing for evidence-based explanations — with free tools, videos of real classrooms, and discourse primers.",
@@ -397,7 +418,11 @@ R("ambitious-science-teaching", "Ambitious Science Teaching",
   recommendedPathways=["instructional-coach"],
   estimatedTime="Tool-based; book study over a semester",
   notes="The pedagogical backbone behind programs like NGSX. Classroom video library is gold for coaching conversations.",
-  relatedResources=["stem-teaching-tools","da-vinci-steels-pd"]),
+  relatedResources=["stem-teaching-tools","da-vinci-steels-pd"],
+  usefulnessRating=4,
+  usefulnessRationale="Its four practice sets—planning, eliciting, supporting, and pressing—give a usable structure for making student ideas and changing explanations visible.",
+  usefulnessAudience="K–12 teachers, teacher educators, and professional-learning teams",
+  usefulnessReviewedAt="2026-12-21"),
 
 R("nap-framework", "A Framework for K-12 Science Education",
   "The National Academies consensus report that STEELS (via NGSS) is built on — the definitive explanation of the three dimensions, why they matter, and how learning progresses K-12. Free PDF download.",
@@ -420,7 +445,11 @@ R("snap-assessments", "Stanford NGSS Assessment Project (SNAP)",
   recommendedPathways=["instructional-coach"],
   estimatedTime="Tasks: 30 min–multi-day; courses: self-paced",
   notes="The natural companion to PDE's Assessment Toolkit — use SNAP's design tools to build IU29-original tasks. Verified 2026-07-24.",
-  relatedResources=["steels-assessment-toolkit","wonder-of-science"]),
+  relatedResources=["steels-assessment-toolkit","wonder-of-science"],
+  usefulnessRating=4,
+  usefulnessRationale="SNAP offers short and instructionally embedded performance assessments with rubrics that help teams practice collecting evidence of integrated dimensions.",
+  usefulnessAudience="Assessment teams, instructional coaches, and teachers building three-dimensional assessments",
+  usefulnessReviewedAt="2026-12-21"),
 
 R("phet", "PhET Interactive Simulations",
   "170+ free, research-based science and math simulations from CU Boulder — forces, circuits, states of matter, natural selection, and more — running in-browser with no account, plus teacher-contributed lesson plans.",
@@ -470,7 +499,11 @@ R("teachengineering", "TeachEngineering",
   recommendedPathways=["beginner-teacher","elementary","middle","high"],
   estimatedTime="Activities: 45 min–1 week",
   notes="The backbone for 3.5 — a domain where PA teachers have the least prior training. Filter by low-cost materials for makerspace-on-a-budget builds.",
-  relatedResources=["smithsonian-makerspaces","exploratorium-tinkering","pblworks"]),
+  relatedResources=["smithsonian-makerspaces","exploratorium-tinkering","pblworks"],
+  usefulnessRating=4,
+  usefulnessRationale="Its searchable library supports a practical path from grade, topic, or standard to activities with materials, procedures, and engineering-design context.",
+  usefulnessAudience="K–12 teachers looking for adaptable engineering activities",
+  usefulnessReviewedAt="2026-12-21"),
 
 R("nsta", "National Science Teaching Association (NSTA)",
   "The national professional association for science educators: free Daily Do sensemaking lessons, journals, position statements, web seminars, and an extensive resource library — with deeper access via paid membership.",
@@ -663,7 +696,11 @@ R("steels-classroom-implementation-descriptors", "STEELS Classroom Implementatio
   keywords=["implementation descriptors","classroom practice","student-centered","phenomena","observation"],
   recommendedPathways=["instructional-coach","administrator"], estimatedTime="Reference; use for reflection and coaching",
   notes="Official PDE PDF. It is a support and reflection resource, not a formal teacher-evaluation instrument. Verified via the current STEELS Hub.",
-  reviewDate="2026-12-21", relatedResources=["steels-implementation-descriptors-guidance","steels-coaching-tool","sas-steels-hub"]),
+  reviewDate="2026-12-21", relatedResources=["steels-implementation-descriptors-guidance","steels-coaching-tool","sas-steels-hub"],
+  usefulnessRating=4,
+  usefulnessRationale="The descriptors provide shared teacher-and-student language for recognizing phenomenon-driven, multidimensional, and student-centered STEELS practice.",
+  usefulnessAudience="Instructional coaches, school leaders, and teacher teams",
+  usefulnessReviewedAt="2026-12-21"),
 
 R("steels-implementation-descriptors-guidance", "Guidance Document: Pennsylvania STEELS Classroom Implementation Descriptors",
   "PDE guidance explaining how the Classroom Implementation Descriptors are organized, what they can support, and what they should and should not be used for.",
@@ -683,7 +720,11 @@ R("steels-coaching-tool", "STEELS Coaching Tool",
   keywords=["coaching","observation","reflection","non-evaluative","instructional leadership"],
   recommendedPathways=["instructional-coach","administrator"], estimatedTime="Use across a coaching cycle",
   notes="Official PDE Word document linked from the STEELS Hub. The companion guidance says the tool is non-evaluative and should support teacher growth. Verified via the current hub.",
-  reviewDate="2026-12-21", relatedResources=["steels-coaching-tool-guidance","steels-classroom-implementation-descriptors"]),
+  reviewDate="2026-12-21", relatedResources=["steels-coaching-tool-guidance","steels-classroom-implementation-descriptors"],
+  usefulnessRating=4,
+  usefulnessRationale="Its pre-observation, observation, and post-observation cycle gives coaches a concrete structure for evidence-based, non-evaluative reflection on STEELS instruction.",
+  usefulnessAudience="Instructional coaches, school leaders, and teacher leaders",
+  usefulnessReviewedAt="2026-12-21"),
 
 R("steels-coaching-tool-guidance", "Guidance Document: STEELS Coaching Tool",
   "PDE guidance for using the STEELS Coaching Tool, including focus-area selection, student evidence, collaborative relationships, and the non-evaluative purpose of the protocol.",
@@ -756,6 +797,12 @@ for c in COLLECTIONS:
 for r in RESOURCES:
     assert r["access"] in ("Free","Registration","Workshop","Paid"), r["id"]
     assert r["confidence"] in ("High","Medium","Low"), r["id"]
+    rating = r["usefulnessRating"]
+    assert rating is None or (isinstance(rating, int) and not isinstance(rating, bool) and 1 <= rating <= 5), r["id"]
+    if rating is None:
+        assert not r["usefulnessRationale"] and not r["usefulnessReviewedAt"], r["id"]
+    else:
+        assert r["usefulnessRationale"] and r["usefulnessReviewedAt"], r["id"]
 
 # ---------------- OUTPUTS ----------------
 import os
@@ -796,7 +843,8 @@ with open(os.path.join(browser_dir, "featuredCollections.js"), "w") as f:
 fields = ["id","title","description","publisher","url","gradeBands","steelsDomains",
           "disciplinaryCoreIdeas","sciencePractices","crosscuttingConcepts","keywords",
           "resourceType","access","paSpecific","featured","recommendedPathways",
-          "estimatedTime","reviewDate","confidence","notes","relatedResources"]
+          "estimatedTime","reviewDate","confidence","notes","relatedResources",
+          "usefulnessRating","usefulnessRationale","usefulnessAudience","usefulnessReviewedAt"]
 with open(f"{base}/data/steelsResources.csv","w",newline="") as f:
     w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
     w.writeheader()
@@ -822,6 +870,7 @@ pub_c = Counter(r["publisher"] for r in RESOURCES)
 conf_c = Counter(r["confidence"] for r in RESOURCES)
 pa_count = sum(1 for r in RESOURCES if r["paSpecific"])
 feat_count = sum(1 for r in RESOURCES if r["featured"])
+usefulness_count = sum(1 for r in RESOURCES if r["usefulnessRating"] is not None)
 
 missing = []
 for r in RESOURCES:
@@ -836,7 +885,7 @@ medium_conf = [r["id"] for r in RESOURCES if r["confidence"]=="Medium"]
 lines = []
 lines.append("# STEELS Resource Library — Dataset Statistics")
 lines.append(f"\nGenerated: {TODAY}\n")
-lines.append(f"**Total resources: {len(RESOURCES)}**  |  PA-specific: {pa_count}  |  Featured: {feat_count}  |  Collections: {len(COLLECTIONS)}\n")
+lines.append(f"**Total resources: {len(RESOURCES)}**  |  PA-specific: {pa_count}  |  Featured: {feat_count}  |  Collections: {len(COLLECTIONS)}  |  Usefulness ratings: {usefulness_count}\n")
 lines.append("## By Grade Band")
 for k in ["K-2","3-5","6-8","9-12"]:
     lines.append(f"- {k}: {grade_c[k]}")

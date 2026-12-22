@@ -8,13 +8,15 @@ Emits: steelsResources.json, steelsResources.js, steelsResources.csv,
 import json, csv, io, datetime
 from collections import Counter
 
-TODAY = "2026-07-24"
+TODAY = "2026-12-21"
+DEFAULT_REVIEW_DATE = "2026-07-24"
 
 def R(id, title, description, publisher, url, gradeBands, steelsDomains,
       resourceType, access, paSpecific=False, featured=False,
       disciplinaryCoreIdeas=None, sciencePractices=None, crosscuttingConcepts=None,
       keywords=None, recommendedPathways=None, estimatedTime="Varies",
-      confidence="High", notes="", relatedResources=None):
+      confidence="High", notes="", relatedResources=None, reviewDate=None,
+      workshop=None):
     return {
         "id": id, "title": title, "description": description,
         "publisher": publisher, "url": url,
@@ -25,9 +27,10 @@ def R(id, title, description, publisher, url, gradeBands, steelsDomains,
         "keywords": keywords or [], "resourceType": resourceType,
         "access": access, "paSpecific": paSpecific, "featured": featured,
         "recommendedPathways": recommendedPathways or [],
-        "estimatedTime": estimatedTime, "reviewDate": TODAY,
+        "estimatedTime": estimatedTime, "reviewDate": reviewDate or DEFAULT_REVIEW_DATE,
         "confidence": confidence, "notes": notes,
-        "relatedResources": relatedResources or []
+        "relatedResources": relatedResources or [],
+        **({"workshop": workshop} if workshop else {})
     }
 
 RESOURCES = [
@@ -619,6 +622,78 @@ R("csta-standards", "CSTA K-12 Computer Science Standards",
   notes="Use alongside STEELS T&E standards when advising districts on integrated CS. URL pending direct verification.",
   confidence="Medium",
   relatedResources=["code-org","pdesas-portal"]),
+
+R("steels-vocabulary-appendix", "K–12 Science Curriculum Framework Vocabulary Appendix (Revised 10/2026)",
+  "PDE's vocabulary companion to the K–12 STEELS Science Curriculum Frameworks. It organizes Life, Physical, and Earth & Space Science terms, plus Crosscutting Concept and Science and Engineering Practice vocabulary, by grade band and course.",
+  "Pennsylvania Department of Education", "https://files5.pdesas.org/127018145014058253059105249198197170160026110103/Download.ashx?hash=2.2",
+  ["K-2","3-5","6-8","9-12"], ["3.1","3.2","3.3","Cross-domain"],
+  "Official standards & guidance", "Free", paSpecific=True, featured=True,
+  keywords=["vocabulary","curriculum framework","academic language","vertical alignment","SEP","CCC"],
+  recommendedPathways=["beginner-teacher","instructional-coach","administrator"],
+  estimatedTime="Planning reference",
+  notes="Official PDE appendix dated October 2026. Use it to plan intentional vocabulary development in context, not as an isolated word list. Verified via the current STEELS Hub.",
+  reviewDate="2026-12-21", relatedResources=["sas-steels-hub","steels-curriculum-frameworks"]),
+
+R("steels-content-progressions-ccc", "STEELS Crosscutting Concepts Content Progressions (Revised 8/2026)",
+  "PDE's K–12 progression for Crosscutting Concepts, linked from the current STEELS Curriculum Framework section.",
+  "Pennsylvania Department of Education", "https://files5.pdesas.org/172039105117126167250242046141018201021190225171/Download.ashx?hash=2.2",
+  ["K-2","3-5","6-8","9-12"], ["Cross-domain"],
+  "Official standards & guidance", "Free", paSpecific=True,
+  keywords=["crosscutting concepts","progression","curriculum framework"],
+  recommendedPathways=["instructional-coach","administrator"], estimatedTime="Planning reference",
+  notes="Current public PDF linked from the PDE STEELS Hub; revised August 2026. Verified via the current hub.",
+  reviewDate="2026-12-21", relatedResources=["sas-steels-hub","steels-curriculum-frameworks"]),
+
+R("steels-content-progressions-sep", "STEELS Science and Engineering Practices Content Progressions (Revised 8/2026)",
+  "PDE's K–12 progression for Science and Engineering Practices, linked from the current STEELS Curriculum Framework section.",
+  "Pennsylvania Department of Education", "https://files5.pdesas.org/039037012026180224194252089205070017087019096159/Download.ashx?hash=2.2",
+  ["K-2","3-5","6-8","9-12"], ["Cross-domain"],
+  "Official standards & guidance", "Free", paSpecific=True,
+  keywords=["science and engineering practices","SEPs","progression","curriculum framework"],
+  recommendedPathways=["instructional-coach","administrator"], estimatedTime="Planning reference",
+  notes="Current public PDF linked from the PDE STEELS Hub; revised August 2026. Verified via the current hub.",
+  reviewDate="2026-12-21", relatedResources=["sas-steels-hub","steels-curriculum-frameworks"]),
+
+R("steels-classroom-implementation-descriptors", "STEELS Classroom Implementation Descriptors for Students and Teachers",
+  "PDE's classroom-facing Innovation Configuration map describing teacher and student actions associated with multidimensional, phenomenon- or problem-driven, student-centered STEELS learning.",
+  "Pennsylvania Department of Education", "https://files5.pdesas.org/020199116031009112051209143178061109019044229092/Download.ashx?hash=2.2",
+  ["K-2","3-5","6-8","9-12"], ["Cross-domain","Three-Dimensional Teaching","Professional Learning"],
+  "Official standards & guidance", "Free", paSpecific=True, featured=True,
+  sciencePractices=["All SEPs"], crosscuttingConcepts=["All CCCs"],
+  keywords=["implementation descriptors","classroom practice","student-centered","phenomena","observation"],
+  recommendedPathways=["instructional-coach","administrator"], estimatedTime="Reference; use for reflection and coaching",
+  notes="Official PDE PDF. It is a support and reflection resource, not a formal teacher-evaluation instrument. Verified via the current STEELS Hub.",
+  reviewDate="2026-12-21", relatedResources=["steels-implementation-descriptors-guidance","steels-coaching-tool","sas-steels-hub"]),
+
+R("steels-implementation-descriptors-guidance", "Guidance Document: Pennsylvania STEELS Classroom Implementation Descriptors",
+  "PDE guidance explaining how the Classroom Implementation Descriptors are organized, what they can support, and what they should and should not be used for.",
+  "Pennsylvania Department of Education", "https://files5.pdesas.org/116196154240014000036034060139225052069249083033/Download.ashx?hash=2.2",
+  ["K-2","3-5","6-8","9-12"], ["Cross-domain","Professional Learning"],
+  "Official standards & guidance", "Free", paSpecific=True,
+  keywords=["implementation guidance","coaching","professional learning","non-evaluative"],
+  recommendedPathways=["instructional-coach","administrator"], estimatedTime="20–30 min read",
+  notes="The guidance explicitly frames the descriptors as a diagnostic and professional-learning support, not formal teacher evaluation. Verified via the current STEELS Hub.",
+  reviewDate="2026-12-21", relatedResources=["steels-classroom-implementation-descriptors","steels-coaching-tool-guidance"]),
+
+R("steels-coaching-tool", "STEELS Coaching Tool",
+  "PDE's coaching protocol for focused, evidence-based conversations about STEELS implementation, organized around pre-observation, observation, and post-observation conversations.",
+  "Pennsylvania Department of Education", "https://files5.pdesas.org/234106041055058047071200148132022166058034190119/Download.ashx?hash=2.2",
+  ["K-2","3-5","6-8","9-12"], ["Cross-domain","Professional Learning"],
+  "Professional learning", "Free", paSpecific=True, featured=True,
+  keywords=["coaching","observation","reflection","non-evaluative","instructional leadership"],
+  recommendedPathways=["instructional-coach","administrator"], estimatedTime="Use across a coaching cycle",
+  notes="Official PDE Word document linked from the STEELS Hub. The companion guidance says the tool is non-evaluative and should support teacher growth. Verified via the current hub.",
+  reviewDate="2026-12-21", relatedResources=["steels-coaching-tool-guidance","steels-classroom-implementation-descriptors"]),
+
+R("steels-coaching-tool-guidance", "Guidance Document: STEELS Coaching Tool",
+  "PDE guidance for using the STEELS Coaching Tool, including focus-area selection, student evidence, collaborative relationships, and the non-evaluative purpose of the protocol.",
+  "Pennsylvania Department of Education", "https://files5.pdesas.org/151023231230139202162251007194119193154093069055/Download.ashx?hash=2.2",
+  ["K-2","3-5","6-8","9-12"], ["Cross-domain","Professional Learning"],
+  "Professional learning", "Free", paSpecific=True,
+  keywords=["coaching guidance","student evidence","observation focus","non-evaluative"],
+  recommendedPathways=["instructional-coach","administrator"], estimatedTime="15–20 min read",
+  notes="Official PDE PDF linked from the STEELS Hub. It pairs the coaching cycle with the Classroom Implementation Descriptors and emphasizes evidence of student actions. Verified via the current hub.",
+  reviewDate="2026-12-21", relatedResources=["steels-coaching-tool","steels-classroom-implementation-descriptors"]),
 ]
 
 # ---------------- FEATURED COLLECTIONS ----------------
@@ -657,6 +732,15 @@ COLLECTIONS = [
   "resourceIds":["stem-teaching-tools","ambitious-science-teaching","dcnr-educator-pd","da-vinci-steels-pd","nsta","nap-framework"]},
  {"id":"ai-integration","title":"AI & Data Integration","description":"Data tools and simulations that pair with AI-assisted lesson design — the retrieval layer for STEM@Skook29 AI tools.",
   "resourceIds":["codap","stroud-wikiwatershed","concord-consortium","phet","noaa-data-in-classroom"]},
+ {"id":"workshop-steels-student-evidence-january-2027","title":"Jan 11 · From STEELS to Student Evidence","description":"Prepare to notice student thinking through phenomena, sketches, models, explanations, and multidimensional evidence.",
+  "resourceIds":["steels-classroom-implementation-descriptors","steels-implementation-descriptors-guidance","steels-foundation-boxes","steels-assessment-toolkit","wonder-of-science"],
+  "workshop":{"date":"January 11, 2027","eventId":"steels-student-evidence-january-2027","eventUrl":"events.html#professional-learning","phases":["Explore before: revisit phenomena, Foundation Boxes, and student evidence.","Use during: connect student explanations and models to STEELS dimensions.","Take back: choose one task or prompt to strengthen with visible evidence."]}},
+ {"id":"workshop-steels-notebooks-february-2027","title":"Feb 22 · Science Notebooks","description":"Use notebooks to make questions, models, evidence, reflection, and changes in understanding visible across a learning sequence.",
+  "resourceIds":["steels-vocabulary-appendix","steels-content-progressions-sep","steels-content-progressions-ccc","steels-assessment-toolkit","stroud-education-curricula"],
+  "workshop":{"date":"February 22, 2027","eventId":"science-notebooks-learning-visible-2027","eventUrl":"events.html#professional-learning","phases":["Explore before: choose a phenomenon and identify the language students will need.","Use during: collect questions, models, observations, and evidence over time.","Take back: adapt one notebook routine for an upcoming unit."]}},
+ {"id":"workshop-steels-coaching-march-2027","title":"Mar 29 · Recognizing Effective STEELS Instruction","description":"Prepare for evidence-centered classroom video analysis, implementation descriptors, coaching, and next instructional steps.",
+  "resourceIds":["steels-classroom-implementation-descriptors","steels-implementation-descriptors-guidance","steels-coaching-tool","steels-coaching-tool-guidance","steels-assessment-toolkit"],
+  "workshop":{"date":"March 29, 2027","eventId":"recognizing-effective-steels-instruction-2027","eventUrl":"events.html#professional-learning","phases":["Explore before: read the descriptors and non-evaluative guidance.","Use during: collect evidence of teacher and student actions, not judgments.","Take back: select a coaching focus and a concrete reflection step."]}},
 ]
 
 # ---------------- VALIDATION ----------------
@@ -714,7 +798,7 @@ fields = ["id","title","description","publisher","url","gradeBands","steelsDomai
           "resourceType","access","paSpecific","featured","recommendedPathways",
           "estimatedTime","reviewDate","confidence","notes","relatedResources"]
 with open(f"{base}/data/steelsResources.csv","w",newline="") as f:
-    w = csv.DictWriter(f, fieldnames=fields)
+    w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
     w.writeheader()
     for r in RESOURCES:
         row = dict(r)

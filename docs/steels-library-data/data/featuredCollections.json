@@ -211,5 +211,71 @@
       "phet",
       "noaa-data-in-classroom"
     ]
+  },
+  {
+    "id": "workshop-steels-student-evidence-january-2027",
+    "title": "Jan 11 · From STEELS to Student Evidence",
+    "description": "Prepare to notice student thinking through phenomena, sketches, models, explanations, and multidimensional evidence.",
+    "resourceIds": [
+      "steels-classroom-implementation-descriptors",
+      "steels-implementation-descriptors-guidance",
+      "steels-foundation-boxes",
+      "steels-assessment-toolkit",
+      "wonder-of-science"
+    ],
+    "workshop": {
+      "date": "January 11, 2027",
+      "eventId": "steels-student-evidence-january-2027",
+      "eventUrl": "events.html#professional-learning",
+      "phases": [
+        "Explore before: revisit phenomena, Foundation Boxes, and student evidence.",
+        "Use during: connect student explanations and models to STEELS dimensions.",
+        "Take back: choose one task or prompt to strengthen with visible evidence."
+      ]
+    }
+  },
+  {
+    "id": "workshop-steels-notebooks-february-2027",
+    "title": "Feb 22 · Science Notebooks",
+    "description": "Use notebooks to make questions, models, evidence, reflection, and changes in understanding visible across a learning sequence.",
+    "resourceIds": [
+      "steels-vocabulary-appendix",
+      "steels-content-progressions-sep",
+      "steels-content-progressions-ccc",
+      "steels-assessment-toolkit",
+      "stroud-education-curricula"
+    ],
+    "workshop": {
+      "date": "February 22, 2027",
+      "eventId": "science-notebooks-learning-visible-2027",
+      "eventUrl": "events.html#professional-learning",
+      "phases": [
+        "Explore before: choose a phenomenon and identify the language students will need.",
+        "Use during: collect questions, models, observations, and evidence over time.",
+        "Take back: adapt one notebook routine for an upcoming unit."
+      ]
+    }
+  },
+  {
+    "id": "workshop-steels-coaching-march-2027",
+    "title": "Mar 29 · Recognizing Effective STEELS Instruction",
+    "description": "Prepare for evidence-centered classroom video analysis, implementation descriptors, coaching, and next instructional steps.",
+    "resourceIds": [
+      "steels-classroom-implementation-descriptors",
+      "steels-implementation-descriptors-guidance",
+      "steels-coaching-tool",
+      "steels-coaching-tool-guidance",
+      "steels-assessment-toolkit"
+    ],
+    "workshop": {
+      "date": "March 29, 2027",
+      "eventId": "recognizing-effective-steels-instruction-2027",
+      "eventUrl": "events.html#professional-learning",
+      "phases": [
+        "Explore before: read the descriptors and non-evaluative guidance.",
+        "Use during: collect evidence of teacher and student actions, not judgments.",
+        "Take back: select a coaching focus and a concrete reflection step."
+      ]
+    }
   }
 ]

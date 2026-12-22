@@ -240,8 +240,42 @@
     return asArray(collection.resourceIds).filter((id) => ids.has(id));
   }
 
+  function selectCollection(id) {
+    state.collection = state.collection === id ? null : id;
+    syncCollectionState();
+    renderResults();
+    byId("resultsHeading").focus({ preventScroll: true });
+    byId("resultsHeading").scrollIntoView({
+      behavior: reducedMotion() ? "auto" : "smooth",
+      block: "start"
+    });
+  }
+
+  function renderWorkshopPathways() {
+    const container = byId("workshopPathways");
+    const workshops = aiEdtechCollections.filter((collection) => collection.workshop);
+    container.innerHTML = workshops.map((collection) => {
+      const count = validCollectionResources(collection).length;
+      const workshop = collection.workshop;
+      return `<article class="workshop-pathway-card">
+        <p class="workshop-pathway-date">${escapeHtml(workshop.date)}</p>
+        <h3>${escapeHtml(collection.title.replace(/^.*?·\s*/, ""))}</h3>
+        <p>${escapeHtml(collection.description)}</p>
+        <ul>${asArray(workshop.phases).map((phase) => `<li>${escapeHtml(phase)}</li>`).join("")}</ul>
+        <div class="workshop-pathway-actions">
+          <button type="button" class="collection-button" data-collection="${escapeHtml(collection.id)}" aria-pressed="false">Browse ${count} resources</button>
+          <a class="workshop-pathway-event-link" href="${escapeHtml(workshop.eventUrl)}">Event details &amp; registration</a>
+        </div>
+      </article>`;
+    }).join("");
+    container.addEventListener("click", (event) => {
+      const button = event.target.closest(".collection-button");
+      if (button) selectCollection(button.dataset.collection);
+    });
+  }
+
   function renderCollections() {
-    byId("featuredCollections").innerHTML = aiEdtechCollections.map((collection) => {
+    byId("featuredCollections").innerHTML = aiEdtechCollections.filter((collection) => !collection.workshop).map((collection) => {
       const count = validCollectionResources(collection).length;
       const audience = asArray(collection.audience).join(", ");
       return `<button type="button" class="collection-button" data-collection="${escapeHtml(collection.id)}" aria-pressed="false">
@@ -255,14 +289,7 @@
     byId("featuredCollections").addEventListener("click", (event) => {
       const button = event.target.closest(".collection-button");
       if (!button) return;
-      state.collection = state.collection === button.dataset.collection ? null : button.dataset.collection;
-      syncCollectionState();
-      renderResults();
-      byId("resultsHeading").focus({ preventScroll: true });
-      byId("resultsHeading").scrollIntoView({
-        behavior: reducedMotion() ? "auto" : "smooth",
-        block: "start"
-      });
+      selectCollection(button.dataset.collection);
     });
   }
 
@@ -664,6 +691,7 @@
     );
 
     initializeStats();
+    renderWorkshopPathways();
     renderCollections();
     renderFilterControls();
     applyQueryParameters();

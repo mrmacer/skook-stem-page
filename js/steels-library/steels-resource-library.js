@@ -112,9 +112,28 @@
     </button>`;
   }
 
+  function renderWorkshopPathways() {
+    const container = byId("workshopPathways");
+    const workshops = featuredCollections.filter((collection) => collection.workshop);
+    container.innerHTML = workshops.map((collection) => {
+      const count = validCollectionResources(collection).length;
+      const workshop = collection.workshop;
+      return `<article class="workshop-pathway-card">
+        <p class="workshop-pathway-date">${escapeHtml(workshop.date)}</p>
+        <h3>${escapeHtml(collection.title.replace(/^.*?·\s*/, ""))}</h3>
+        <p>${escapeHtml(collection.description)}</p>
+        <ul>${asArray(workshop.phases).map((phase) => `<li>${escapeHtml(phase)}</li>`).join("")}</ul>
+        <div class="workshop-pathway-actions">
+          <button type="button" class="collection-button" data-collection="${escapeHtml(collection.id)}" aria-pressed="false">Browse ${count} resources</button>
+          <a class="workshop-pathway-event-link" href="${escapeHtml(workshop.eventUrl)}">Event details &amp; registration</a>
+        </div>
+      </article>`;
+    }).join("");
+  }
+
   function renderCollections() {
     const primary = FEATURED_COLLECTION_IDS.map((id) => featuredCollections.find((collection) => collection.id === id)).filter(Boolean);
-    const secondary = featuredCollections.filter((collection) => !FEATURED_COLLECTION_IDS.includes(collection.id));
+    const secondary = featuredCollections.filter((collection) => !FEATURED_COLLECTION_IDS.includes(collection.id) && !collection.workshop);
     byId("featuredCollections").innerHTML = primary.map(collectionButton).join("");
     byId("moreCollections").innerHTML = secondary.map(collectionButton).join("");
     document.querySelectorAll(".collection-button").forEach((button) => {
@@ -306,6 +325,7 @@
     const errors = validateData();
     if (errors.length) { showLoadError(errors); return; }
     initializeStats();
+    renderWorkshopPathways();
     renderCollections();
     renderFilterControls();
     renderTrainingResources();

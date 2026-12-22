@@ -110,7 +110,9 @@
     ],
     "resourceIds": [
       "fw-pde-implementing-ai",
+      "fw-pa-ai-k12-guidance",
       "fw-used-ai-toolkit",
+      "fw-used-responsible-edtech-2026",
       "fw-teachai-toolkit",
       "pol-aifored-tracker",
       "pol-cosn-cgcs-checklist",
@@ -232,6 +234,8 @@
     ],
     "resourceIds": [
       "fw-pde-implementing-ai",
+      "fw-pa-ai-literacy-toolkit",
+      "fw-pa-ai-k12-guidance",
       "pa-sas-steels",
       "acc-pattan",
       "priv-sdpc",
@@ -256,5 +260,61 @@
       "pol-cosn-ai",
       "res-hai-index"
     ]
+  },
+  {
+    "id": "col-workshop-ai-january-2027",
+    "title": "Jan 27 · AI Collaborative: Build & Design",
+    "description": "A practical starting point for responsible experimentation, educator workflows, privacy-aware prototyping, and evaluating a first useful idea.",
+    "audience": [
+      "Classroom Teacher",
+      "Instructional Coach",
+      "Technology Director"
+    ],
+    "resourceIds": [
+      "fw-pa-ai-k12-guidance",
+      "fw-pde-implementing-ai",
+      "tool-chatgpt-teachers",
+      "tool-diffit",
+      "ct-teachable-machine",
+      "priv-ptac"
+    ],
+    "workshop": {
+      "date": "January 27, 2027",
+      "eventId": "ai-collab-january-2027",
+      "eventUrl": "events.html#professional-learning",
+      "phases": [
+        "Explore before: frame a real problem and review privacy guardrails.",
+        "Use during: prototype, test, and keep a human in the loop.",
+        "Take back: document what worked, what failed, and what needs district review."
+      ]
+    }
+  },
+  {
+    "id": "col-workshop-ai-march-2027",
+    "title": "Mar 31 · AI Collaborative: Test, Refine & Share",
+    "description": "A feedback-oriented pathway for testing AI-generated outputs, refining a resource, and sharing a privacy-aware practice with colleagues.",
+    "audience": [
+      "Classroom Teacher",
+      "Instructional Coach",
+      "Curriculum Director"
+    ],
+    "resourceIds": [
+      "fw-used-responsible-edtech-2026",
+      "pol-cosn-responsible-technology-2026",
+      "res-rel-ai-planning-protocols-2026",
+      "int-aias",
+      "eval-commonsense-ai-ratings",
+      "fw-pa-ai-k12-guidance"
+    ],
+    "workshop": {
+      "date": "March 31, 2027",
+      "eventId": "ai-collab-march-2027",
+      "eventUrl": "events.html#professional-learning",
+      "phases": [
+        "Explore before: choose a success criterion and an output to evaluate.",
+        "Use during: test with a colleague, check accuracy, usefulness, access, and privacy.",
+        "Take back: share the refined resource with its limits and next review date."
+      ]
+    }
   }
 ]

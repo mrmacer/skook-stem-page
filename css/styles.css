@@ -61,6 +61,96 @@
   --section-pad-sm: 64px;
 }
 
+/* Shared, lightweight workshop pathway cards for both resource libraries. */
+.workshop-pathways {
+  padding-block: var(--section-pad-sm);
+  background: linear-gradient(135deg, #f7fbff 0%, #fffaf3 100%);
+  border-block: 1px solid var(--gray-200);
+}
+
+.workshop-pathway-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.workshop-pathway-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-md);
+  background: var(--white);
+  box-shadow: var(--shadow-sm);
+}
+
+.workshop-pathway-date {
+  margin: 0 0 8px;
+  color: var(--purple-600);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.workshop-pathway-card h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--gray-900);
+}
+
+.workshop-pathway-card > p:not(.workshop-pathway-date) {
+  margin: 10px 0 0;
+  color: var(--gray-700);
+  line-height: 1.5;
+}
+
+.workshop-pathway-card ul {
+  display: grid;
+  gap: 7px;
+  margin: 16px 0 20px;
+  padding-left: 18px;
+  color: var(--gray-700);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.workshop-pathway-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: auto;
+}
+
+.workshop-pathway-actions .collection-button {
+  padding: 9px 13px;
+  border-radius: var(--radius-full);
+  background: var(--purple-600);
+  color: var(--white);
+  font-size: 0.82rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.workshop-pathway-actions .collection-button:hover,
+.workshop-pathway-actions .collection-button:focus-visible {
+  background: var(--purple-700, #5b21b6);
+}
+
+.workshop-pathway-event-link {
+  color: var(--purple-600);
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .workshop-pathway-grid { grid-template-columns: 1fr; }
+}
+
 /* --- Reset & Base --- */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 

@@ -1,32 +1,32 @@
 # STEELS Resource Library — Dataset Statistics
 
-Generated: 2026-07-24
+Generated: 2026-12-21
 
-**Total resources: 49**  |  PA-specific: 17  |  Featured: 17  |  Collections: 17
+**Total resources: 56**  |  PA-specific: 24  |  Featured: 20  |  Collections: 20
 
 ## By Grade Band
-- K-2: 34
-- 3-5: 42
-- 6-8: 45
-- 9-12: 43
+- K-2: 41
+- 3-5: 49
+- 6-8: 52
+- 9-12: 50
 
 ## By STEELS Domain
-- 3.3: 20
+- 3.3: 21
+- 3.1: 20
 - 3.4: 20
-- 3.1: 19
-- 3.2: 12
-- Cross-domain: 10
+- Cross-domain: 17
+- 3.2: 13
+- Professional Learning: 10
+- Three-Dimensional Teaching: 10
 - 3.5: 9
-- Three-Dimensional Teaching: 9
 - CS-CT: 8
-- Professional Learning: 6
 - Assessment: 3
 - Project-Based Learning: 1
 
 ## By Resource Type
-- Official standards & guidance: 7
+- Official standards & guidance: 12
+- Professional learning: 7
 - Environmental investigation: 6
-- Professional learning: 5
 - Lesson plans & activities: 5
 - Interactive science tool: 5
 - Model unit: 4
@@ -43,17 +43,17 @@ Generated: 2026-07-24
 - Lab investigation: 1
 
 ## By Access
-- Free: 34
+- Free: 41
 - Registration: 9
 - Paid: 4
 - Workshop: 2
 
 ## By Confidence
-- High: 41
+- High: 48
 - Medium: 8
 
 ## By Publisher
-- Pennsylvania Department of Education: 6
+- Pennsylvania Department of Education: 13
 - PA Department of Conservation and Natural Resources: 2
 - Stroud Water Research Center: 2
 - NOAA: 2
@@ -95,7 +95,7 @@ Generated: 2026-07-24
 
 ## Metadata Gaps (dimension tagging incomplete)
 
-45 of 49 records lack one or more dimension tags (DCIs/SEPs/CCCs). This is honest: portal-type and PD resources span dimensions and were deliberately left untagged rather than falsely tagged. The V2 standards-metadata pass should complete tagging for classroom-facing records:
+52 of 56 records lack one or more dimension tags (DCIs/SEPs/CCCs). This is honest: portal-type and PD resources span dimensions and were deliberately left untagged rather than falsely tagged. The V2 standards-metadata pass should complete tagging for classroom-facing records:
 
 - `sas-steels-hub`: missing disciplinaryCoreIdeas
 - `steels-foundation-boxes`: missing disciplinaryCoreIdeas, sciencePractices, crosscuttingConcepts
@@ -142,6 +142,13 @@ Generated: 2026-07-24
 - `cs-unplugged`: missing disciplinaryCoreIdeas, sciencePractices, crosscuttingConcepts
 - `scratch`: missing disciplinaryCoreIdeas, sciencePractices, crosscuttingConcepts
 - `csta-standards`: missing disciplinaryCoreIdeas, sciencePractices, crosscuttingConcepts
+- `steels-vocabulary-appendix`: missing disciplinaryCoreIdeas, sciencePractices, crosscuttingConcepts
+- `steels-content-progressions-ccc`: missing disciplinaryCoreIdeas, sciencePractices, crosscuttingConcepts
+- `steels-content-progressions-sep`: missing disciplinaryCoreIdeas, sciencePractices, crosscuttingConcepts
+- `steels-classroom-implementation-descriptors`: missing disciplinaryCoreIdeas
+- `steels-implementation-descriptors-guidance`: missing disciplinaryCoreIdeas, sciencePractices, crosscuttingConcepts
+- `steels-coaching-tool`: missing disciplinaryCoreIdeas, sciencePractices, crosscuttingConcepts
+- `steels-coaching-tool-guidance`: missing disciplinaryCoreIdeas, sciencePractices, crosscuttingConcepts
 
 ## Verification Queue (Medium confidence — re-verify exact URLs at next quarterly check)
 - `hawk-mountain`

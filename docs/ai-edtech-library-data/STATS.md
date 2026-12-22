@@ -1,20 +1,20 @@
 # STATS — STEM@Skook29 EdTech & AI Resource Library
 
-Generated 2026-07-24 by build_dataset.py. Do not hand-edit.
+Generated 2026-12-21 by build_dataset.py. Do not hand-edit.
 
-**Total records: 77**  |  **Collections: 15**  |  **Excluded (documented): 9**
+**Total records: 82**  |  **Collections: 17**  |  **Excluded (documented): 9**
 
 ## Records by class
 
+- framework-guidance: 14
 - teacher-tool: 13
-- framework-guidance: 11
 - curriculum: 6
 - digcit-media: 6
+- policy-governance: 6
+- research-report: 6
 - accessibility-udl: 5
 - iu29-original: 5
-- policy-governance: 5
 - privacy-security: 5
-- research-report: 5
 - ct-ai-creation: 4
 - professional-learning: 4
 - integrity-assessment: 2
@@ -25,19 +25,19 @@ Generated 2026-07-24 by build_dataset.py. Do not hand-edit.
 
 ## Records by category (multi-tag)
 
-- AI Literacy Foundations: 21
+- AI Literacy Foundations: 25
+- District Policy and Governance: 21
 - Classroom Integration: 18
-- District Policy and Governance: 17
-- Teacher Planning and Productivity: 14
-- Pennsylvania-Specific Resources: 11
-- Privacy and Student Data: 11
+- Privacy and Student Data: 15
+- Teacher Planning and Productivity: 15
+- Pennsylvania-Specific Resources: 13
+- Research and Evidence: 13
+- Digital Citizenship: 12
+- Technology Director Resources: 12
+- Administrator Resources: 11
 - Professional Learning: 11
-- Research and Evidence: 11
 - Understanding How AI Works: 11
 - Computational Thinking: 10
-- Technology Director Resources: 10
-- Administrator Resources: 9
-- Digital Citizenship: 9
 - Feedback and Formative Assessment: 7
 - Media Literacy and Deepfakes: 7
 - Accessibility: 6
@@ -53,58 +53,58 @@ Generated 2026-07-24 by build_dataset.py. Do not hand-edit.
 
 ## Records by audience (multi-tag)
 
-- Classroom Teacher: 48
-- District Administrator: 34
+- Classroom Teacher: 52
+- District Administrator: 39
+- Technology Director: 29
 - Instructional Coach: 26
-- Technology Director: 25
 - High School Teacher: 23
-- Curriculum Director: 21
+- Curriculum Director: 22
 - Middle School Teacher: 21
+- School Board: 14
 - Data Privacy Officer: 12
-- School Board: 11
+- Student: 11
 - Building Administrator: 9
-- Student: 9
 - Elementary Teacher: 8
+- Family / Caregiver: 8
 - Special Education Teacher: 8
-- Family / Caregiver: 5
 - Community Partner: 3
 
 ## Records by grade band (multi-tag)
 
-- Educator / Adult: 48
-- District / System Level: 29
+- Educator / Adult: 52
+- District / System Level: 34
 - 9-12: 23
 - 6-8: 21
-- K-12 Adaptable: 11
+- K-12 Adaptable: 13
 - 3-5: 10
 - K-2: 5
 
 ## Records by access
 
-- free: 57
+- free: 62
 - freemium: 11
 - planned: 5
 - registration: 4
 
 ## Records by confidence
 
-- high: 48
+- high: 53
 - medium: 29
 
 ## Records by verification method
 
 - catalog-review: 63
-- live-check: 14
+- live-check: 19
 
 ## Key slices
 
 - Student-facing (student accounts = yes): 13 — cur-codeorg-ai, dc-checkology, tool-magicschool, tool-schoolai, tool-gemini-edu, tool-notebooklm, tool-canva-edu, tool-adobe-express-edu, stu-khanmigo, stu-assistments, ct-ml4kids, ct-scratch, ct-appinventor
 - Teacher-only tools (student accounts = no): 6 — tool-brisk, tool-diffit, tool-chatgpt-teachers, tool-claude-teachers, tool-curipod, tool-eduaide
-- Requiring district review before student/district use: 19
+- Requiring district review before student/district use: 23
 - DPA available (vendor-stated): 10 — tool-magicschool, tool-brisk, tool-claude-teachers, tool-gemini-edu, tool-notebooklm, tool-copilot-edu, tool-canva-edu, tool-adobe-express-edu, stu-khanmigo, stu-assistments
 - DPA unclear: 5 — tool-schoolai, tool-diffit, tool-chatgpt-teachers, tool-curipod, tool-eduaide
 - Records with unclear privacy disclosures: 5 — tool-schoolai, tool-brisk, tool-diffit, tool-curipod, tool-eduaide
-- Pennsylvania-specific records: 10 — fw-pde-implementing-ai, priv-sdpc, acc-pattan, pd-kti, pa-sas-steels, iu-ai-literacy-framework, iu-genai-starter-kit, iu-aup-template, iu-steels-hook-generator, iu-edtech-concierge
+- Pennsylvania-specific records: 12 — fw-pde-implementing-ai, priv-sdpc, acc-pattan, pd-kti, pa-sas-steels, iu-ai-literacy-framework, iu-genai-starter-kit, iu-aup-template, iu-steels-hook-generator, iu-edtech-concierge, fw-pa-ai-literacy-toolkit, fw-pa-ai-k12-guidance
 
 ## Re-verification queue (catalog-review records awaiting first live check)
 

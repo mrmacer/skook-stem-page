@@ -20,12 +20,15 @@ import io
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 from collections import Counter
 
-TODAY = "2026-07-24"
+TODAY = "2026-12-21"
+DEFAULT_VERIFIED_DATE = "2026-07-24"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dist")
+BROWSER_OUT = os.path.abspath(os.path.join(OUT, "..", "..", "..", "js", "ai-edtech-library"))
 
 EVAL_NA = {
     "instructionalValue": "not-applicable", "easeOfUse": "not-applicable",
@@ -84,7 +87,7 @@ def R(id, title, organization, url, recordClass, description, categories, audien
         "paSpecific": kw.pop("paSpecific", False),
         "featured": kw.pop("featured", False),
         "verifiedDate": kw.pop("verifiedDate",
-            TODAY if verificationMethod == "live-check" else "pending-first-verification"),
+            DEFAULT_VERIFIED_DATE if verificationMethod == "live-check" else "pending-first-verification"),
         "verificationMethod": verificationMethod,
         "confidence": confidence,
         "curatorNote": kw.pop("curatorNote", ""),
@@ -1400,6 +1403,81 @@ R("iu-edtech-concierge", "EdTech Concierge (STEM@Skook29 original — planned)",
   access="planned", pricingSummary="Planned original service.",
   paSpecific=True, curatorNote=_IU_NOTE,
   relatedResources=["eval-commonsense-ai-ratings", "priv-sdpc"]),
+
+R("fw-pa-ai-literacy-toolkit", "Pennsylvania AI and Digital Media Literacy",
+  "Commonwealth of Pennsylvania",
+  "https://www.pa.gov/agencies/education/ai-digital-media-literacy",
+  "framework-guidance",
+  "Pennsylvania's public AI and digital media literacy hub links to AI-in-the-classroom guidance, safety resources, media literacy materials, and the Commonwealth's multi-agency AI Literacy Toolkit.",
+  ["Pennsylvania-Specific Resources", "AI Literacy Foundations", "Digital Citizenship", "District Policy and Governance"],
+  ["District Administrator", "Classroom Teacher", "Family / Caregiver", "Student"],
+  ["K-12 Adaptable", "District / System Level", "Educator / Adult"],
+  "Recommended for teacher use", "high", "live-check",
+  paSpecific=True, featured=True, verifiedDate="2026-12-21",
+  districtUseCase="Use as the state-level index when communicating about AI literacy, safety, and school use with families and district teams.",
+  evidenceSummary="Official Commonwealth of Pennsylvania education and AI literacy pages.",
+  curatorNote="The toolkit is a public Commonwealth resource, but its sections and links may evolve; verify the specific audience page before assigning it.",
+  relatedResources=["fw-pde-implementing-ai","fw-pa-ai-k12-guidance","priv-ptac"]),
+
+R("fw-pa-ai-k12-guidance", "AI in K–12 Education",
+  "Commonwealth of Pennsylvania",
+  "https://www.pa.gov/agencies/education/ai-digital-media-literacy/ai-in-k-12-education",
+  "framework-guidance",
+  "Pennsylvania guidance covering instructional value, inaccurate outputs, privacy, bias, accessibility, student agency, human review, and why public AI tools are not the same as district-approved tools.",
+  ["Pennsylvania-Specific Resources", "AI Literacy Foundations", "Privacy and Student Data", "Digital Citizenship", "Teacher Planning and Productivity"],
+  ["Classroom Teacher", "District Administrator", "Family / Caregiver", "Student", "Technology Director"],
+  ["K-12 Adaptable", "District / System Level", "Educator / Adult"],
+  "Recommended with district review", "high", "live-check",
+  paSpecific=True, featured=True, verifiedDate="2026-12-21",
+  districtUseCase="Use as a plain-language companion to PDE's implementation guidance when drafting local expectations for public and district-supported AI tools.",
+  evidenceSummary="Official Commonwealth of Pennsylvania AI in K–12 guidance.",
+  curatorNote="This is guidance, not a district approval list or a substitute for local privacy, procurement, accessibility, and instructional review.",
+  relatedResources=["fw-pde-implementing-ai","priv-ftc-coppa","priv-ptac"]),
+
+R("fw-used-responsible-edtech-2026", "Responsible Use of Education Technology in the Classroom (2026)",
+  "U.S. Department of Education, Office of Educational Technology",
+  "https://www.ed.gov/about/news/press-release/us-department-of-education-releases-guidance-responsible-use-of-education-technology-classroom",
+  "framework-guidance",
+  "August 2026 federal guidance for states, districts, educators, families, and providers emphasizing educator-led, ethical, accessible, transparent, evidence-oriented, and student-data-protective technology use.",
+  ["District Policy and Governance", "AI Literacy Foundations", "Research and Evidence", "Privacy and Student Data", "Administrator Resources"],
+  ["District Administrator", "Technology Director", "School Board", "Classroom Teacher"],
+  ["District / System Level", "Educator / Adult"],
+  "Recommended with district review", "high", "live-check",
+  verifiedDate="2026-12-21", featured=True,
+  districtUseCase="Use the five-question decision frame to keep tool adoption tied to a learning problem, audience, duration, and evidence of benefit.",
+  evidenceSummary="Official U.S. Department of Education press release and guidance reference.",
+  curatorNote="The linked page is a release/landing page; follow its full-letter link before citing detailed requirements.",
+  relatedResources=["fw-used-ai-toolkit","fw-pde-implementing-ai","res-rel-ai-planning-protocols-2026"]),
+
+R("pol-cosn-responsible-technology-2026", "Setting Conditions for Success: Guidelines for Responsible Use of Technology for Schools (2026)",
+  "CoSN, ATLIS, ISTE+ASCD, and Digital Citizenship Coalition",
+  "https://www.cosn.org/tools-and-resources/resource/setting-conditions-for-success-guidelines-for-responsible-use-of-technology-for-schools/",
+  "policy-governance",
+  "The 2026 third edition helps K–12 systems set practical expectations for responsible technology use, digital citizenship, generative AI, student well-being, transparency, and privacy governance.",
+  ["District Policy and Governance", "Digital Citizenship", "Privacy and Student Data", "AI Literacy Foundations", "Technology Director Resources"],
+  ["District Administrator", "Technology Director", "School Board", "Classroom Teacher", "Family / Caregiver"],
+  ["District / System Level", "Educator / Adult"],
+  "Recommended with district review", "high", "live-check",
+  verifiedDate="2026-12-21", featured=True,
+  districtUseCase="Use alongside local AUP work to develop plain-language Responsible Use Agreements and shared expectations for students and families.",
+  evidenceSummary="Public 2026 guidance published by the participating national education organizations.",
+  curatorNote="This complements local policy; it does not replace board policy, procurement, privacy, or accessibility review.",
+  relatedResources=["pol-cosn-ai","pol-cosn-cgcs-checklist","priv-sdpc"]),
+
+R("res-rel-ai-planning-protocols-2026", "AI Planning Protocols for District Leaders",
+  "REL Northwest / Institute of Education Sciences",
+  "https://nces.ed.gov/use-work/resource-library/resource/other-resource/helping-district-leaders-make-informed-decisions-about-ai",
+  "research-report",
+  "A 2026 planning guide with protocols for decision rights, classroom alignment, privacy and tool risk, school readiness, communication, and monitoring AI policy implementation.",
+  ["District Policy and Governance", "Research and Evidence", "Privacy and Student Data", "Administrator Resources", "Technology Director Resources"],
+  ["District Administrator", "Technology Director", "Curriculum Director", "School Board"],
+  ["District / System Level"],
+  "Recommended with district review", "high", "live-check",
+  verifiedDate="2026-12-21", featured=True,
+  districtUseCase="Use as a facilitated leadership protocol when a district needs to move from broad AI questions to documented decisions and a monitoring plan.",
+  evidenceSummary="Official IES resource-library entry for a 2026 REL Northwest guide.",
+  curatorNote="The landing page should be checked for the current downloadable guide before workshop use.",
+  relatedResources=["fw-pde-implementing-ai","fw-used-responsible-edtech-2026","priv-ptac"]),
 ]
 
 # =====================================================================
@@ -1440,7 +1518,7 @@ COLLECTIONS = [
 {"id": "col-policy-starter", "title": "District AI Policy Starter Pack",
  "description": "The document stack for going from no policy to board-ready policy, PA-flavored.",
  "audience": ["District Administrator", "School Board", "Technology Director"],
- "resourceIds": ["fw-pde-implementing-ai", "fw-used-ai-toolkit", "fw-teachai-toolkit", "pol-aifored-tracker", "pol-cosn-cgcs-checklist", "pol-psba", "iu-aup-template"]},
+ "resourceIds": ["fw-pde-implementing-ai", "fw-pa-ai-k12-guidance", "fw-used-ai-toolkit", "fw-used-responsible-edtech-2026", "fw-teachai-toolkit", "pol-aifored-tracker", "pol-cosn-cgcs-checklist", "pol-psba", "iu-aup-template"]},
 
 {"id": "col-privacy-data", "title": "Privacy and Student Data",
  "description": "The verification layer: independent privacy evaluations, DPA registries, and the actual federal rules.",
@@ -1475,12 +1553,24 @@ COLLECTIONS = [
 {"id": "col-pa-connections", "title": "Pennsylvania Connections",
  "description": "The PA-specific layer: state guidance, standards, special education support, privacy alliance, and educator community.",
  "audience": ["District Administrator", "Classroom Teacher", "Technology Director"],
- "resourceIds": ["fw-pde-implementing-ai", "pa-sas-steels", "acc-pattan", "priv-sdpc", "pd-kti", "pol-psba"]},
+ "resourceIds": ["fw-pde-implementing-ai", "fw-pa-ai-literacy-toolkit", "fw-pa-ai-k12-guidance", "pa-sas-steels", "acc-pattan", "priv-sdpc", "pd-kti", "pol-psba"]},
 
 {"id": "col-admin-toolkit", "title": "Administrator Toolkit",
  "description": "Board-ready evidence, governance frameworks, and funding guidance for system leaders.",
  "audience": ["District Administrator", "Building Administrator", "School Board"],
  "resourceIds": ["fw-used-ai-toolkit", "fw-used-dcl-2025", "res-rand-ai", "pol-aifored-tracker", "pol-cosn-ai", "res-hai-index"]},
+
+{"id": "col-workshop-ai-january-2027", "title": "Jan 27 · AI Collaborative: Build & Design",
+ "description": "A practical starting point for responsible experimentation, educator workflows, privacy-aware prototyping, and evaluating a first useful idea.",
+ "audience": ["Classroom Teacher", "Instructional Coach", "Technology Director"],
+ "resourceIds": ["fw-pa-ai-k12-guidance", "fw-pde-implementing-ai", "tool-chatgpt-teachers", "tool-diffit", "ct-teachable-machine", "priv-ptac"],
+ "workshop": {"date": "January 27, 2027", "eventId": "ai-collab-january-2027", "eventUrl": "events.html#professional-learning", "phases": ["Explore before: frame a real problem and review privacy guardrails.", "Use during: prototype, test, and keep a human in the loop.", "Take back: document what worked, what failed, and what needs district review."]}},
+
+{"id": "col-workshop-ai-march-2027", "title": "Mar 31 · AI Collaborative: Test, Refine & Share",
+ "description": "A feedback-oriented pathway for testing AI-generated outputs, refining a resource, and sharing a privacy-aware practice with colleagues.",
+ "audience": ["Classroom Teacher", "Instructional Coach", "Curriculum Director"],
+ "resourceIds": ["fw-used-responsible-edtech-2026", "pol-cosn-responsible-technology-2026", "res-rel-ai-planning-protocols-2026", "int-aias", "eval-commonsense-ai-ratings", "fw-pa-ai-k12-guidance"],
+ "workshop": {"date": "March 31, 2027", "eventId": "ai-collab-march-2027", "eventUrl": "events.html#professional-learning", "phases": ["Explore before: choose a success criterion and an output to evaluate.", "Use during: test with a colleague, check accuracy, usefulness, access, and privacy.", "Take back: share the refined resource with its limits and next review date."]}},
 ]
 
 # =====================================================================
@@ -1668,9 +1758,12 @@ def main():
         f.write(js_wrap("aiEdtechResources", RECORDS))
     with open(os.path.join(OUT, "featuredCollections.js"), "w", encoding="utf-8") as f:
         f.write(js_wrap("aiEdtechCollections", COLLECTIONS))
+    os.makedirs(BROWSER_OUT, exist_ok=True)
+    for jsfile in ("aiEdtechResources.js", "featuredCollections.js"):
+        shutil.copyfile(os.path.join(OUT, jsfile), os.path.join(BROWSER_OUT, jsfile))
     rows = to_csv_rows(RECORDS)
     with open(os.path.join(OUT, "aiEdtechResources.csv"), "w", encoding="utf-8", newline="") as f:
-        csv.writer(f).writerows(rows)
+        csv.writer(f, lineterminator="\n").writerows(rows)
     stats = build_stats()
     with open(os.path.join(os.path.dirname(OUT), "STATS.md"), "w", encoding="utf-8") as f:
         f.write(stats)

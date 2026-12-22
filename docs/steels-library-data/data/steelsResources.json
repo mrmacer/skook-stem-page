@@ -2228,5 +2228,309 @@
       "code-org",
       "pdesas-portal"
     ]
+  },
+  {
+    "id": "steels-vocabulary-appendix",
+    "title": "K–12 Science Curriculum Framework Vocabulary Appendix (Revised 10/2026)",
+    "description": "PDE's vocabulary companion to the K–12 STEELS Science Curriculum Frameworks. It organizes Life, Physical, and Earth & Space Science terms, plus Crosscutting Concept and Science and Engineering Practice vocabulary, by grade band and course.",
+    "publisher": "Pennsylvania Department of Education",
+    "url": "https://files5.pdesas.org/127018145014058253059105249198197170160026110103/Download.ashx?hash=2.2",
+    "gradeBands": [
+      "K-2",
+      "3-5",
+      "6-8",
+      "9-12"
+    ],
+    "steelsDomains": [
+      "3.1",
+      "3.2",
+      "3.3",
+      "Cross-domain"
+    ],
+    "disciplinaryCoreIdeas": [],
+    "sciencePractices": [],
+    "crosscuttingConcepts": [],
+    "keywords": [
+      "vocabulary",
+      "curriculum framework",
+      "academic language",
+      "vertical alignment",
+      "SEP",
+      "CCC"
+    ],
+    "resourceType": "Official standards & guidance",
+    "access": "Free",
+    "paSpecific": true,
+    "featured": true,
+    "recommendedPathways": [
+      "beginner-teacher",
+      "instructional-coach",
+      "administrator"
+    ],
+    "estimatedTime": "Planning reference",
+    "reviewDate": "2026-12-21",
+    "confidence": "High",
+    "notes": "Official PDE appendix dated October 2026. Use it to plan intentional vocabulary development in context, not as an isolated word list. Verified via the current STEELS Hub.",
+    "relatedResources": [
+      "sas-steels-hub",
+      "steels-curriculum-frameworks"
+    ]
+  },
+  {
+    "id": "steels-content-progressions-ccc",
+    "title": "STEELS Crosscutting Concepts Content Progressions (Revised 8/2026)",
+    "description": "PDE's K–12 progression for Crosscutting Concepts, linked from the current STEELS Curriculum Framework section.",
+    "publisher": "Pennsylvania Department of Education",
+    "url": "https://files5.pdesas.org/172039105117126167250242046141018201021190225171/Download.ashx?hash=2.2",
+    "gradeBands": [
+      "K-2",
+      "3-5",
+      "6-8",
+      "9-12"
+    ],
+    "steelsDomains": [
+      "Cross-domain"
+    ],
+    "disciplinaryCoreIdeas": [],
+    "sciencePractices": [],
+    "crosscuttingConcepts": [],
+    "keywords": [
+      "crosscutting concepts",
+      "progression",
+      "curriculum framework"
+    ],
+    "resourceType": "Official standards & guidance",
+    "access": "Free",
+    "paSpecific": true,
+    "featured": false,
+    "recommendedPathways": [
+      "instructional-coach",
+      "administrator"
+    ],
+    "estimatedTime": "Planning reference",
+    "reviewDate": "2026-12-21",
+    "confidence": "High",
+    "notes": "Current public PDF linked from the PDE STEELS Hub; revised August 2026. Verified via the current hub.",
+    "relatedResources": [
+      "sas-steels-hub",
+      "steels-curriculum-frameworks"
+    ]
+  },
+  {
+    "id": "steels-content-progressions-sep",
+    "title": "STEELS Science and Engineering Practices Content Progressions (Revised 8/2026)",
+    "description": "PDE's K–12 progression for Science and Engineering Practices, linked from the current STEELS Curriculum Framework section.",
+    "publisher": "Pennsylvania Department of Education",
+    "url": "https://files5.pdesas.org/039037012026180224194252089205070017087019096159/Download.ashx?hash=2.2",
+    "gradeBands": [
+      "K-2",
+      "3-5",
+      "6-8",
+      "9-12"
+    ],
+    "steelsDomains": [
+      "Cross-domain"
+    ],
+    "disciplinaryCoreIdeas": [],
+    "sciencePractices": [],
+    "crosscuttingConcepts": [],
+    "keywords": [
+      "science and engineering practices",
+      "SEPs",
+      "progression",
+      "curriculum framework"
+    ],
+    "resourceType": "Official standards & guidance",
+    "access": "Free",
+    "paSpecific": true,
+    "featured": false,
+    "recommendedPathways": [
+      "instructional-coach",
+      "administrator"
+    ],
+    "estimatedTime": "Planning reference",
+    "reviewDate": "2026-12-21",
+    "confidence": "High",
+    "notes": "Current public PDF linked from the PDE STEELS Hub; revised August 2026. Verified via the current hub.",
+    "relatedResources": [
+      "sas-steels-hub",
+      "steels-curriculum-frameworks"
+    ]
+  },
+  {
+    "id": "steels-classroom-implementation-descriptors",
+    "title": "STEELS Classroom Implementation Descriptors for Students and Teachers",
+    "description": "PDE's classroom-facing Innovation Configuration map describing teacher and student actions associated with multidimensional, phenomenon- or problem-driven, student-centered STEELS learning.",
+    "publisher": "Pennsylvania Department of Education",
+    "url": "https://files5.pdesas.org/020199116031009112051209143178061109019044229092/Download.ashx?hash=2.2",
+    "gradeBands": [
+      "K-2",
+      "3-5",
+      "6-8",
+      "9-12"
+    ],
+    "steelsDomains": [
+      "Cross-domain",
+      "Three-Dimensional Teaching",
+      "Professional Learning"
+    ],
+    "disciplinaryCoreIdeas": [],
+    "sciencePractices": [
+      "All SEPs"
+    ],
+    "crosscuttingConcepts": [
+      "All CCCs"
+    ],
+    "keywords": [
+      "implementation descriptors",
+      "classroom practice",
+      "student-centered",
+      "phenomena",
+      "observation"
+    ],
+    "resourceType": "Official standards & guidance",
+    "access": "Free",
+    "paSpecific": true,
+    "featured": true,
+    "recommendedPathways": [
+      "instructional-coach",
+      "administrator"
+    ],
+    "estimatedTime": "Reference; use for reflection and coaching",
+    "reviewDate": "2026-12-21",
+    "confidence": "High",
+    "notes": "Official PDE PDF. It is a support and reflection resource, not a formal teacher-evaluation instrument. Verified via the current STEELS Hub.",
+    "relatedResources": [
+      "steels-implementation-descriptors-guidance",
+      "steels-coaching-tool",
+      "sas-steels-hub"
+    ]
+  },
+  {
+    "id": "steels-implementation-descriptors-guidance",
+    "title": "Guidance Document: Pennsylvania STEELS Classroom Implementation Descriptors",
+    "description": "PDE guidance explaining how the Classroom Implementation Descriptors are organized, what they can support, and what they should and should not be used for.",
+    "publisher": "Pennsylvania Department of Education",
+    "url": "https://files5.pdesas.org/116196154240014000036034060139225052069249083033/Download.ashx?hash=2.2",
+    "gradeBands": [
+      "K-2",
+      "3-5",
+      "6-8",
+      "9-12"
+    ],
+    "steelsDomains": [
+      "Cross-domain",
+      "Professional Learning"
+    ],
+    "disciplinaryCoreIdeas": [],
+    "sciencePractices": [],
+    "crosscuttingConcepts": [],
+    "keywords": [
+      "implementation guidance",
+      "coaching",
+      "professional learning",
+      "non-evaluative"
+    ],
+    "resourceType": "Official standards & guidance",
+    "access": "Free",
+    "paSpecific": true,
+    "featured": false,
+    "recommendedPathways": [
+      "instructional-coach",
+      "administrator"
+    ],
+    "estimatedTime": "20–30 min read",
+    "reviewDate": "2026-12-21",
+    "confidence": "High",
+    "notes": "The guidance explicitly frames the descriptors as a diagnostic and professional-learning support, not formal teacher evaluation. Verified via the current STEELS Hub.",
+    "relatedResources": [
+      "steels-classroom-implementation-descriptors",
+      "steels-coaching-tool-guidance"
+    ]
+  },
+  {
+    "id": "steels-coaching-tool",
+    "title": "STEELS Coaching Tool",
+    "description": "PDE's coaching protocol for focused, evidence-based conversations about STEELS implementation, organized around pre-observation, observation, and post-observation conversations.",
+    "publisher": "Pennsylvania Department of Education",
+    "url": "https://files5.pdesas.org/234106041055058047071200148132022166058034190119/Download.ashx?hash=2.2",
+    "gradeBands": [
+      "K-2",
+      "3-5",
+      "6-8",
+      "9-12"
+    ],
+    "steelsDomains": [
+      "Cross-domain",
+      "Professional Learning"
+    ],
+    "disciplinaryCoreIdeas": [],
+    "sciencePractices": [],
+    "crosscuttingConcepts": [],
+    "keywords": [
+      "coaching",
+      "observation",
+      "reflection",
+      "non-evaluative",
+      "instructional leadership"
+    ],
+    "resourceType": "Professional learning",
+    "access": "Free",
+    "paSpecific": true,
+    "featured": true,
+    "recommendedPathways": [
+      "instructional-coach",
+      "administrator"
+    ],
+    "estimatedTime": "Use across a coaching cycle",
+    "reviewDate": "2026-12-21",
+    "confidence": "High",
+    "notes": "Official PDE Word document linked from the STEELS Hub. The companion guidance says the tool is non-evaluative and should support teacher growth. Verified via the current hub.",
+    "relatedResources": [
+      "steels-coaching-tool-guidance",
+      "steels-classroom-implementation-descriptors"
+    ]
+  },
+  {
+    "id": "steels-coaching-tool-guidance",
+    "title": "Guidance Document: STEELS Coaching Tool",
+    "description": "PDE guidance for using the STEELS Coaching Tool, including focus-area selection, student evidence, collaborative relationships, and the non-evaluative purpose of the protocol.",
+    "publisher": "Pennsylvania Department of Education",
+    "url": "https://files5.pdesas.org/151023231230139202162251007194119193154093069055/Download.ashx?hash=2.2",
+    "gradeBands": [
+      "K-2",
+      "3-5",
+      "6-8",
+      "9-12"
+    ],
+    "steelsDomains": [
+      "Cross-domain",
+      "Professional Learning"
+    ],
+    "disciplinaryCoreIdeas": [],
+    "sciencePractices": [],
+    "crosscuttingConcepts": [],
+    "keywords": [
+      "coaching guidance",
+      "student evidence",
+      "observation focus",
+      "non-evaluative"
+    ],
+    "resourceType": "Professional learning",
+    "access": "Free",
+    "paSpecific": true,
+    "featured": false,
+    "recommendedPathways": [
+      "instructional-coach",
+      "administrator"
+    ],
+    "estimatedTime": "15–20 min read",
+    "reviewDate": "2026-12-21",
+    "confidence": "High",
+    "notes": "Official PDE PDF linked from the STEELS Hub. It pairs the coaching cycle with the Classroom Implementation Descriptors and emphasizes evidence of student actions. Verified via the current hub.",
+    "relatedResources": [
+      "steels-coaching-tool",
+      "steels-classroom-implementation-descriptors"
+    ]
   }
 ]

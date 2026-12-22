@@ -600,6 +600,13 @@
   display: grid;
   align-content: start;
   gap: 10px;
+  min-width: 0;
+}
+
+.ai-library-page .trust-actions .btn {
+  width: 100%;
+  white-space: normal;
+  text-align: center;
 }
 
 .ai-library-page .trust-panel p,

@@ -35,12 +35,14 @@
     "beginner-teacher": "Beginner Teacher", "instructional-coach": "Instructional Coach",
     administrator: "Administrator", elementary: "Elementary", middle: "Middle School", high: "High School"
   };
-  const FEATURED_COLLECTION_IDS = ["new-to-steels", "ready-monday-morning", "environmental-literacy", "engineering", "assessment", "schuylkill-county"];
+  const FEATURED_COLLECTION_IDS = ["new-to-steels", "ready-monday-morning", "environmental-literacy", "engineering"];
+  const PAGE_SIZE = 12;
   const TRAINING_IDS = ["dcnr-watershed-education", "dcnr-educator-pd", "project-learning-tree", "da-vinci-steels-pd"];
   const NOAA_WARNING = "Some modules may be temporarily unavailable following a site migration. Check availability before assigning.";
   const state = {
     query: "", collection: null, grades: new Set(), domains: new Set(),
-    types: new Set(), access: new Set(), paOnly: false
+    types: new Set(), access: new Set(), paOnly: false,
+    visibleCount: PAGE_SIZE, expandedResource: null
   };
 
   const byId = (id) => document.getElementById(id);
@@ -141,6 +143,11 @@
     return asArray(collection.resourceIds).filter((id) => ids.has(id));
   }
 
+  function resetResultView() {
+    state.visibleCount = PAGE_SIZE;
+    state.expandedResource = null;
+  }
+
   function collectionButton(collection) {
     const count = validCollectionResources(collection).length;
     return `<button type="button" class="collection-button" data-collection="${escapeHtml(collection.id)}" aria-pressed="false">
@@ -174,9 +181,11 @@
     const secondary = featuredCollections.filter((collection) => !FEATURED_COLLECTION_IDS.includes(collection.id) && !collection.workshop);
     byId("featuredCollections").innerHTML = primary.map(collectionButton).join("");
     byId("moreCollections").innerHTML = secondary.map(collectionButton).join("");
+    byId("collectionCount").textContent = ` (${primary.length + secondary.length})`;
     document.querySelectorAll(".collection-button").forEach((button) => {
       button.addEventListener("click", () => {
         state.collection = state.collection === button.dataset.collection ? null : button.dataset.collection;
+        resetResultView();
         syncCollectionState();
         renderResults();
         byId("resultsHeading").scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
@@ -206,6 +215,7 @@
         const set = state[button.dataset.group];
         set.has(button.dataset.value) ? set.delete(button.dataset.value) : set.add(button.dataset.value);
         button.setAttribute("aria-pressed", String(set.has(button.dataset.value)));
+        resetResultView();
         renderResults();
       });
     });
@@ -243,6 +253,8 @@
     const confidenceLabel = resource.confidence === "Medium" ? "Verification follow-up scheduled" : "Reviewed link";
     const confidenceClass = resource.confidence === "Medium" ? "follow-up" : "confidence";
     const warning = resource.id === "noaa-data-in-classroom" ? `<p class="resource-warning"><strong>Availability note:</strong> ${NOAA_WARNING}</p>` : "";
+    const expanded = state.expandedResource === resource.id;
+    const expandedId = `resource-expanded-${resource.id}`;
     const related = asArray(resource.relatedResources).map((id) => steelsResources.find((item) => item.id === id)).filter(Boolean);
     const details = [
       resource.notes ? `<div><strong>Curator note</strong><p>${escapeHtml(resource.notes)}</p></div>` : "",
@@ -256,7 +268,26 @@
       related.length ? `<div><strong>Related resources</strong><div class="related-links">${related.map((item) => `<button type="button" class="related-button" data-related-id="${escapeHtml(item.id)}">Show ${escapeHtml(item.title)}</button>`).join("")}</div></div>` : ""
     ].filter(Boolean).join("");
 
-    return `<article class="resource-card" id="resource-${escapeHtml(resource.id)}" tabindex="-1" style="--domain-color:${DOMAIN_COLORS[domain] || "#8b1a2e"}">
+    const compactTags = [
+      ...asArray(resource.steelsDomains).slice(0, 1).map((value) => DOMAIN_LABELS[value] || value),
+      resource.resourceType
+    ].filter(Boolean).map((value) => `<span class="meta-chip">${escapeHtml(value)}</span>`).join("");
+    const expandedContent = `
+      <p class="resource-full-description">${escapeHtml(resource.description)}</p>
+      <div class="metadata-block">
+        <p><strong>Grades:</strong> ${asArray(resource.gradeBands).map((value) => escapeHtml(value.replace("-", "–"))).join(", ") || "Not specified"}</p>
+        <p><strong>Domains:</strong> ${asArray(resource.steelsDomains).map((value) => escapeHtml(DOMAIN_LABELS[value] || value)).join(", ") || "Not specified"}</p>
+        <p><strong>Type:</strong> ${escapeHtml(resource.resourceType)}</p>
+        ${resource.estimatedTime ? `<p><strong>Estimated time:</strong> ${escapeHtml(resource.estimatedTime)}</p>` : ""}
+      </div>
+      <div class="resource-tags">${asArray(resource.steelsDomains).map((value) => `<span class="meta-chip">${escapeHtml(DOMAIN_LABELS[value] || value)}</span>`).join("")}</div>
+      ${warning}
+      <div class="resource-actions">
+        <a class="btn btn-primary btn-sm" href="${escapeHtml(resource.url)}" target="_blank" rel="noopener noreferrer">Visit Resource <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
+      <details class="resource-details"><summary>More Details</summary><div class="details-content">${details}</div></details>`;
+
+    return `<article class="resource-card${expanded ? " is-expanded" : ""}" id="resource-${escapeHtml(resource.id)}" tabindex="-1" style="--domain-color:${DOMAIN_COLORS[domain] || "#8b1a2e"}" data-resource-id="${escapeHtml(resource.id)}">
       <div class="resource-kicker">
         <span class="meta-chip">${escapeHtml(ACCESS_LABELS[resource.access] || resource.access)}</span>
         ${resource.paSpecific ? '<span class="meta-chip pa">Pennsylvania-specific</span>' : ""}
@@ -265,27 +296,24 @@
       <h3>${escapeHtml(resource.title)}</h3>
       <p class="resource-publisher">${escapeHtml(resource.publisher)}</p>
       <p class="resource-description">${escapeHtml(resource.description)}</p>
+      <div class="resource-tags compact-tags">${compactTags}</div>
       ${usefulnessMarkup(resource)}
-      <div class="metadata-block">
-        <p><strong>Grades:</strong> ${asArray(resource.gradeBands).map((value) => escapeHtml(value.replace("-", "–"))).join(", ")}</p>
-        <p><strong>Domains:</strong> ${asArray(resource.steelsDomains).map((value) => escapeHtml(DOMAIN_LABELS[value] || value)).join(", ")}</p>
-        <p><strong>Type:</strong> ${escapeHtml(resource.resourceType)}</p>
-        ${resource.estimatedTime ? `<p><strong>Estimated time:</strong> ${escapeHtml(resource.estimatedTime)}</p>` : ""}
-      </div>
-      ${warning}
-      <div class="resource-actions">
-        <a class="btn btn-primary btn-sm" href="${escapeHtml(resource.url)}" target="_blank" rel="noopener noreferrer">Visit Resource <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-      </div>
-      <details class="resource-details"><summary>More Details</summary><div class="details-content">${details}</div></details>
+      <button type="button" class="resource-expand-toggle" aria-expanded="${String(expanded)}" aria-controls="${escapeHtml(expandedId)}">${expanded ? "Collapse Details" : "View Details"}</button>
+      <div id="${escapeHtml(expandedId)}" class="resource-expanded" ${expanded ? "" : "hidden"}>${expandedContent}</div>
     </article>`;
   }
 
   function renderResults() {
     const results = steelsResources.filter(matches);
-    byId("resourceGrid").innerHTML = results.map(resourceCard).join("");
+    const visible = results.slice(0, state.visibleCount);
+    byId("resourceGrid").innerHTML = visible.map(resourceCard).join("");
     byId("resourceGrid").hidden = results.length === 0;
     byId("emptyResults").hidden = results.length !== 0;
-    byId("resultCount").textContent = `Showing ${results.length} of ${steelsResources.length} resources`;
+    byId("resultCount").textContent = `Showing ${visible.length} of ${results.length} matching resources`;
+    const pagination = byId("resultsPagination");
+    const remaining = results.length - visible.length;
+    pagination.hidden = remaining <= 0;
+    if (remaining > 0) byId("showMore").textContent = `Show ${Math.min(PAGE_SIZE, remaining)} More`;
     renderActiveFilters();
     bindUsefulnessControls();
     document.querySelectorAll(".related-button").forEach((button) => button.addEventListener("click", () => showRelatedResource(button.dataset.relatedId)));
@@ -310,6 +338,7 @@
     const items = activeFilterItems();
     byId("activeFilters").innerHTML = items.map((item) => `<button type="button" class="active-chip" data-remove-group="${item.group}" data-remove-value="${escapeHtml(item.value)}" aria-label="Remove ${escapeHtml(item.label)} filter">${escapeHtml(item.label)} ×</button>`).join("");
     byId("clearFilters").hidden = items.length === 0;
+    byId("activeFilterCount").textContent = `${items.length} active`;
     document.querySelectorAll(".active-chip").forEach((button) => button.addEventListener("click", () => removeFilter(button.dataset.removeGroup, button.dataset.removeValue)));
   }
 
@@ -323,11 +352,13 @@
         if (button.dataset.value === value) button.setAttribute("aria-pressed", "false");
       });
     }
+    resetResultView();
     renderResults();
   }
 
   function clearAll() {
     state.query = ""; state.collection = null; state.paOnly = false;
+    resetResultView();
     state.grades.clear(); state.domains.clear(); state.types.clear(); state.access.clear();
     byId("librarySearch").value = ""; byId("paFilter").checked = false;
     document.querySelectorAll(".filter-button").forEach((button) => button.setAttribute("aria-pressed", "false"));
@@ -337,6 +368,9 @@
 
   function showRelatedResource(id) {
     clearAll();
+    state.visibleCount = Math.max(PAGE_SIZE, steelsResources.findIndex((item) => item.id === id) + 1);
+    state.expandedResource = id;
+    renderResults();
     window.requestAnimationFrame(() => {
       const card = byId(`resource-${id}`);
       if (!card) return;
@@ -372,11 +406,39 @@
     let searchTimer;
     byId("librarySearch").addEventListener("input", (event) => {
       window.clearTimeout(searchTimer);
-      searchTimer = window.setTimeout(() => { state.query = event.target.value.trim(); renderResults(); }, 180);
+      searchTimer = window.setTimeout(() => { state.query = event.target.value.trim(); resetResultView(); renderResults(); }, 180);
     });
-    byId("paFilter").addEventListener("change", (event) => { state.paOnly = event.target.checked; renderResults(); });
+    byId("paFilter").addEventListener("change", (event) => { state.paOnly = event.target.checked; resetResultView(); renderResults(); });
     byId("clearFilters").addEventListener("click", clearAll);
     byId("emptyClear").addEventListener("click", clearAll);
+    byId("showMore").addEventListener("click", () => {
+      state.visibleCount += PAGE_SIZE;
+      renderResults();
+    });
+    byId("resourceGrid").addEventListener("click", (event) => {
+      const expand = event.target.closest(".resource-expand-toggle");
+      if (!expand) return;
+      const card = expand.closest(".resource-card");
+      const resourceId = card.dataset.resourceId;
+      const nextExpanded = state.expandedResource !== resourceId;
+      document.querySelectorAll(".resource-card.is-expanded").forEach((openCard) => {
+        openCard.classList.remove("is-expanded");
+        const openButton = openCard.querySelector(".resource-expand-toggle");
+        const openPanel = openCard.querySelector(".resource-expanded");
+        if (openButton) {
+          openButton.setAttribute("aria-expanded", "false");
+          openButton.textContent = "View Details";
+        }
+        if (openPanel) openPanel.hidden = true;
+      });
+      state.expandedResource = nextExpanded ? resourceId : null;
+      if (nextExpanded) {
+        card.classList.add("is-expanded");
+        expand.setAttribute("aria-expanded", "true");
+        expand.textContent = "Collapse Details";
+        card.querySelector(".resource-expanded").hidden = false;
+      }
+    });
     renderResults();
   });
 }());

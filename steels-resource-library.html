@@ -204,8 +204,8 @@
             <p class="section-subtitle">Choose a collection to narrow the library to a practical starting point.</p>
           </div>
           <div id="featuredCollections" class="collection-grid"></div>
-          <details class="more-collections">
-            <summary>Browse more collections</summary>
+          <details id="moreCollectionsPanel" class="more-collections">
+            <summary>Browse All Collections <span id="collectionCount" aria-hidden="true"></span></summary>
             <div id="moreCollections" class="collection-grid collection-grid-secondary"></div>
           </details>
           <p id="collectionDescription" class="collection-description" aria-live="polite"></p>
@@ -222,13 +222,18 @@
             <label for="librarySearch">Keyword search</label>
             <input id="librarySearch" type="search" placeholder="Try watershed, assessment, engineering…" autocomplete="off">
           </div>
-          <div class="filter-layout">
-            <fieldset><legend>Grade band</legend><div id="gradeFilters" class="filter-buttons"></div></fieldset>
-            <fieldset><legend>STEELS domain</legend><div id="domainFilters" class="filter-buttons"></div></fieldset>
-            <fieldset><legend>Resource type</legend><div id="typeFilters" class="filter-buttons"></div></fieldset>
-            <fieldset><legend>Access</legend><div id="accessFilters" class="filter-buttons"></div></fieldset>
-          </div>
-          <label class="pa-filter"><input id="paFilter" type="checkbox"> Pennsylvania-specific resources only</label>
+          <details id="filterPanel" class="filter-panel">
+            <summary><span>Tags &amp; Filters</span><span id="activeFilterCount" class="active-filter-count">0 active</span></summary>
+            <div class="filter-panel-content">
+              <div class="filter-layout">
+                <fieldset><legend>Grade band</legend><div id="gradeFilters" class="filter-buttons"></div></fieldset>
+                <fieldset><legend>STEELS domain</legend><div id="domainFilters" class="filter-buttons"></div></fieldset>
+                <fieldset><legend>Resource type</legend><div id="typeFilters" class="filter-buttons"></div></fieldset>
+                <fieldset><legend>Access</legend><div id="accessFilters" class="filter-buttons"></div></fieldset>
+              </div>
+              <label class="pa-filter"><input id="paFilter" type="checkbox"> Pennsylvania-specific resources only</label>
+            </div>
+          </details>
           <div class="active-filter-bar">
             <div id="activeFilters" class="active-filters" aria-label="Active filters"></div>
             <button id="clearFilters" class="clear-filters" type="button" hidden>Clear All</button>
@@ -246,6 +251,9 @@
             <p id="resultCount" class="result-count" aria-live="polite"></p>
           </div>
           <div id="resourceGrid" class="resource-grid"></div>
+          <div id="resultsPagination" class="results-pagination" hidden>
+            <button id="showMore" class="btn btn-secondary" type="button">Show 12 More</button>
+          </div>
           <div id="emptyResults" class="empty-results" aria-live="polite" hidden>
             <h3>No resources match those filters.</h3>
             <p>Try removing one or more filters or using a broader search term.</p>

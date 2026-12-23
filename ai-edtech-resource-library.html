@@ -216,6 +216,10 @@
             <p class="section-subtitle">Choose a practical starting point. Collections narrow the full catalog without duplicating its records.</p>
           </div>
           <div id="featuredCollections" class="collection-grid"></div>
+          <details id="moreCollectionsPanel" class="more-collections">
+            <summary>Browse All Collections <span id="collectionCount" aria-hidden="true"></span></summary>
+            <div id="moreCollections" class="collection-grid collection-grid-secondary"></div>
+          </details>
           <p id="collectionDescription" class="catalog-notice" aria-live="polite" hidden></p>
         </div>
       </section>
@@ -233,8 +237,8 @@
             <input id="librarySearch" type="search" autocomplete="off" placeholder="Search titles, organizations, categories, use cases, privacy notes…" />
           </div>
 
-          <details id="filterPanel" class="filter-panel" open>
-            <summary>Filters</summary>
+          <details id="filterPanel" class="filter-panel">
+            <summary><span>Tags &amp; Filters</span><span id="activeFilterCount" class="active-filter-count">0 active</span></summary>
             <div class="filter-panel-content">
               <div class="filter-layout">
                 <fieldset class="filter-group"><legend>Audience</legend><div id="audienceFilters" class="filter-options"></div></fieldset>
@@ -249,12 +253,12 @@
                 <label class="toggle-filter"><input id="studentFacingFilter" type="checkbox" /> Student-facing only</label>
                 <label class="toggle-filter"><input id="paFilter" type="checkbox" /> Pennsylvania-specific only</label>
               </div>
-              <div class="active-filter-bar">
-                <div id="activeFilters" class="active-filters" aria-label="Active filters"></div>
-                <button id="clearFilters" type="button" class="clear-filters" hidden>Clear All</button>
-              </div>
             </div>
           </details>
+          <div class="active-filter-bar">
+            <div id="activeFilters" class="active-filters" aria-label="Active filters"></div>
+            <button id="clearFilters" type="button" class="clear-filters" hidden>Clear All</button>
+          </div>
         </div>
       </section>
 
@@ -268,6 +272,9 @@
             <p id="resultCount" class="result-count" aria-live="polite">Loading resources…</p>
           </div>
           <div id="resourceGrid" class="resource-grid"></div>
+          <div id="resultsPagination" class="results-pagination" hidden>
+            <button id="showMore" class="btn btn-secondary" type="button">Show 12 More</button>
+          </div>
           <div id="emptyResults" class="empty-results" role="status" aria-live="polite" hidden>
             <h3>No resources match these filters.</h3>
             <p>Try removing one or more filters or changing your search terms.</p>

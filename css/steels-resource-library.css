@@ -200,3 +200,83 @@
   .steels-library-page .collection-button:hover { transform: none; }
   .steels-library-page .usefulness-chevron { transition: none; }
 }
+
+/* Resource Library UX 3.0: progressive disclosure and compact browsing. */
+.steels-library-page .filter-panel {
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  background: var(--white);
+}
+.steels-library-page .filter-panel-content { padding: 6px 20px 20px; }
+.steels-library-page .more-collections { margin-top: 18px; }
+.steels-library-page .more-collections > summary,
+.steels-library-page .filter-panel > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  width: fit-content;
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: var(--radius-full);
+  color: var(--purple-700);
+  font-weight: 800;
+  cursor: pointer;
+}
+.steels-library-page .filter-panel > summary {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  background: var(--gray-50);
+  list-style: none;
+}
+.steels-library-page .filter-panel > summary::-webkit-details-marker,
+.steels-library-page .more-collections > summary::-webkit-details-marker { display: none; }
+.steels-library-page .filter-panel > summary::after,
+.steels-library-page .more-collections > summary::after {
+  content: "⌄";
+  margin-left: auto;
+  font-size: 1.1rem;
+  transition: transform 160ms ease;
+}
+.steels-library-page .filter-panel[open] > summary::after,
+.steels-library-page .more-collections[open] > summary::after { transform: rotate(180deg); }
+.steels-library-page .active-filter-count {
+  margin-left: auto;
+  color: var(--gray-600);
+  font-size: .78rem;
+  font-weight: 800;
+}
+.steels-library-page .active-filter-bar { min-height: 42px; margin-top: 12px; padding-top: 12px; }
+.steels-library-page .resource-description {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+.steels-library-page .tag-list,
+.steels-library-page .resource-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.steels-library-page .resource-card .resource-expand-toggle {
+  align-self: flex-start;
+  min-height: 44px;
+  margin-top: 14px;
+  padding: 9px 15px;
+  border: 1px solid var(--purple-600);
+  border-radius: var(--radius-full);
+  background: var(--white);
+  color: var(--purple-700);
+  font: inherit;
+  font-size: .84rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.steels-library-page .resource-card .resource-expand-toggle:hover { background: var(--purple-100); }
+.steels-library-page .resource-expanded { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--gray-200); }
+.steels-library-page .resource-full-description { color: var(--gray-700); line-height: 1.6; }
+.steels-library-page .resource-expanded .metadata-block { margin-top: 16px; }
+.steels-library-page .resource-expanded .resource-actions { margin-top: 18px; }
+.steels-library-page .results-pagination { display: flex; justify-content: center; margin-top: 28px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .steels-library-page .filter-panel > summary::after,
+  .steels-library-page .more-collections > summary::after { transition: none; }
+}

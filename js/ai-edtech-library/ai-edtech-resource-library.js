@@ -119,6 +119,9 @@
     "Student use requires district approval"
   ]);
 
+  const FEATURED_COLLECTION_COUNT = 4;
+  const PAGE_SIZE = 12;
+
   const state = {
     query: "",
     collection: null,
@@ -130,7 +133,9 @@
     recommendedUse: new Set(),
     verification: new Set(),
     studentFacing: false,
-    paOnly: false
+    paOnly: false,
+    visibleCount: PAGE_SIZE,
+    expandedResource: null
   };
 
   let publicResources = [];
@@ -271,8 +276,14 @@
     return asArray(collection.resourceIds).filter((id) => ids.has(id));
   }
 
+  function resetResultView() {
+    state.visibleCount = PAGE_SIZE;
+    state.expandedResource = null;
+  }
+
   function selectCollection(id) {
     state.collection = state.collection === id ? null : id;
+    resetResultView();
     syncCollectionState();
     renderResults();
     byId("resultsHeading").focus({ preventScroll: true });
@@ -306,7 +317,10 @@
   }
 
   function renderCollections() {
-    byId("featuredCollections").innerHTML = aiEdtechCollections.filter((collection) => !collection.workshop).map((collection) => {
+    const available = aiEdtechCollections.filter((collection) => !collection.workshop);
+    const featured = available.slice(0, FEATURED_COLLECTION_COUNT);
+    const secondary = available.slice(FEATURED_COLLECTION_COUNT);
+    const collectionButton = (collection) => {
       const count = validCollectionResources(collection).length;
       const audience = asArray(collection.audience).join(", ");
       return `<button type="button" class="collection-button" data-collection="${escapeHtml(collection.id)}" aria-pressed="false">
@@ -315,9 +329,18 @@
         ${audience ? `<span class="collection-audience">For: ${escapeHtml(audience)}</span>` : ""}
         <small>${count} ${count === 1 ? "resource" : "resources"}</small>
       </button>`;
-    }).join("");
+    };
+
+    byId("featuredCollections").innerHTML = featured.map(collectionButton).join("");
+    byId("moreCollections").innerHTML = secondary.map(collectionButton).join("");
+    byId("collectionCount").textContent = ` (${available.length})`;
 
     byId("featuredCollections").addEventListener("click", (event) => {
+      const button = event.target.closest(".collection-button");
+      if (!button) return;
+      selectCollection(button.dataset.collection);
+    });
+    byId("moreCollections").addEventListener("click", (event) => {
       const button = event.target.closest(".collection-button");
       if (!button) return;
       selectCollection(button.dataset.collection);
@@ -375,16 +398,19 @@
       input.addEventListener("change", () => {
         const set = state[input.dataset.group];
         input.checked ? set.add(input.value) : set.delete(input.value);
+        resetResultView();
         renderResults();
       });
     });
 
     byId("studentFacingFilter").addEventListener("change", (event) => {
       state.studentFacing = event.target.checked;
+      resetResultView();
       renderResults();
     });
     byId("paFilter").addEventListener("change", (event) => {
       state.paOnly = event.target.checked;
+      resetResultView();
       renderResults();
     });
   }
@@ -534,6 +560,8 @@
     const teacherOnly = resource.studentAccounts === "no";
     const original = isOriginal(resource);
     const planned = isPlanned(resource);
+    const expanded = state.expandedResource === resource.id;
+    const expandedId = `resource-expanded-${resource.id}`;
     const verification = VERIFICATION_LABELS[resource.verificationMethod] || resource.verificationMethod;
     const confidence = CONFIDENCE_LABELS[resource.confidence] || resource.confidence;
     const safeExternalUrl = /^https?:\/\//i.test(resource.url);
@@ -541,42 +569,57 @@
       ? `<a class="btn btn-primary btn-sm" href="contact.html?interest=ai-resource-request">Notify Me / Request This Resource</a>`
       : `<a class="btn btn-primary btn-sm" href="${escapeHtml(resource.url)}" target="_blank" rel="noopener noreferrer">View Resource <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>`;
 
-    return `<article class="resource-card${original ? " original" : ""}" id="resource-${escapeHtml(resource.id)}" tabindex="-1">
-      <div class="resource-kicker">
-        <span class="meta-chip">${escapeHtml(planned ? "In development" : ACCESS_LABELS[resource.access] || resource.access)}</span>
-        <span class="meta-chip ${resource.verificationMethod === "live-check" ? "live" : "pending"}">${escapeHtml(verification)}</span>
-        <span class="meta-chip">${escapeHtml(confidence)}</span>
-        <span class="meta-chip ${student ? "student" : ""}">${student ? "Student-facing" : (teacherOnly ? "Teacher-facing" : "Audience varies")}</span>
-        ${DISTRICT_REVIEW_STATUSES.has(resource.recommendedUse) ? '<span class="meta-chip review">District review required</span>' : ""}
-        ${resource.paSpecific ? '<span class="meta-chip pa">Pennsylvania-specific</span>' : ""}
-        ${original ? `<span class="meta-chip original">STEM@Skook29 Original${planned ? " — Planned" : ""}</span>` : ""}
-      </div>
-      <h3>${escapeHtml(resource.title)}</h3>
-      <p class="resource-organization">${escapeHtml(resource.organization)}</p>
-      <p class="resource-description">${escapeHtml(resource.description)}</p>
+    const criticalStatus = [
+      student ? '<span class="meta-chip student">Student-facing</span>' : (teacherOnly ? '<span class="meta-chip">Teacher-facing</span>' : ""),
+      DISTRICT_REVIEW_STATUSES.has(resource.recommendedUse) ? '<span class="meta-chip review">District review required</span>' : "",
+      resource.paSpecific ? '<span class="meta-chip pa">Pennsylvania-specific</span>' : "",
+      original ? `<span class="meta-chip original">STEM@Skook29 Original${planned ? " — Planned" : ""}</span>` : ""
+    ].filter(Boolean).join("");
+
+    const expandedContent = `
+      <p class="resource-full-description">${escapeHtml(resource.description)}</p>
       <div class="resource-meta">
         <p><strong>Record class:</strong> ${escapeHtml(RECORD_CLASS_LABELS[resource.recordClass] || resource.recordClass)}</p>
         <p><strong>Grades:</strong> ${asArray(resource.gradeBands).map((value) => escapeHtml(value.replaceAll("-", "–"))).join(", ") || "Not specified"}</p>
         <p><strong>Audiences:</strong> ${asArray(resource.audiences).map(escapeHtml).join(", ") || "Not specified"}</p>
         <p><strong>Recommended use:</strong> ${escapeHtml(USE_DISPLAY[resource.recommendedUse] || resource.recommendedUse)}</p>
       </div>
-      ${tagList(resource.categories)}
+      ${tagList(resource.categories, 99)}
       ${resource.pricingSummary ? `<p class="pricing-line"><strong>Access:</strong> ${escapeHtml(resource.pricingSummary)}</p>` : ""}
-      ${usefulnessMarkup(resource)}
       <div class="resource-actions">${resourceAction}</div>
       <details class="resource-details">
         <summary>More Details</summary>
         <div class="details-content">${resourceDetails(resource)}</div>
-      </details>
+      </details>`;
+
+    return `<article class="resource-card${original ? " original" : ""}${expanded ? " is-expanded" : ""}" id="resource-${escapeHtml(resource.id)}" tabindex="-1" data-resource-id="${escapeHtml(resource.id)}">
+      <div class="resource-kicker">
+        <span class="meta-chip">${escapeHtml(planned ? "In development" : ACCESS_LABELS[resource.access] || resource.access)}</span>
+        <span class="meta-chip ${resource.verificationMethod === "live-check" ? "live" : "pending"}">${escapeHtml(verification)}</span>
+        <span class="meta-chip">${escapeHtml(confidence)}</span>
+        ${criticalStatus}
+      </div>
+      <h3>${escapeHtml(resource.title)}</h3>
+      <p class="resource-organization">${escapeHtml(resource.organization)}</p>
+      <p class="resource-description">${escapeHtml(resource.description)}</p>
+      ${tagList(resource.categories, 2)}
+      ${usefulnessMarkup(resource)}
+      <button type="button" class="resource-expand-toggle" aria-expanded="${String(expanded)}" aria-controls="${escapeHtml(expandedId)}">${expanded ? "Collapse Details" : "View Details"}</button>
+      <div id="${escapeHtml(expandedId)}" class="resource-expanded" ${expanded ? "" : "hidden"}>${expandedContent}</div>
     </article>`;
   }
 
   function renderResults() {
     const results = publicResources.filter(matches);
-    byId("resourceGrid").innerHTML = results.map(resourceCard).join("");
+    const visible = results.slice(0, state.visibleCount);
+    byId("resourceGrid").innerHTML = visible.map(resourceCard).join("");
     byId("resourceGrid").hidden = results.length === 0;
     byId("emptyResults").hidden = results.length !== 0;
-    byId("resultCount").textContent = `Showing ${results.length} of ${publicResources.length} resources`;
+    byId("resultCount").textContent = `Showing ${visible.length} of ${results.length} matching resources`;
+    const pagination = byId("resultsPagination");
+    const remaining = results.length - visible.length;
+    pagination.hidden = remaining <= 0;
+    if (remaining > 0) byId("showMore").textContent = `Show ${Math.min(PAGE_SIZE, remaining)} More`;
     renderActiveFilters();
   }
 
@@ -609,6 +652,7 @@
       `<button type="button" class="active-chip" data-remove-group="${escapeHtml(item.group)}" data-remove-value="${escapeHtml(item.value)}" aria-label="Remove ${escapeHtml(item.label)} filter">${escapeHtml(item.label)} ×</button>`
     ).join("");
     byId("clearFilters").hidden = items.length === 0;
+    byId("activeFilterCount").textContent = `${items.length} active`;
   }
 
   function syncFilterControls() {
@@ -627,6 +671,7 @@
     else if (group === "studentFacing") state.studentFacing = false;
     else if (group === "paOnly") state.paOnly = false;
     else if (state[group] instanceof Set) state[group].delete(value);
+    resetResultView();
     syncFilterControls();
     renderResults();
   }
@@ -636,6 +681,7 @@
     state.collection = null;
     state.studentFacing = false;
     state.paOnly = false;
+    resetResultView();
     ["audience", "grade", "category", "recordClass", "access", "recommendedUse", "verification"].forEach((group) => state[group].clear());
     syncFilterControls();
     renderResults();
@@ -645,6 +691,9 @@
     const resource = publicResources.find((item) => item.id === resourceId);
     if (!resource) return;
     clearFilters();
+    state.visibleCount = Math.max(PAGE_SIZE, publicResources.findIndex((item) => item.id === resourceId) + 1);
+    state.expandedResource = resourceId;
+    renderResults();
     requestAnimationFrame(() => {
       const card = byId(`resource-${resourceId}`);
       if (!card) return;
@@ -681,6 +730,7 @@
       window.clearTimeout(searchTimer);
       searchTimer = window.setTimeout(() => {
         state.query = event.target.value.trim();
+        resetResultView();
         renderResults();
       }, 180);
     });
@@ -692,7 +742,35 @@
 
     byId("clearFilters").addEventListener("click", clearFilters);
     byId("emptyClearFilters").addEventListener("click", clearFilters);
+    byId("showMore").addEventListener("click", () => {
+      state.visibleCount += PAGE_SIZE;
+      renderResults();
+    });
     byId("resourceGrid").addEventListener("click", (event) => {
+      const expand = event.target.closest(".resource-expand-toggle");
+      if (expand) {
+        const card = expand.closest(".resource-card");
+        const resourceId = card.dataset.resourceId;
+        const nextExpanded = state.expandedResource !== resourceId;
+        document.querySelectorAll(".resource-card.is-expanded").forEach((openCard) => {
+          openCard.classList.remove("is-expanded");
+          const openButton = openCard.querySelector(".resource-expand-toggle");
+          const openPanel = openCard.querySelector(".resource-expanded");
+          if (openButton) {
+            openButton.setAttribute("aria-expanded", "false");
+            openButton.textContent = "View Details";
+          }
+          if (openPanel) openPanel.hidden = true;
+        });
+        state.expandedResource = nextExpanded ? resourceId : null;
+        if (nextExpanded) {
+          card.classList.add("is-expanded");
+          expand.setAttribute("aria-expanded", "true");
+          expand.textContent = "Collapse Details";
+          card.querySelector(".resource-expanded").hidden = false;
+        }
+        return;
+      }
       const usefulness = event.target.closest(".usefulness-toggle");
       if (usefulness) {
         const panel = byId(usefulness.getAttribute("aria-controls"));

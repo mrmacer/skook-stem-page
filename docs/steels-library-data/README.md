@@ -34,7 +34,7 @@ Collection definitions contain resource IDs only. They never duplicate resource 
 - `usefulnessRationale`: required one-sentence explanation when a rating is present; otherwise `null`.
 - `usefulnessAudience`: optional intended audience or use case.
 - `usefulnessReviewedAt`: actual editorial assessment date; otherwise `null`.
-- Practical usefulness is separate from `confidence` and link verification. Nine owner-approved editorial ratings are canonical; the remaining 47 resources stay unrated until separately reviewed and approved.
+- Practical usefulness is separate from `confidence` and link verification. The current release contains 55 rated resources and one intentionally unrated resource. Ratings remain contextual editorial assessments, not evidence of effectiveness, community votes, district approval, or endorsement.
 - `disciplinaryCoreIdeas` / `sciencePractices` / `crosscuttingConcepts`: tagged where confidently mappable; deliberately empty for portal/PD records rather than falsely tagged. The V2 standards-metadata pass completes these plus specific STEELS codes.
 - `relatedResources`: resource IDs only — all references validated at build time.
 - STEELS alignment is **inferred from NGSS** unless a record's notes state the publisher claims STEELS explicitly (SAS Hub assets, DCNR Watershed Education, Stroud, Da Vinci).
@@ -46,6 +46,10 @@ Collection definitions contain resource IDs only. They never duplicate resource 
 3. Confirm the script reports 56 resources and 20 collections with no validation errors.
 4. The generator copies the new resource data into `js/steels-library/steelsResources.js` and creates `js/steels-library/featuredCollections.js` from the collection definitions. If working from a detached maintenance package, copy those two generated browser files into the same paths in the site repository.
 5. Run `python3 scripts/check_site.py` from the project root and exercise the library filters locally.
+
+The public rating fields are maintained in
+`../resource-library-ratings/PUBLIC_RATINGS.json`; internal research ledgers
+and owner-review worksheets are not part of this release source.
 
 During quarterly reviews, update URLs, `reviewDate`, `confidence`, and `notes`; regenerate `STATS.md`; and resolve the verification queue. The NOAA module-restoration check is next scheduled for October 2026.
 

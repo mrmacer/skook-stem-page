@@ -146,7 +146,7 @@
 .steels-library-page .usefulness-chevron { color: var(--purple-600); font-size: 1.05rem; line-height: 1; transition: transform 160ms ease; }
 .steels-library-page .usefulness-toggle[aria-expanded="true"] .usefulness-chevron { transform: rotate(180deg); }
 .steels-library-page .usefulness-details { max-width: 560px; margin: 7px 0 0 8px; padding: 10px 12px; border-left: 3px solid #e7c56e; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; background: var(--gray-50); color: var(--gray-700); }
-.steels-library-page .usefulness-rationale, .steels-library-page .usefulness-audience, .steels-library-page .usefulness-note { margin-top: 8px; font-size: 0.82rem; line-height: 1.45; }
+.steels-library-page .usefulness-rationale, .steels-library-page .usefulness-audience, .steels-library-page .usefulness-consideration, .steels-library-page .usefulness-note { margin-top: 8px; font-size: 0.82rem; line-height: 1.45; }
 .steels-library-page .usefulness-note { color: var(--gray-600); font-size: 0.76rem; font-style: italic; }
 .steels-library-page .metadata-block { display: grid; gap: 9px; margin-top: 18px; }
 .steels-library-page .metadata-block p { color: var(--gray-700); font-size: 0.84rem; }

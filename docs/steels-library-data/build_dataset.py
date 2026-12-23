@@ -784,6 +784,27 @@ COLLECTIONS = [
   "workshop":{"date":"March 29, 2027","eventId":"recognizing-effective-steels-instruction-2027","eventUrl":"events.html#professional-learning","phases":["Explore before: read the descriptors and non-evaluative guidance.","Use during: collect evidence of teacher and student actions, not judgments.","Take back: select a coaching focus and a concrete reflection step."]}},
 ]
 
+def apply_public_ratings():
+    import os
+    ratings_path = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "resource-library-ratings", "PUBLIC_RATINGS.json"))
+    with open(ratings_path, encoding="utf-8") as handle:
+        ratings = json.load(handle)
+    entries = {row["id"]: row for row in ratings["records"] if row["library"] == "STEELS"}
+    if set(entries) != {resource["id"] for resource in RESOURCES}:
+        raise SystemExit("Public ratings do not exactly match the STEELS source IDs")
+    for resource in RESOURCES:
+        row = entries[resource["id"]]
+        rating = row["usefulnessRating"]
+        if rating is not None and (not isinstance(rating, int) or isinstance(rating, bool) or rating not in (3, 4, 5)):
+            raise SystemExit(f"Invalid public STEELS rating for {resource['id']}")
+        resource["usefulnessRating"] = rating
+        resource["usefulnessRationale"] = row["usefulnessRationale"]
+        resource["usefulnessAudience"] = row["usefulnessAudience"]
+        resource["usefulnessReviewedAt"] = row["usefulnessReviewedAt"]
+
+
+apply_public_ratings()
+
 # ---------------- VALIDATION ----------------
 ids = [r["id"] for r in RESOURCES]
 assert len(ids) == len(set(ids)), "Duplicate resource IDs!"

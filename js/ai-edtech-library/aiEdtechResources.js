@@ -72,7 +72,11 @@ const aiEdtechResources = [
     "verificationMethod": "live-check",
     "confidence": "high",
     "curatorNote": "The single most important PA anchor for this library. PDE guidance is recent; watch for expansion and possible AI endorsement standards for educator preparation.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 5,
+    "usefulnessRationale": "A strong first working document for a Pennsylvania district because it turns AI adoption into concrete questions about vendor terms, data control, accessibility, policy, professional learning, and human review. It is immediately useful for framing a leadership meeting or procurement conversation.",
+    "usefulnessAudience": "PA district and building administrators, technology and curriculum leaders",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "fw-used-ai-toolkit",
@@ -144,7 +148,11 @@ const aiEdtechResources = [
     "verificationMethod": "live-check",
     "confidence": "high",
     "curatorNote": "Landing page verified; federal web reorganizations happen, so re-check the URL quarterly.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The toolkit is unusually actionable for district-level AI governance because its ten modules move from risk safeguards to instructional strategy, educator literacy, policy, and an organization-wide plan. The PDF includes discussion questions, activities, scenario prompts, and a clear audience beyond technology staff. It earns 4/5 rather than 5/5 because it is non-regulatory guidance that requires substantial local interpretation, legal review, and facilitation; it is a planning backbone, not a ready-to-adopt policy or classroom curriculum.",
+    "usefulnessAudience": "District administrators, curriculum and technology leaders, principals, instructional coaches, teachers, families, and community partners",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "fw-used-ocr-ai",
@@ -214,7 +222,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "Document reached via the ED AI guidance landing page; confirm the direct PDF link during first live verification.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "Useful for District administrators, privacy officers, and school boards because Use the official examples to examine bias, disability access, protected groups, and AI-related harm. It is rated 3/5 because the inspected OCR guidance supplies concrete civil-rights examples but explicitly has no force of law and is neither an implementation checklist nor instructional material. Its value is real but narrower and more advisory than the ready-to-use district tools retained as stronger alternatives.",
+    "usefulnessAudience": "District administrators, privacy officers, and school boards",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "fw-used-dcl-2025",
@@ -282,7 +294,11 @@ const aiEdtechResources = [
     "verificationMethod": "live-check",
     "confidence": "high",
     "curatorNote": "Useful in grant narratives, including STEMinPA-adjacent work.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "The 2025 Dear Colleague Letter earns 3/5 as a concise federal funding reference. It identifies permitted examples and principles, but does not provide implementation, procurement, classroom sequence, or outcome evidence.",
+    "usefulnessAudience": "District administrators, curriculum and technology directors, and grant staff",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "fw-teachai-toolkit",
@@ -354,7 +370,11 @@ const aiEdtechResources = [
     "verificationMethod": "live-check",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The toolkit provides adaptable sample language, communication templates, and policy considerations, shortening the path from a blank page to a reviewable district draft. It requires local legal, stakeholder, and implementation review and is not a finished policy.",
+    "usefulnessAudience": "District administrators, curriculum leaders, coaches, and boards",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "fw-ai4k12",
@@ -427,7 +447,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The Five Big Ideas and grade-band progression charts give educators a usable spine for deciding what AI literacy means across grades and for mapping lessons to concepts. It is a framework and resource directory, not a complete curriculum or turnkey sequence.",
+    "usefulnessAudience": "Teachers, curriculum directors, and instructional coaches",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "fw-unesco-students",
@@ -496,7 +520,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "Strong ethics-first counterweight to vendor-driven framings; pair with AI4K12 for U.S. classroom alignment.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The UNESCO student framework is a strong curriculum-planning reference because it defines a coherent progression rather than a list of tools: four competency dimensions and three levels of mastery, with pedagogical guidance and a roadmap for adapting to local readiness. It earns 4/5 because it gives curriculum teams a useful common language and helps prevent AI literacy from collapsing into tool training. It is not a turnkey curriculum, lesson bank, or assessment package, so the implementation burden remains significant and local systems must translate the global framework into age-specific instruction.",
+    "usefulnessAudience": "Curriculum authorities, curriculum directors, AI-literacy planners, teacher educators, and teachers designing age-appropriate AI learning",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "fw-unesco-teachers",
@@ -565,7 +593,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The teacher framework earns 4/5 because it gives professional learning designers a concrete, balanced structure for teacher growth: 15 competencies across five dimensions and three progression levels. The inspected publication also emphasizes that teachers must retain agency and that AI should complement, not replace, educators. It is not a training course, observation rubric, or implementation plan, so leaders still have to create learning experiences, measures, and local policy around it.",
+    "usefulnessAudience": "Teacher educators, instructional coaches, curriculum leaders, professional-learning designers, and teachers building AI competence",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "fw-nist-ai-rmf",
@@ -634,7 +666,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "Not education-specific; best used by tech directors rather than classroom staff.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "NIST AI RMF is valuable as a durable risk-management vocabulary and structure, but it is not education-specific and it does not supply school policy language, classroom activities, or a ready-made assessment. The inspected 1.0 publication describes a voluntary, rights-preserving, use-case-agnostic framework; the core and GenAI Profile add lifecycle functions, suggested actions, and profile concepts that can support procurement and governance. It earns 3/5 for district practical usefulness because translation effort is substantial and education teams will need complementary resources to make the framework operational in a school context.",
+    "usefulnessAudience": "District technology leaders, privacy officers, procurement teams, administrators, and organizations building an AI risk-management process",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "fw-digitalpromise-ai-literacy",
@@ -704,7 +740,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "Verify the current canonical framework URL on first live check; Digital Promise reorganizes initiative pages periodically.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Digital Promise's current AI and emerging-technology work gives educators and systems leaders a practical way to organize AI-literacy conversations, research, and district use cases without reducing the work to tool training. Local alignment and current-page verification remain necessary.",
+    "usefulnessAudience": "Curriculum directors, coaches, and teachers",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "fw-used-2023-report",
@@ -774,7 +814,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "Cite for the 'humans in the loop' framing; use the 2024 toolkit for operational decisions.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "The 2023 report earns 3/5 as foundational policy research. It covers people-in-the-loop, equity, safety/privacy, educator involvement, and effectiveness research, but is not a current implementation toolkit, classroom curriculum, or procurement checklist.",
+    "usefulnessAudience": "District administrators, curriculum and technology directors, researchers, and policy teams",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "cur-commonsense-ai",
@@ -845,7 +889,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 5,
+    "usefulnessRationale": "Free, short, classroom-ready lessons address how AI works, bias, deepfakes, and responsible use with little preparation. They are close to a Monday-morning classroom resource, although local teachers should still check grade fit and sequence.",
+    "usefulnessAudience": "Middle and high school teachers and instructional coaches",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "cur-codeorg-ai",
@@ -918,7 +966,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Structured curriculum and teacher-managed platform support a multi-grade progression from how AI works to ethics and hands-on activity, especially where a district already uses Code.org. Student accounts, platform setup, and the multi-week scope require local implementation and privacy review.",
+    "usefulnessAudience": "Elementary through high-school teachers and computer-science leads",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "cur-dayofai",
@@ -991,7 +1043,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "Free educator registration required to download materials.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 5,
+    "usefulnessRationale": "Day of AI has the strongest practical breadth in this wave: the current curriculum page exposes a PreK–12 progression with concrete grade-band units, standalone lessons, student senate guides, and a 7–12 project-based course. Representative unit pages specify lesson flows, time, materials, and activities such as training a model, examining bias, and evaluating when human judgment should override AI. It earns 5/5 for intended AI-literacy use because it is free, adaptable, developmentally sequenced, and close to classroom-ready. The score is contextual and does not claim independent evidence of learning outcomes; teachers still need an account and local adaptation.",
+    "usefulnessAudience": "PreK–12 classroom teachers, instructional coaches, school leaders, and educators without a computer-science background",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "cur-mit-daily",
@@ -1059,7 +1115,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "Verify current hosting URL on first live check; MIT RAISE has reorganized project pages.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "DAILy earns 4/5 because the official curriculum is purpose-built for AI literacy rather than generic technology use, with lessons developed by MIT researchers and educators, age-banded materials, hands-on activities, and critical examination of real-world AI. It is practical for educators who need a coherent starting point for AI literacy. It is not 5/5 because the teacher must still review the current download path, adapt examples to local context, and provide facilitation; the research evidence inspected describes the curriculum and design more clearly than independent classroom outcomes.",
+    "usefulnessAudience": "K–12 teachers and students introducing AI concepts, social impact, bias, and responsible use",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "cur-aiedu",
@@ -1131,7 +1191,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "Contributor to the TeachAI toolkit; equity framing aligns with the Skook29 access mission.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "aiEDU earns 4/5 because the official curriculum portal offers multiple usable formats, from short low-tech activities to multi-day sequences and projects, with grade bands, subject/topic browsing, scaffolded learning, and practice-based assessments. It is designed for integration across existing subjects and does not require prior AI knowledge. It is not 5/5 because the materials require a free account, current resource availability and quality vary across a large portal, and the evidence inspected was primarily the publisher's curriculum documentation rather than independent classroom evaluation.",
+    "usefulnessAudience": "K–12 teachers, instructional coaches, after-school leaders, and school teams building AI readiness across subjects",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "cur-experience-ai",
@@ -1201,7 +1265,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "One of the few curricula reviewed by working ML researchers rather than only educators.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Free lessons, plans, slides, worksheets, videos, and educator training supply a technically grounded path for teaching machine-learning concepts without student accounts. The technical focus may need adaptation for younger learners, non-CS classes, or local standards.",
+    "usefulnessAudience": "Middle and high school teachers and instructional coaches",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "dc-commonsense-digcit",
@@ -1275,7 +1343,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The free grade-banded curriculum provides a broad foundation for privacy, communication, media balance, digital footprints, and online behavior that should precede tool-specific AI instruction. It is not an AI-specific scope and sequence, so teachers must select relevant lessons.",
+    "usefulnessAudience": "K–12 teachers and instructional coaches",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "dc-checkology",
@@ -1344,7 +1416,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Checkology earns 4/5 because it provides a structured, student-facing environment rather than a loose collection of articles: lessons, interactive practice, real-world examples, and assessment materials are designed around repeatable news-literacy skills. The reviewed program materials identify middle and high school as the primary audience and describe flexible lesson selection. It does not earn 5/5 because access, current licensing/registration terms, teacher onboarding, and the fit of individual lessons to local curriculum need confirmation; the available outcome reports are publisher-provided and should not be treated as independent evidence of learning gains.",
+    "usefulnessAudience": "Middle- and high-school teachers, librarians, instructional coaches, and students learning news/media literacy",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "dc-rumorguard",
@@ -1415,7 +1491,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "RumorGuard earns 3/5 because its entries are concrete, current, and teach a repeatable way to analyze misinformation rather than asking students to memorize a verdict. The official process page documents a curated collection, verification analysis, fact-check links, and technique resources; the site also exposes lessons and quizzes. Its value is situational: it is an example bank and practice layer, not a complete grade-banded curriculum, and the beta/current-event format requires teacher selection, currency checks, and care around sensitive political or health claims.",
+    "usefulnessAudience": "Middle- and high-school teachers, librarians, families, and learners practicing news and misinformation evaluation",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "dc-cor",
@@ -1485,7 +1565,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "SHEG became the independent Digital Inquiry Group in 2024; old stanford.edu links redirect but should be updated.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 5,
+    "usefulnessRationale": "Free lessons and assessments built around lateral reading give teachers a concrete, repeatable way to help students evaluate sources and synthetic or misleading media. It is exceptionally actionable for information evaluation, while remaining narrower than a complete AI-literacy curriculum.",
+    "usefulnessAudience": "Middle and high school teachers and instructional coaches",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "dc-mediawise",
@@ -1555,7 +1639,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "The peer-to-peer Teen Fact-Checking Network videos land well with high schoolers.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "dc-cai",
@@ -1626,7 +1714,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "The Content Authenticity Initiative earns 3/5 as an educational resource because it combines adaptable K–12 media-literacy curricula with a concrete technical concept: cryptographically signed provenance metadata and tools for generating or inspecting Content Credentials. It is useful for advanced media-literacy, journalism, and creative-technology contexts, but it is not a general misinformation curriculum and the technical ecosystem is evolving. The CAI itself warns that credentials do not say whether content is real or fake, identities may be absent, and platform support varies; those limits make a higher score inappropriate for broad classroom usefulness.",
+    "usefulnessAudience": "Media-literacy educators, journalism/creative-arts teachers, digital-media students, and technically inclined educators teaching provenance and authenticity",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pol-aifored-tracker",
@@ -1696,7 +1788,11 @@ const aiEdtechResources = [
     "verificationMethod": "live-check",
     "confidence": "high",
     "curatorNote": "Commercial PD provider, but the tracker itself is a genuinely useful public good; treat their PD offerings as a separate purchasing decision.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "Useful for District administrators, curriculum directors, school boards, and technology directors because Compare privacy, procurement, human oversight, integrity, equity, and literacy themes, then inspect original documents. It is rated 3/5 because the inspected tracker is a secondary commercial synthesis. It helps a team find original state guidance, but the educator must verify every summary against authoritative documents; the tracker itself is not policy or implementation guidance.",
+    "usefulnessAudience": "District administrators, curriculum directors, school boards, and technology directors",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pol-cosn-ai",
@@ -1765,7 +1861,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The CoSN collection earns 4/5 because its checklist and maturity tool provide concrete planning domains and next steps. It is not 5/5 because it requires local facilitation and is not a classroom curriculum or complete legal/privacy program.",
+    "usefulnessAudience": "Technology directors, district administrators, superintendents, and AI planning teams",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pol-cosn-cgcs-checklist",
@@ -1834,7 +1934,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "Locate the current direct download from the CoSN AI hub on first live verification.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The checklist earns 4/5 because it turns a vague AI-readiness conversation into a concrete cross-functional question set. The inspected PDF includes questions about curriculum integration, educator professional learning, ethical policy, privacy, procurement, security, and evaluating impact; the current CoSN page links the checklist and a 2026 maturity tool that expands it into seven domains. It is practical for a district kickoff or gap analysis, but not a complete assessment instrument: the checklist requires honest local answers, facilitation, and follow-through, and it does not validate a district’s answers or produce implementation capacity by itself.",
+    "usefulnessAudience": "Superintendents, district technology leaders, curriculum leaders, legal/privacy staff, and cross-functional AI planning teams",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pol-sreb",
@@ -1903,7 +2007,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The SREB Commission on AI in Education earns 4/5 as a policy and planning collection because the inspected current pages contain recommendations on guidance, professional learning, standards, capacity, resource allocation, risk management, procurement, safety, and evaluation, plus a K–12 checklist. It is useful for broad planning but not 5/5 because it is a collection rather than one implementation sequence, is primarily policy guidance rather than classroom instruction, and requires local legal, privacy, procurement, funding, and stakeholder decisions.",
+    "usefulnessAudience": "District administrators, school boards, curriculum and technology directors, state education agencies, and postsecondary leaders",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pol-psba",
@@ -1970,7 +2078,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "Verify current AI policy offerings and direct links with PSBA on first live check; policy service materials sit behind member access.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "priv-commonsense-privacy",
@@ -2041,7 +2153,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "Independent product evaluations provide a practical first screen for data collection, sharing, advertising, and safety before a tool pilot. This is a procurement and triage resource, not a classroom activity; coverage and evaluation dates vary by product.",
+    "usefulnessAudience": "Technology directors, privacy officers, district leaders, and teachers",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "priv-sdpc",
@@ -2110,7 +2226,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The SDPC earns 4/5 because it provides practical privacy-procurement infrastructure. It is not 5/5 because registry functions may require membership and listed agreements are not automatic local approval.",
+    "usefulnessAudience": "Technology directors, privacy officers, district administrators, procurement and legal teams",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "priv-fpf-compass",
@@ -2181,7 +2301,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "FPF earns 4/5 because its inspected collection translates complex privacy issues into training, scenarios, educator guides, and an eight-area technology-adoption framework. It is not a Pennsylvania-specific compliance system or legal advice.",
+    "usefulnessAudience": "Privacy officers, technology directors, district administrators, and teachers",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "priv-ftc-coppa",
@@ -2249,7 +2373,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "COPPA rule amendments finalized in 2025 affect edtech; confirm current effective requirements during live verification.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "The FTC guidance earns 3/5 as a practical privacy reference because it resolves a common operational question—school consent is not a blanket permission and educational purpose matters—and directs districts to review vendor privacy and security practices with legal and technical staff. Its value is important but narrow: it explains COPPA-related responsibilities and does not provide a complete student-privacy program, FERPA analysis, Pennsylvania contract language, or a classroom workflow.",
+    "usefulnessAudience": "District administrators, privacy officers, technology leaders, school counsel, and educators responsible for vetting student-facing services",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "priv-ptac",
@@ -2317,7 +2445,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "PTAC earns 4/5 for its intended privacy-support purpose because it offers more than static guidance: the official site describes free online or onsite technical assistance, customized agendas, FERPA 101 training with real-life scenarios, and additional courses such as FERPA 201. This is directly useful to a district team that needs help interpreting data-sharing questions. It is not a self-contained vendor-vetting checklist, does not make local legal decisions, and access to customized assistance depends on requesting and scheduling support.",
+    "usefulnessAudience": "District privacy officers, administrators, technology leaders, data stewards, school counsel, and education organizations needing FERPA support",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "tool-magicschool",
@@ -2399,7 +2531,11 @@ const aiEdtechResources = [
     "verificationMethod": "live-check",
     "confidence": "high",
     "curatorNote": "The strongest all-around district-ready teacher platform reviewed. 'Protects student thinking' rated Mixed because pre-built generators make cognitive offloading easy without deliberate task design.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "A broad set of teacher workflows can reduce preparation time and support differentiation when an educator keeps review and judgment in the loop. Outputs need accuracy and bias review, and privacy terms, free limits, and district requirements can change.",
+    "usefulnessAudience": "Teachers, coaches, and districts piloting teacher-facing AI",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "tool-schoolai",
@@ -2481,7 +2617,11 @@ const aiEdtechResources = [
     "verificationMethod": "live-check",
     "confidence": "high",
     "curatorNote": "Best-in-class teacher visibility and control over student AI interactions; the most defensible way reviewed to put AI in student hands.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Teacher-created Spaces and monitoring controls offer a practical route for structured, teacher-mediated AI activity rather than unbounded student tool use. Chat quality depends on teacher design, and current compliance documentation and learning-outcome evidence need district review.",
+    "usefulnessAudience": "Teachers and districts piloting monitored AI spaces",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "tool-brisk",
@@ -2557,7 +2697,11 @@ const aiEdtechResources = [
     "verificationMethod": "live-check",
     "confidence": "medium",
     "curatorNote": "Genuinely useful for Google-centric teachers; flag the detector feature explicitly in any PD that introduces it.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Its extension-based workflow makes common planning, feedback, and differentiation tasks available where educators already work, which is a clear low-friction pilot advantage. Extension permissions, generated-output quality, detector limitations, and free-plan changes require review.",
+    "usefulnessAudience": "Teachers using browser-based planning and feedback tools",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "tool-diffit",
@@ -2636,7 +2780,11 @@ const aiEdtechResources = [
     "verificationMethod": "live-check",
     "confidence": "high",
     "curatorNote": "The cleanest recommendation in the tool set: high instructional value, teacher-only, minimal privacy surface. Strong UDL/ELL fit.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Diffit earns 4/5 because the inspected workflow is unusually direct for a teacher: input existing content, generate scaffolds, refine reading level/activities/translation, and print or export. The free tier supports editing and PDF/print output, while the school tier adds standards/MTSS/DOK alignment, curriculum grounding, and platform exports. The resource is strong for teacher productivity and differentiation, but not 5/5 because output quality still requires teacher verification, the free tier is limited to recent content/history and PDF-style outputs, and the evidence reviewed is largely vendor documentation plus a vendor-reported survey.",
+    "usefulnessAudience": "Classroom teachers, instructional coaches, and school leaders supporting differentiation, ELL, SPED, intervention, and MTSS work",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "tool-chatgpt-teachers",
@@ -2711,7 +2859,11 @@ const aiEdtechResources = [
     "verificationMethod": "live-check",
     "confidence": "high",
     "curatorNote": "Launched Nov 2025 with ~150k-educator district cohort. The 'free until June 2027' clock is the key procurement fact.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "A teacher-facing workspace can support planning, drafting, and adaptation without positioning students as direct users, making it useful for bounded teacher workflows. Eligibility, pricing, data handling, and district approval require current confirmation; it is not a student platform.",
+    "usefulnessAudience": "Individual teachers and instructional coaches",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "tool-claude-teachers",
@@ -2791,7 +2943,11 @@ const aiEdtechResources = [
     "verificationMethod": "live-check",
     "confidence": "high",
     "curatorNote": "Disclosure: this catalog was compiled with Claude's assistance; the evaluation above applies the same rubric and skepticism as every other vendor record.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Verified educators have concrete workflows for lesson planning, differentiation, standards-connected drafting, and teacher-only preparation, while schools can evaluate a separate school or district offering. The evidence is provider documentation and early feedback rather than independent classroom-outcome evidence.",
+    "usefulnessAudience": "Individual teachers and school or district teams evaluating teacher-facing AI",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "tool-gemini-edu",
@@ -2872,7 +3028,11 @@ const aiEdtechResources = [
     "verificationMethod": "live-check",
     "confidence": "high",
     "curatorNote": "For the many Google districts in the IU29 footprint, this is the biggest single decision on the board: Gemini is now sitting inside the domain, on by default at the top OU for many configurations.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Gemini for Education earns 4/5 because its current offering covers a broad set of real educator workflows inside a familiar education ecosystem: lesson and assessment drafting, re-leveling, translation, feedback suggestions, study guides, and administrative tasks. Google documents institution controls, enterprise-grade data protection, and an explicit instruction to check and refine output. It is not 5/5 because the product surface is rapidly changing, access differs by edition, role, age, and admin configuration, and the platform’s broad generative capability shifts substantial quality and instructional judgment back to the educator.",
+    "usefulnessAudience": "Educators, school staff, instructional leaders, and eligible students in institutions with Google Workspace for Education",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "tool-notebooklm",
@@ -2950,7 +3110,11 @@ const aiEdtechResources = [
     "verificationMethod": "live-check",
     "confidence": "high",
     "curatorNote": "Pedagogically the most interesting mainstream tool here: source-grounding models the exact 'AI anchored to real material' habit the site philosophy wants.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Source-grounded notebooks can help a teacher synthesize a selected packet of documents and prepare questions or summaries without relying on an open-ended knowledge base. Outputs can flatten nuance, and Workspace service settings and district controls must be checked before sensitive use.",
+    "usefulnessAudience": "Teachers and approved district users working from bounded source sets",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "tool-copilot-edu",
@@ -3024,7 +3188,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "Included primarily for the Microsoft-shop districts; student-access facts are the least stable in this record set.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Copilot for Education earns 4/5 because the official offering combines everyday educator/staff assistance with institution-grounded workflows and explicit IT controls. Copilot Chat is available at no additional cost for eligible A1/A3/A5 accounts, while licensed Microsoft 365 Copilot can securely ground responses in school context and support agents. The score is not 5/5 because licensing and configuration are material barriers, K–12 student access has age-group rules, and a broad assistant/agent platform still requires educators to verify outputs and districts to govern use.",
+    "usefulnessAudience": "Teachers, school staff, district technology leaders, and eligible students in Microsoft 365 Education tenants",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "tool-canva-edu",
@@ -3102,7 +3270,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Canva for Education earns 4/5 when evaluated as a classroom creation and collaboration environment, not as a standalone AI curriculum. The official help and safety pages document thousands of templates, real-time feedback, teacher invitations, school-controlled AI, external-sharing restrictions, audit logs, data export, and no training on Canva Education content. It does not earn 5/5 because eligibility verification, teacher invitation, parental consent for children under 13, school configuration, and the breadth of the toolset create implementation work; creative production value is not the same as instructional effectiveness.",
+    "usefulnessAudience": "Eligible K–12 teachers, school librarians, curriculum specialists, schools, districts, and invited K–12 students",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "tool-adobe-express-edu",
@@ -3177,7 +3349,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "The Content Credentials tie-in makes this a natural pairing with synthetic-media literacy lessons.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Adobe Express for Education earns 4/5 because the inspected official materials document an education-specific creation and assignment workflow with templates, guided activities, classrooms, collaboration, comments, progress monitoring, and student invitations. It supports authentic communication and media-production work across subjects. It is not 5/5 because provisioning, regional features, LMS integration, AI availability, and accessibility need local verification; the score reflects practical creation workflow, not independent learning-outcome evidence.",
+    "usefulnessAudience": "K–12 teachers, students, media-literacy educators, and school technology administrators",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "tool-curipod",
@@ -3249,7 +3425,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "The interaction model (students respond, AI scaffolds discussion) protects thinking better than pure generators.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Curipod earns 4/5 because the official workflow is concrete and teacher-led: lesson generation, live student joining, moderation, structured feedback, and revision are integrated rather than leaving students in an unsupervised chatbot. It is not 5/5 because free-plan limits, internet dependence, teacher moderation, generated-content review, and accessibility gaps matter; the accessibility report notes partial keyboard support and an inaccessible drawing canvas. No independent classroom-outcome evidence was established.",
+    "usefulnessAudience": "K–12 teachers, instructional coaches, and students participating in teacher-led lessons",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "tool-eduaide",
@@ -3316,7 +3496,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "Useful for Teachers, instructional coaches, and curriculum teams because A teacher can select a structured template, draft a lesson or assessment, translate or differentiate it, and export a first draft for human review and local adaptation. It is rated 3/5 because the inspected workflow is structured and useful, but the free plan is limited, important features require Pro, and no independent classroom-outcome evidence was established. The generated materials still require substantial teacher verification before use.",
+    "usefulnessAudience": "Teachers, instructional coaches, and curriculum teams",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "stu-khanmigo",
@@ -3396,7 +3580,11 @@ const aiEdtechResources = [
     "verificationMethod": "live-check",
     "confidence": "high",
     "curatorNote": "The strongest example in the catalog of AI designed to protect student thinking: hint-first tutoring is the pattern to hold other student tools against.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "Khanmigo earns 3/5 because its teacher workflow is useful and tied to Khan Academy content, but student access is restricted and varies by district, parent access, age, and feature. The Socratic/hint-oriented framing may support thinking, yet the combined resource is not broadly available as a normal classroom student tutor. The score is not a judgment on Khan Academy's general content library and is not based on independent Khanmigo outcome evidence.",
+    "usefulnessAudience": "Teachers, district partners, families, adult learners, and students with eligible access",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "stu-assistments",
@@ -3469,7 +3657,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "Include in every conversation where someone says edtech has no evidence base; this is what actual evidence looks like.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 5,
+    "usefulnessRationale": "ASSISTments earns 5/5 for its intended formative-math purpose because the inspected platform combines free access, standards-aligned content, teacher-created assignments, immediate feedback, misconception reports, LMS connections, and a substantial independent evidence base. AIR describes multi-site randomized research examining generalization across diverse settings, making this proposal unusually evidence-supported. The score is scoped to formative math practice and does not claim every AI-supported feature or classroom will produce the same result.",
+    "usefulnessAudience": "Grades 1–12 math teachers, instructional coaches, and math-intervention teams, especially middle school",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "ct-teachable-machine",
@@ -3543,7 +3735,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 5,
+    "usefulnessRationale": "Browser-based image, sound, and pose training makes an abstract machine-learning concept immediately tangible in a short, hands-on activity without requiring an account. Camera and microphone permissions, dataset bias, and device policy still need explicit classroom handling.",
+    "usefulnessAudience": "Teachers and students exploring machine learning through a bounded project",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "ct-ml4kids",
@@ -3619,7 +3815,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "ct-scratch",
@@ -3691,7 +3891,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "CT is the OS, AI is the app: Scratch is the OS layer of this catalog.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Scratch provides a familiar creative environment for iterative construction and expression, and it can serve as a foundation for AI-creation projects through extensions and companion tools. Account and child-privacy choices require district review, and AI-specific learning requires a carefully designed project.",
+    "usefulnessAudience": "Elementary through high-school teachers and students building creative-computing projects",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "ct-appinventor",
@@ -3763,7 +3967,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "MIT App Inventor earns 4/5 because it provides a free browser-based construction environment with step-by-step tutorials at multiple levels and a dedicated AI curriculum that includes lessons, slides, unit outlines, assessments, and standards alignment. Students produce tangible artifacts rather than only discussing AI. It is not 5/5 because successful implementation still requires teacher preparation, device/testing support, and careful treatment of student data, mobile permissions, and AI services; the platform is strongest for computing and project-based AI learning rather than general AI literacy.",
+    "usefulnessAudience": "Middle- and high-school students, computer-science teachers, makerspace educators, and introductory AI/coding programs",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "acc-cast-udl",
@@ -3834,7 +4042,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The UDL Guidelines 3.0 framework gives educators a reusable planning lens for reducing barriers and designing multiple ways to engage, represent learning, and demonstrate understanding. It is a planning framework, not a lesson bank; impact depends on deliberate local application.",
+    "usefulnessAudience": "Teachers, coaches, and curriculum leaders",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "acc-aem",
@@ -3905,7 +4117,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The National AEM Center earns 4/5 because its inspected materials move beyond general accessibility principles into actionable district planning: Quality Indicators, self-study tools, AEM Navigator, role-based resources, and sample RFP/contract language support coordinated systems, timely provision, procurement, data collection, and resource allocation. It is not 5/5 because it is systems-level guidance rather than a classroom lesson bank or product certification; effective use requires cross-functional teams, local policy knowledge, procurement authority, and current legal review.",
+    "usefulnessAudience": "District administrators, special-education leaders, accessibility coordinators, instructional-material teams, procurement committees, teachers, and families",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "acc-immersive-reader",
@@ -3981,7 +4197,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "A reading-access layer with familiar tools can be applied directly to classroom text to support decoding, focus, and language access. Availability and feature behavior depend on the host product, and it should complement rather than replace broader accessibility design.",
+    "usefulnessAudience": "Teachers supporting reading access and multilingual learners",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "acc-pattan",
@@ -4053,7 +4273,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "PaTTAN is valuable as a Pennsylvania professional-learning and technical-assistance network for special education, assistive technology, and implementation guidance. Its usefulness is need-dependent, and finding the right current training or resource may require navigation rather than a single ready-made lesson.",
+    "usefulnessAudience": "Pennsylvania special-education teachers, coaches, and administrators",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "acc-ciddl",
@@ -4123,7 +4347,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "Fills the biggest content gap in most AI libraries: AI and students with disabilities, from actual researchers.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "CIDDL earns 4/5 because its inspected materials combine special-education technology research, accessibility, AI ethics, responsible-integration guidance, professional learning, and implementation support. It is not turnkey curriculum and requires local IEP, accessibility, privacy, and instructional translation.",
+    "usefulnessAudience": "Special-education teachers, curriculum directors, coaches, teacher educators, and district administrators",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "int-detector-research",
@@ -4196,7 +4424,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "Deliberately included as the anchor of a 'detectors: handle with care' stance rather than listing detector products.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "Useful for Administrators, high-school teachers, curriculum directors, and academic-integrity teams because Use the study in policy review, staff training, student-support decisions, and assessment-redesign discussions. It is rated 3/5 because the inspected 2023 study is a valuable warning about detector bias, but it is one research paper rather than a current assessment framework or classroom workflow. Its practical use is policy and staff discussion, with substantial translation required.",
+    "usefulnessAudience": "Administrators, high-school teachers, curriculum directors, and academic-integrity teams",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "int-mla-cccc",
@@ -4266,7 +4498,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "Higher-ed-leaning but the most rigorous writing-instruction perspective available; translates well to HS English.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "The joint task force offers a useful discussion and policy starting point for writing assignments, authorship, and responsible AI use where teachers need language and assessment guidance rather than a tool. It is not a turnkey sequence and is more directly relevant to writing instruction than to elementary or technical courses.",
+    "usefulnessAudience": "Secondary and higher-education writing teachers and curriculum leaders",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "int-aias",
@@ -4338,7 +4574,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The five-level scale, downloadable templates, worked example, and implementation guide give educators an immediately usable way to declare permitted AI use and align assessment criteria to what students must demonstrate. It is a transparency framework, not a complete assessment system, and adoption claims are publisher-reported.",
+    "usefulnessAudience": "Teachers and curriculum leaders designing transparent AI-use expectations",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pd-google-genai-educators",
@@ -4406,7 +4646,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "A reasonable pre-work assignment before an in-person PD day; vendor-produced, so pair with a neutral framework like AI4K12.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The course earns 4/5 because it is free, self-paced, beginner-friendly, hands-on with Gemini/NotebookLM, and offers a certificate. It is Google-centered and was not independently evaluated here, so it is not 5/5.",
+    "usefulnessAudience": "Middle/high-school teachers and instructional coaches",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pd-microsoft-ai-educators",
@@ -4474,7 +4718,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The Microsoft path earns 4/5 because it provides a concrete approximately four-hour sequence on AI, generative AI, prompting, responsible use, classroom applications, Copilot, and critical evaluation. It is vendor-produced and not independently outcome-tested.",
+    "usefulnessAudience": "Teachers, instructional coaches, technology directors, and K–12/higher-ed educators",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pd-iste-ai",
@@ -4544,7 +4792,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "ISTE earns 4/5 as a professional-learning collection because it includes free lessons, AI-literacy initiatives, leader guidance, student competencies, communities, and structured courses. It is not one coherent course and some deep materials are paid or gated.",
+    "usefulnessAudience": "Teachers, instructional coaches, curriculum directors, and district administrators",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pd-kti",
@@ -4611,7 +4863,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "Curator affiliation disclosure: IU29's STEM supervisor serves as a KTI Lead Learner. Included because it is genuinely the strongest PA educator-technology community; verify current URL on live check.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "KTI earns 3/5 as a useful Pennsylvania professional-learning community with clear networking value, but access is selective and it is not a public curriculum or complete implementation sequence.",
+    "usefulnessAudience": "Pennsylvania teachers, instructional coaches, building leaders, and district technology leaders",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "res-rand-ai",
@@ -4681,7 +4937,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "RAND AEP earns 4/5 as an independent evidence resource because its inspected report provides nationally representative survey findings about teacher/principal use, privacy concerns, professional learning, and uneven guidance. It describes conditions rather than providing classroom materials or an implementation plan.",
+    "usefulnessAudience": "District administrators, curriculum directors, school boards, principals, and policy teams",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "res-pew-teens-ai",
@@ -4752,7 +5012,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "Link the topic hub rather than a single report; Pew refreshes these surveys.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "Pew’s teen-AI research earns 3/5 as a credible but narrow research reference. It provides high-quality survey evidence about reported behavior and attitudes, but is not curriculum, policy guidance, or evidence that a practice improves learning.",
+    "usefulnessAudience": "District administrators, teachers, families, caregivers, and school boards",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "res-hai-index",
@@ -4823,7 +5087,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "Useful for Technology directors, district administrators, curriculum directors, high-school teachers, policymakers, and researchers because Prepare briefings, identify trends, compare readiness, and frame local AI-planning questions with current data. It is rated 3/5 because the inspected AI Index provides extensive chapters, visualizations, and public data but requires users to interpret definitions, years, and methods. It supports briefings and context-setting rather than an immediately actionable school implementation.",
+    "usefulnessAudience": "Technology directors, district administrators, curriculum directors, high-school teachers, policymakers, and researchers",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pr-aifored-prompts",
@@ -4891,7 +5159,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "Useful for Teachers, instructional coaches, and education leaders because Start with a structured prompt, replace local information, test the output, and revise with professional judgment. It is rated 3/5 because direct inspection confirmed a substantial publisher-created prompt library, but no independent prompt-quality or classroom-outcome evidence was established and every output requires model, fact, standards, accessibility, and privacy review. It is useful for experienced users but not a strong default for all educators.",
+    "usefulnessAudience": "Teachers, instructional coaches, and education leaders",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "eval-commonsense-ai-ratings",
@@ -4962,7 +5234,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Common Sense AI Ratings earns 4/5 because the inspected methodology, product index, and representative assessment document hands-on testing, expert review, eight principles, limitations, and current product assessments. It is a risk-screening layer, not a classroom-usefulness score or approval.",
+    "usefulnessAudience": "Technology directors, administrators, teachers, privacy officers, families, and tool-review committees",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "eval-1edtech-trusted",
@@ -5030,7 +5306,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "Useful for Technology directors, privacy officers, administrators, procurement teams, and app-review committees because Use public rubrics and TrustEd Apps materials to structure vendor questions, review policies, compare documentation, and coordinate local vetting. It is rated 3/5 because the public rubrics and questions are useful, but detailed vetting and management features are member-access benefits and supplier self-assessments are not independent approval. Districts still need local legal, security, accessibility, procurement, and contract work.",
+    "usefulnessAudience": "Technology directors, privacy officers, administrators, procurement teams, and app-review committees",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "fam-commonsense-family-ai",
@@ -5099,7 +5379,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "medium",
     "curatorNote": "Point the library's family collection at the Common Sense family hub; refresh the deep link on live check as their articles rotate.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The toolkit earns 4/5 because it provides concrete family-engagement materials on AI, privacy, fairness, responsibility, and school success. It is not a K–12 curriculum or independently evaluated intervention.",
+    "usefulnessAudience": "Families, caregivers, community partners, and building administrators",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pa-sas-steels",
@@ -5169,7 +5453,11 @@ const aiEdtechResources = [
     "verificationMethod": "catalog-review",
     "confidence": "high",
     "curatorNote": "Deep-link the STEELS Hub page specifically during live verification; SAS navigation changes.",
-    "relatedResources": []
+    "relatedResources": [],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The PDE hub earns 4/5 as a Pennsylvania-specific planning and professional-learning gateway connecting standards to materials, assessment, phenomena, coaching, and safety. It is not one curriculum and linked materials require individual review.",
+    "usefulnessAudience": "Pennsylvania teachers, curriculum directors, coaches, and administrators",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "iu-ai-literacy-framework",
@@ -5243,7 +5531,11 @@ const aiEdtechResources = [
       "fw-ai4k12",
       "fw-unesco-teachers",
       "fw-pde-implementing-ai"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "iu-genai-starter-kit",
@@ -5314,7 +5606,11 @@ const aiEdtechResources = [
       "cur-commonsense-ai",
       "tool-diffit",
       "pd-google-genai-educators"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "iu-aup-template",
@@ -5386,7 +5682,11 @@ const aiEdtechResources = [
       "fw-pde-implementing-ai",
       "fw-teachai-toolkit",
       "pol-psba"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "iu-steels-hook-generator",
@@ -5456,7 +5756,11 @@ const aiEdtechResources = [
     "curatorNote": "IU29 ORIGINAL-CONTENT OPPORTUNITY: placeholder record for a resource STEM@Skook29 should build, not a link to an existing external resource.",
     "relatedResources": [
       "pa-sas-steels"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "iu-edtech-concierge",
@@ -5529,7 +5833,11 @@ const aiEdtechResources = [
     "relatedResources": [
       "eval-commonsense-ai-ratings",
       "priv-sdpc"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "fw-pa-ai-literacy-toolkit",
@@ -5606,7 +5914,11 @@ const aiEdtechResources = [
       "fw-pde-implementing-ai",
       "fw-pa-ai-k12-guidance",
       "priv-ptac"
-    ]
+    ],
+    "usefulnessRating": 3,
+    "usefulnessRationale": "Pennsylvania AI and Digital Media Literacy earns 3/5 because it is a useful state-level starting point that consolidates practical guidance for families, educators, and students. It is a broad public information hub rather than a sequenced instructional toolkit: the inspected pages provide appropriate-use examples, warnings about public-tool data entry and unsupervised AI grading, and questions for evaluating tools, but do not provide one coherent grade-band progression or implementation plan.",
+    "usefulnessAudience": "District administrators, classroom teachers, families, caregivers, and students",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "fw-pa-ai-k12-guidance",
@@ -5685,7 +5997,11 @@ const aiEdtechResources = [
       "fw-pde-implementing-ai",
       "priv-ftc-coppa",
       "priv-ptac"
-    ]
+    ],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Pennsylvania AI in K–12 Education earns 4/5 because the inspected pages are unusually practical for a state guidance resource: they identify inappropriate uses, inaccurate outputs, privacy, bias, cheating, cybersecurity, vendor misuse, teacher review, accessibility, and concrete questions about purpose, success, data, and equity. It is not 5/5 because it remains guidance rather than a lesson sequence, procurement checklist, or full implementation toolkit, and no independent outcome evidence was established.",
+    "usefulnessAudience": "Classroom teachers, district administrators, families, students, and technology directors",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "fw-used-responsible-edtech-2026",
@@ -5762,7 +6078,11 @@ const aiEdtechResources = [
       "fw-used-ai-toolkit",
       "fw-pde-implementing-ai",
       "res-rel-ai-planning-protocols-2026"
-    ]
+    ],
+    "usefulnessRating": null,
+    "usefulnessRationale": null,
+    "usefulnessAudience": null,
+    "usefulnessReviewedAt": null
   },
   {
     "id": "pol-cosn-responsible-technology-2026",
@@ -5840,7 +6160,11 @@ const aiEdtechResources = [
       "pol-cosn-ai",
       "pol-cosn-cgcs-checklist",
       "priv-sdpc"
-    ]
+    ],
+    "usefulnessRating": 4,
+    "usefulnessRationale": "CoSN's 2026 guidelines earn 4/5 because the inspected PDF translates responsible technology expectations into plain-language principles and provides concrete elementary and secondary Responsible Use Agreement templates. It is immediately useful for policy conversations and family/student communication. It is not 5/5 because it complements rather than replaces district policy, legal review, privacy procedures, or procurement controls, and it does not demonstrate improved student outcomes.",
+    "usefulnessAudience": "District administrators, technology directors, school boards, teachers, and families",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "res-rel-ai-planning-protocols-2026",
@@ -5916,6 +6240,10 @@ const aiEdtechResources = [
       "fw-pde-implementing-ai",
       "fw-used-responsible-edtech-2026",
       "priv-ptac"
-    ]
+    ],
+    "usefulnessRating": 5,
+    "usefulnessRationale": "AI Planning Protocols for District Leaders earn 5/5 for their intended governance use because the inspected suite converts broad AI questions into facilitated team work with five linked protocols, a navigator, sequencing guidance, worksheets, decision matrices, family-survey materials, and monitoring steps. It is unusually actionable for district leaders: teams can document decisions rather than only read recommendations. The contextual score is not a classroom-effectiveness claim; it requires prework, multiple stakeholders, local data, and time.",
+    "usefulnessAudience": "District administrators, technology and curriculum directors, and school boards",
+    "usefulnessReviewedAt": "2026-12-22"
   }
 ];

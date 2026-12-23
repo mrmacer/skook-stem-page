@@ -1740,7 +1740,26 @@ def build_stats():
               "- FTC COPPA rule amendment effective requirements", ""]
     return "\n".join(lines)
 
+def apply_public_ratings():
+    ratings_path = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "resource-library-ratings", "PUBLIC_RATINGS.json"))
+    with open(ratings_path, encoding="utf-8") as handle:
+        ratings = json.load(handle)
+    entries = {row["id"]: row for row in ratings["records"] if row["library"] == "AI & EdTech"}
+    if set(entries) != {record["id"] for record in RECORDS}:
+        raise SystemExit("Public ratings do not exactly match the AI & EdTech source IDs")
+    for record in RECORDS:
+        row = entries[record["id"]]
+        rating = row["usefulnessRating"]
+        if rating is not None and (not isinstance(rating, int) or isinstance(rating, bool) or rating not in (3, 4, 5)):
+            raise SystemExit(f"Invalid public AI rating for {record['id']}")
+        record["usefulnessRating"] = rating
+        record["usefulnessRationale"] = row["usefulnessRationale"]
+        record["usefulnessAudience"] = row["usefulnessAudience"]
+        record["usefulnessReviewedAt"] = row["usefulnessReviewedAt"]
+
+
 def main():
+    apply_public_ratings()
     errors = validate()
     if errors:
         print("VALIDATION FAILED:", file=sys.stderr)

@@ -9,6 +9,10 @@ A curated, evidence-aware, school-appropriate catalog of AI literacy, classroom 
 ## Folder structure
 
 ```
+
+The public usefulness overlay is maintained at
+`../resource-library-ratings/PUBLIC_RATINGS.json`. It contains only the
+published rating fields and no internal evidence or owner-review materials.
 build_dataset.py      <- THE canonical source. Edit records here and only here.
 README.md             <- this file
 STATS.md              <- generated statistics report (do not hand-edit)
@@ -39,7 +43,7 @@ Most fields match their names. The ones that need definitions:
 
 **recordClass** — what kind of record this is (framework-guidance, curriculum, digcit-media, policy-governance, privacy-security, teacher-tool, student-environment, ct-ai-creation, accessibility-udl, integrity-assessment, professional-learning, research-report, prompt-literacy, tool-evaluation, family-community, iu29-original). Guidance documents intentionally carry `not-applicable` in tool-specific fields; do not "fill them in."
 
-**Evaluation ratings** — Strong / Acceptable / Mixed / Concern / Not enough information / not-applicable. There is deliberately no overall star rating. `protectsStudentThinking` rates the risk that the tool substitutes for student cognition by default; "Mixed" on a good tool usually means the tool makes offloading easy and task design must compensate.
+**Evaluation ratings** — Strong / Acceptable / Mixed / Concern / Not enough information / not-applicable. These field-level evaluations remain separate from the optional practical-usefulness star rating. `protectsStudentThinking` rates the risk that the tool substitutes for student cognition by default; "Mixed" on a good tool usually means the tool makes offloading easy and task design must compensate.
 
 **recommendedUse** — Recommended for teacher use · Recommended with district review · Recommended for limited pilot · Student use requires district approval · Useful resource, not a classroom tool · Not recommended for public library inclusion.
 

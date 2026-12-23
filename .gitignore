@@ -2,3 +2,12 @@
 node_modules/
 .env
 .vercel
+
+# Keep local editorial review materials outside the public repository.
+docs/resource-library-refresh/
+docs/ai-edtech-library-data/USEFULNESS_REVIEW_WORKSHEET.md
+docs/steels-library-data/USEFULNESS_REVIEW_WORKSHEET.md
+docs/resource-library-ratings/*
+!docs/resource-library-ratings/PUBLIC_RATINGS.json
+!docs/resource-library-ratings/README.md
+.env.local

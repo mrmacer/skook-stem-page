@@ -1740,7 +1740,25 @@ def build_stats():
               "- FTC COPPA rule amendment effective requirements", ""]
     return "\n".join(lines)
 
+def apply_release_manifest():
+    manifest_path = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "resource-library-ratings", "IMPLEMENTATION_MANIFEST.json"))
+    with open(manifest_path, encoding="utf-8") as handle:
+        manifest = json.load(handle)
+    entries = {row["canonicalId"]: row for row in manifest["records"] if row["library"] == "AI & EdTech"}
+    if set(entries) != {record["id"] for record in RECORDS}:
+        raise SystemExit("Implementation manifest does not exactly match the AI & EdTech source IDs")
+    for record in RECORDS:
+        row = entries[record["id"]]
+        if record["usefulnessRating"] is not None and row["previousOwnerApprovedRating"] != record["usefulnessRating"]:
+            raise SystemExit(f"Approved AI rating mismatch for {record['id']}")
+        record["usefulnessRating"] = row["calibratedRatingSelected"]
+        record["usefulnessRationale"] = row["rationale"]
+        record["usefulnessAudience"] = row["intendedAudience"]
+        record["usefulnessReviewedAt"] = row["editorialReviewDate"] if row["calibratedRatingSelected"] is not None else None
+
+
 def main():
+    apply_release_manifest()
     errors = validate()
     if errors:
         print("VALIDATION FAILED:", file=sys.stderr)

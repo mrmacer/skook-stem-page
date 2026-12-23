@@ -91,6 +91,7 @@
     const stars = Array.from({ length: 5 }, (_, index) => `<span class="usefulness-star ${index < resource.usefulnessRating ? "filled" : "empty"}" aria-hidden="true">${index < resource.usefulnessRating ? "★" : "☆"}</span>`).join("");
     const title = escapeHtml(resource.title);
     const rating = escapeHtml(resource.usefulnessRating);
+    const limitation = resource.notes || "Review local access, standards fit, accessibility, and implementation needs before adoption.";
     return `<div class="usefulness-rating">
       <button type="button" class="usefulness-toggle" aria-expanded="false" aria-controls="${detailsId}" aria-label="Show why ${title} received ${rating} out of 5 stars" data-resource-title="${title}" data-rating="${rating}">
         <span class="usefulness-stars" aria-hidden="true">${stars}</span>
@@ -100,7 +101,8 @@
       <div id="${detailsId}" class="usefulness-details" hidden>
         <div class="usefulness-heading"><strong>${label}</strong><span class="usefulness-clarifier">· Curator Assessment</span></div>
         <p class="usefulness-rationale"><strong>Why it's useful:</strong> ${escapeHtml(resource.usefulnessRationale)}</p>
-        ${resource.usefulnessAudience ? `<p class="usefulness-audience"><strong>Best for:</strong> ${escapeHtml(resource.usefulnessAudience)}</p>` : ""}
+        ${resource.usefulnessAudience ? `<p class="usefulness-audience"><strong>Best intended audience:</strong> ${escapeHtml(resource.usefulnessAudience)}</p>` : ""}
+        <p class="usefulness-consideration"><strong>Practical limitations:</strong> ${escapeHtml(limitation)}</p>
         <p class="usefulness-note">An editorial assessment of usefulness, not a community rating or evidence of effectiveness.</p>
       </div>
     </div>`;

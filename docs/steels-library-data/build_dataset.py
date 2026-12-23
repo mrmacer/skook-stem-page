@@ -784,6 +784,26 @@ COLLECTIONS = [
   "workshop":{"date":"March 29, 2027","eventId":"recognizing-effective-steels-instruction-2027","eventUrl":"events.html#professional-learning","phases":["Explore before: read the descriptors and non-evaluative guidance.","Use during: collect evidence of teacher and student actions, not judgments.","Take back: select a coaching focus and a concrete reflection step."]}},
 ]
 
+def apply_release_manifest():
+    import os
+    manifest_path = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "resource-library-ratings", "IMPLEMENTATION_MANIFEST.json"))
+    with open(manifest_path, encoding="utf-8") as handle:
+        manifest = json.load(handle)
+    entries = {row["canonicalId"]: row for row in manifest["records"] if row["library"] == "STEELS"}
+    if set(entries) != {resource["id"] for resource in RESOURCES}:
+        raise SystemExit("Implementation manifest does not exactly match the STEELS source IDs")
+    for resource in RESOURCES:
+        row = entries[resource["id"]]
+        if resource["usefulnessRating"] is not None and row["previousOwnerApprovedRating"] != resource["usefulnessRating"]:
+            raise SystemExit(f"Approved STEELS rating mismatch for {resource['id']}")
+        resource["usefulnessRating"] = row["calibratedRatingSelected"]
+        resource["usefulnessRationale"] = row["rationale"]
+        resource["usefulnessAudience"] = row["intendedAudience"]
+        resource["usefulnessReviewedAt"] = row["editorialReviewDate"] if row["calibratedRatingSelected"] is not None else None
+
+
+apply_release_manifest()
+
 # ---------------- VALIDATION ----------------
 ids = [r["id"] for r in RESOURCES]
 assert len(ids) == len(set(ids)), "Duplicate resource IDs!"

@@ -201,6 +201,15 @@
       if (resource.evaluation !== undefined && (typeof resource.evaluation !== "object" || Array.isArray(resource.evaluation))) {
         errors.push(`Resource ${resource.id || index} evaluation is invalid`);
       }
+      if (resource.usefulnessRating !== null && resource.usefulnessRating !== undefined) {
+        if (!Number.isInteger(resource.usefulnessRating) || resource.usefulnessRating < 1 || resource.usefulnessRating > 5) {
+          errors.push(`Resource ${resource.id || index} usefulnessRating must be an integer from 1 to 5`);
+        }
+        if (!resource.usefulnessRationale) errors.push(`Resource ${resource.id || index} rated resource has no usefulnessRationale`);
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(resource.usefulnessReviewedAt || "")) {
+          errors.push(`Resource ${resource.id || index} rated resource has no valid usefulnessReviewedAt`);
+        }
+      }
     });
 
     const collectionIds = new Set();
@@ -223,7 +232,7 @@
 
   function initializeStats() {
     const validDates = publicResources
-      .map((resource) => resource.verifiedDate)
+      .flatMap((resource) => [resource.verifiedDate, resource.usefulnessReviewedAt])
       .filter((date) => /^\d{4}-\d{2}-\d{2}$/.test(date))
       .sort();
     byId("libraryTotal").textContent = publicResources.length;
@@ -233,6 +242,28 @@
     byId("libraryStudentFacing").textContent = publicResources.filter(isStudentFacing).length;
     byId("libraryDistrictReview").textContent = publicResources.filter((resource) => DISTRICT_REVIEW_STATUSES.has(resource.recommendedUse)).length;
     byId("libraryReviewDate").textContent = formatDate(validDates.at(-1));
+  }
+
+  function usefulnessMarkup(resource) {
+    if (!Number.isInteger(resource.usefulnessRating)) return "";
+    const panelId = `usefulness-details-${resource.id}`;
+    const rating = resource.usefulnessRating;
+    const stars = Array.from({ length: 5 }, (_, index) => `<span aria-hidden="true" class="usefulness-star${index < rating ? " filled" : ""}">★</span>`).join("");
+    const limitation = asArray(resource.knownLimitations)[0] || "Review local access, privacy, accessibility, and standards fit before adoption.";
+    return `<div class="usefulness-rating">
+      <button type="button" class="usefulness-toggle" aria-expanded="false" aria-controls="${escapeHtml(panelId)}" aria-label="Show practical usefulness assessment for ${escapeHtml(resource.title)}">
+        <span class="usefulness-stars">${stars}</span>
+        <span class="usefulness-score">${rating}/5</span>
+        <span class="usefulness-chevron" aria-hidden="true">⌄</span>
+      </button>
+      <div id="${escapeHtml(panelId)}" class="usefulness-details" hidden>
+        <div class="usefulness-heading"><strong>Practical Usefulness</strong><span class="usefulness-clarifier">· Editorial Assessment</span></div>
+        <p class="usefulness-rationale"><strong>Why it may be useful:</strong> ${escapeHtml(resource.usefulnessRationale)}</p>
+        ${resource.usefulnessAudience ? `<p class="usefulness-audience"><strong>Best intended audience:</strong> ${escapeHtml(resource.usefulnessAudience)}</p>` : ""}
+        <p class="usefulness-consideration"><strong>Practical limitations:</strong> ${escapeHtml(limitation)}</p>
+        <p class="usefulness-note">A curator's contextual judgment—not classroom outcome evidence, user voting, district approval, or an endorsement.</p>
+      </div>
+    </div>`;
   }
 
   function validCollectionResources(collection) {
@@ -531,6 +562,7 @@
       </div>
       ${tagList(resource.categories)}
       ${resource.pricingSummary ? `<p class="pricing-line"><strong>Access:</strong> ${escapeHtml(resource.pricingSummary)}</p>` : ""}
+      ${usefulnessMarkup(resource)}
       <div class="resource-actions">${resourceAction}</div>
       <details class="resource-details">
         <summary>More Details</summary>
@@ -661,6 +693,16 @@
     byId("clearFilters").addEventListener("click", clearFilters);
     byId("emptyClearFilters").addEventListener("click", clearFilters);
     byId("resourceGrid").addEventListener("click", (event) => {
+      const usefulness = event.target.closest(".usefulness-toggle");
+      if (usefulness) {
+        const panel = byId(usefulness.getAttribute("aria-controls"));
+        if (!panel) return;
+        const expanded = usefulness.getAttribute("aria-expanded") === "true";
+        usefulness.setAttribute("aria-expanded", String(!expanded));
+        usefulness.setAttribute("aria-label", `${expanded ? "Show" : "Hide"} practical usefulness assessment for ${usefulness.closest(".resource-card").querySelector("h3").textContent}`);
+        panel.hidden = expanded;
+        return;
+      }
       const related = event.target.closest(".related-button");
       if (related) showRelatedResource(related.dataset.relatedId);
     });

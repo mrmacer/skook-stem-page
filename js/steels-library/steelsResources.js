@@ -55,10 +55,10 @@ const steelsResources = [
       "steels-assessment-toolkit",
       "pde-science-standards-page"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The PDE STEELS Hub earns 4/5 as an official implementation starting point because it brings together the adopted standards, implementation map, foundation boxes, and curriculum frameworks in one state resource. The inspected hub explicitly frames these materials for implementation and curriculum design rather than merely listing standards. It is not 5/5 because the hub is a framework/navigation resource, not a coherent classroom curriculum or a complete local implementation plan; districts still need curriculum mapping, professional learning, assessment design, and local decisions.",
+    "usefulnessAudience": "Pennsylvania K–12 science, technology, engineering, and environmental-literacy educators; curriculum leaders; administrators; and district teams",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "steels-foundation-boxes",
@@ -151,10 +151,10 @@ const steelsResources = [
     "relatedResources": [
       "sas-steels-hub"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The Curriculum Frameworks deserve 4/5 when judged for curriculum planning, not as classroom lessons. The official STEELS Hub exposes grade-level and discipline-specific science frameworks, Technology & Engineering and Environmental Literacy frameworks, long-term transfer goals, vocabulary, crosscutting-concept and science/engineering-practice progressions, and Foundation Boxes with Pennsylvania context. The SAS definitions make the planning logic concrete: key understandings, driving questions, practices, core ideas, and crosscutting concepts. It earns 4/5 because it is a substantial, locally authoritative planning spine; it is not a turnkey curriculum, unit sequence, or assessment package, and the volume of documents requires skilled interpretation and collaborative planning.",
+    "usefulnessAudience": "Pennsylvania curriculum directors, science and technology/engineering coordinators, teacher teams, instructional coaches, and school leaders mapping K–12 STEELS curricula",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "steels-assessment-toolkit",
@@ -202,10 +202,10 @@ const steelsResources = [
       "sas-steels-hub",
       "snap-assessments"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The toolkit earns 4/5 because the inspected Module 1 guide is a real facilitation resource, not merely a standards summary: it specifies audience, timing, preparation, session goals, leader notes, example task analysis, and evaluation questions. It gives teams a practical route into phenomenon/problem-based and multidimensional assessment. It is not a bank of ready-to-administer assessments and requires a trained facilitator, substantial time, prior understanding of phenomena and three-dimensional learning, and access to the other modules/materials.",
+    "usefulnessAudience": "K–12 science, technology and engineering, and environmental-literacy teachers; curriculum coordinators; school leaders; and professional-learning facilitators",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "steels-safety-guide",
@@ -246,10 +246,10 @@ const steelsResources = [
     "relatedResources": [
       "sas-steels-hub"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The guide earns 4/5 as a practical hands-on STEELS reference because it addresses classroom, lab, field, training, inspection, supervision, and accessibility. It is not a standalone legal/compliance program or lesson sequence.",
+    "usefulnessAudience": "Science/technology teachers, teacher educators, administrators, and supervisors",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pde-science-standards-page",
@@ -289,10 +289,10 @@ const steelsResources = [
     "relatedResources": [
       "sas-steels-hub"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 3,
+    "usefulnessRationale": "Useful for Pennsylvania educators, curriculum directors, administrators, and families seeking the state science/STEELS standards context because A curriculum leader can use the page as an authoritative orientation, then follow its STEELS Hub links to standards, implementation materials, and supporting frameworks when planning local adoption. It is rated 3/5 because the inspected page is a reliable orientation and gateway to STEELS materials, but it does not itself provide a curriculum, lesson, assessment, or local implementation sequence. Its function overlaps with the stronger SAS/STEELS Hub entry retained as stronger alternatives.",
+    "usefulnessAudience": "Pennsylvania educators, curriculum directors, administrators, and families seeking the state science/STEELS standards context",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pdesas-portal",
@@ -340,10 +340,10 @@ const steelsResources = [
     "relatedResources": [
       "sas-steels-hub"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The SAS Portal earns 4/5 because it is an unusually broad state infrastructure resource: the inspected pages document searchable standards, curriculum frameworks, aligned materials, learning progressions, assessment tools, and a STEELS Hub. The portal can connect standards to resources and assessment rather than leaving educators with isolated PDFs. It is not 5/5 because navigation and account/portal complexity require learning, linked resources vary, and the portal is infrastructure rather than a coherent curriculum or guarantee that every resource is current and locally suitable.",
+    "usefulnessAudience": "Pennsylvania educators, curriculum leaders, administrators, and district teams using standards-aligned resources and assessments",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pa-gateway-to-green",
@@ -386,10 +386,10 @@ const steelsResources = [
       "dcnr-watershed-education",
       "stroud-education-curricula"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Pennsylvania Gateway to Green earns 4/5 as a state-specific environmental-literacy planning hub because the inspected pages provide MWEE resources, educator materials, provider discovery, and planning support rather than only a directory. Its practical value is strongest for place-based investigations and school/community planning. It is not 5/5 because it is a curated hub rather than one curriculum, many links lead to external organizations, and implementation still requires local planning, field access, standards decisions, and provider availability.",
+    "usefulnessAudience": "Pennsylvania K–12 teachers, nonformal educators, environmental-literacy coordinators, and school/community planners",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "dcnr-watershed-education",
@@ -489,10 +489,10 @@ const steelsResources = [
       "dcnr-watershed-education",
       "project-learning-tree"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "PA State Parks Educator Professional Development earns 4/5 because the inspected pages describe concrete curricula, hands-on field investigations, standards connections, Act 48 eligibility, equipment support, and curriculum access through training. The Watershed Education program is especially actionable because it links classroom lessons, stream monitoring, data interpretation, portfolios, and stewardship projects. It is not 5/5 because access depends on scheduled training and may involve travel, fees, group requirements, equipment, and site permissions.",
+    "usefulnessAudience": "Pennsylvania teachers, preservice teachers, nonformal environmental educators, and district teams, especially grades 6–12 for Watershed Education",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pa-envirothon",
@@ -543,10 +543,10 @@ const steelsResources = [
       "schuylkill-conservation-district",
       "dcnr-watershed-education"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Pennsylvania Envirothon earns 4/5 for coached environmental-science use because its inspected materials provide unusually concrete objectives, standards correlations, reference lists, teacher tips, hands-on station formats, and current-issue integration. It can also supply substantial natural-resource content for a course or club. It is not 5/5 because it is competition-centered and demanding rather than a general classroom sequence; annual materials change and sustained coaching, field practice, and identification resources are required.",
+    "usefulnessAudience": "High-school students, Envirothon coaches, science teachers, conservation clubs, and county conservation-district partners",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pfbc-education-portal",
@@ -593,10 +593,10 @@ const steelsResources = [
       "dcnr-watershed-education",
       "macroinvertebrates-org"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "PFBC Activities & Education Portal earns 4/5 because the inspected Commonwealth portal provides a free, state-specific collection spanning aquatic habitats, watersheds, pollution, macroinvertebrates, fishing, and water safety. The representative Basic Fishing Fundamentals package includes an activity booklet and sequenced videos, making the portal more actionable than a general agency page. It is not 5/5 because it is a mixed collection rather than a coherent curriculum, some PDFs are older, and recreation content may be more prominent than inquiry-based environmental science.",
+    "usefulnessAudience": "Elementary and middle-school teachers, informal educators, families, fishing and boating programs, and educators teaching Pennsylvania aquatic habitats or water safety",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "schuylkill-conservation-district",
@@ -705,10 +705,10 @@ const steelsResources = [
       "dcnr-watershed-education",
       "macroinvertebrates-org"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 5,
+    "usefulnessRationale": "Stroud Water Research Center’s curricula earn 5/5 for the intended watershed-education purpose because the inspected collection combines free standards-aligned, classroom-tested or purpose-built units with local field investigation, digital watershed modeling, UDL/accessibility, and student action. Shared Waters provides a 10-lesson grades 3–6 unit; WATERS provides a 10-lesson place-based middle-school unit with schoolyard assessment, stream study, Model My Watershed modeling, and action planning. The score is contextual: teachers still need local access, field materials, time, and account setup, and the publisher’s classroom-tested claim is not an independent comparative outcome study.",
+    "usefulnessAudience": "Grades 3–12 teachers, watershed educators, environmental clubs, and schools seeking place-based freshwater investigations",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "stroud-wikiwatershed",
@@ -813,10 +813,10 @@ const steelsResources = [
       "sas-steels-hub",
       "ambitious-science-teaching"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Da Vinci Science Center STEELS Professional Development earns 4/5 because the inspected educator page provides concrete PA STEELS preparation, Act 48 status, hands-on investigations, modeling, productive talk, three-dimensional lesson evaluation, assessment, equity, engineering, and leadership pathways. BNGST, PLANS, and Inquiry Institute descriptions make the participant experience more tangible than a generic PD listing. It is not 5/5 because it is a paid, scheduled service requiring booking, budget, and often travel; the evidence is provider documentation rather than independent outcome research.",
+    "usefulnessAudience": "K–12 science teachers, instructional coaches, administrators, district teams, and school leaders implementing PA STEELS",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "hawk-mountain",
@@ -864,10 +864,10 @@ const steelsResources = [
       "schuylkill-conservation-district",
       "pa-envirothon"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Hawk Mountain Sanctuary Education Programs earn 4/5 because the inspected teacher resources include directly usable guides, classroom lessons, field-trip notebooks, Spanish materials, authentic migration data, technology activities, and standards connections. The resource is more than general nature information: its curricula support ecology, geography, mathematics, and data analysis. It is not 5/5 because the content is specialized around raptors and Appalachian ecology, some activities need Google Earth, R, webcams, or field context, and the current distance-education page says that program is not being offered.",
+    "usefulnessAudience": "Elementary through high-school teachers, environmental educators, field-trip planners, and students studying raptor biology, ecology, migration, conservation, or data analysis",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "nasa-learning-resources",
@@ -915,10 +915,10 @@ const steelsResources = [
       "noaa-education",
       "usgs-water-science-school"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "NASA STEM Learning resources earn 4/5 because the official lesson collection is organized by grade band and time, includes hands-on/design-based activities, mini-lessons, lesson plans, and interactives, and connects science learning to authentic NASA work. This is practical for teachers who need a high-quality starting point or enrichment activity. It is not 5/5 because the portal is a large collection rather than one coherent curriculum; teachers still need to vet alignment, accessibility, technology, and the amount of preparation for each item.",
+    "usefulnessAudience": "K–12 teachers, informal educators, students, and STEM programs seeking space, Earth, climate, and engineering resources",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "noaa-data-in-classroom",
@@ -966,10 +966,10 @@ const steelsResources = [
       "noaa-education",
       "codap"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "NOAA Data in the Classroom earns 4/5 because the inspected materials make data literacy an actual student workflow rather than a data portal alone. The modules include scaffolded levels, teacher guides, worksheets, and an explicit progression toward student-generated questions, data collection, and claim-evidence-reasoning. Its limitations keep it below 5/5: the domain focus is narrower than a general science curriculum, authentic-data interpretation takes teacher preparation, and available modules vary in current technology and local fit.",
+    "usefulnessAudience": "Middle- and high-school science teachers and students learning to ask questions, analyze authentic ocean/climate data, and build evidence-based explanations",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "noaa-education",
@@ -1012,10 +1012,10 @@ const steelsResources = [
       "noaa-data-in-classroom",
       "nasa-learning-resources"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 3,
+    "usefulnessRationale": "Useful for K–12 teachers, informal educators, parents, and STEM programs seeking marine, weather, climate, and Earth-system resources because An educator can filter by audience, resource type, topic, or NGSS disciplinary core idea, then select a classroom-ready lesson or NOAA data activity for a weather, climate, ocean, freshwater, or marine-life investigation. It is rated 3/5 because the inspected filters and topic collections make discovery useful, but the portal aggregates many formats and partner materials with variable preparation, currency, accessibility, and grade fit. Teachers must curate representative lessons individually.",
+    "usefulnessAudience": "K–12 teachers, informal educators, parents, and STEM programs seeking marine, weather, climate, and Earth-system resources",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "usgs-water-science-school",
@@ -1064,10 +1064,10 @@ const steelsResources = [
       "stroud-wikiwatershed",
       "noaa-education"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 3,
+    "usefulnessRationale": "Useful for K–12 teachers and students seeking water-science background, data, diagrams, interactive activities, and lesson materials because A teacher can pair a USGS lesson/worksheet with a local stream or watershed question, use the Water World grades 4–6 project lesson, and draw on public-domain diagrams/data to support student explanations and research. It is rated 3/5 because the inspected Water World lesson and public-domain reference material provide useful entry points, but the broader Water Science School is not a coherent sequence. Teachers must select, sequence, and localize materials rather than adopt a ready curriculum.",
+    "usefulnessAudience": "K–12 teachers and students seeking water-science background, data, diagrams, interactive activities, and lesson materials",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "epa-students-educators",
@@ -1109,10 +1109,10 @@ const steelsResources = [
       "noaa-education",
       "pa-gateway-to-green"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "EPA Students & Educators earns 4/5 as a curated federal portal because it provides a large, practical starting point with topic filters, lesson plans, teacher guides, activity books, projects, and student resources across environmental education. The official pages contain concrete examples and grade/type labels, not only a homepage description. It is not 5/5 because the portal aggregates many resources of different ages and origins, requires teacher curation, and does not provide one coherent progression or guarantee local standards alignment.",
+    "usefulnessAudience": "K–12 teachers, environmental educators, students, and schools seeking environmental lesson plans, projects, and topic collections",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "smithsonian-makerspaces",
@@ -1157,10 +1157,10 @@ const steelsResources = [
       "teachengineering",
       "exploratorium-tinkering"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Smithsonian Science for Makerspaces earns 4/5 because the official series offers concrete engineering design challenges rather than only general makerspace advice. It includes free lesson plans and 3-D models and explicitly structures student work around observing, making, designing, and testing. It is not 5/5 because the inspected series is a collection of challenges rather than a full progression, implementation depends on materials and facilitator skill, and several pages are older enough that teachers should verify current files, accessibility, and equipment demands.",
+    "usefulnessAudience": "K–12 teachers, makerspace facilitators, informal educators, and STEAM programs with access to design/build materials",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "globe-program",
@@ -1208,10 +1208,10 @@ const steelsResources = [
       "stroud-wikiwatershed",
       "noaa-data-in-classroom"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "GLOBE earns 4/5 because it connects step-by-step protocols and learning activities to authentic data collection, international collaboration, and student research. The official materials describe guest accounts, teacher training, data-entry workflows, campaigns, databases, and research symposia; the implementation guide specifies purposes, time, materials, prerequisites, and activities. It is not 5/5 because equipment, protocol training, teacher time, outdoor access, and account/data-management decisions can be significant barriers, especially for schools with limited resources.",
+    "usefulnessAudience": "K–12 teachers, students, informal educators, and environmental/STEM programs able to support field observation and data analysis",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "nextgenscience-org",
@@ -1253,10 +1253,10 @@ const steelsResources = [
       "sas-steels-hub",
       "nap-framework"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 3,
+    "usefulnessRationale": "Useful for K–12 science teachers, curriculum leaders, coaches, assessors, and supervisors because Use evidence statements, sample tasks, EQuIP tools, and quality examples to judge or revise lessons and units. It is rated 3/5 because the inspected hub offers evidence statements, sample tasks, EQuIP tools, and quality examples, but it is NGSS-oriented rather than Pennsylvania-specific and is not turnkey instruction. Local STEELS crosswalking and design work remain necessary.",
+    "usefulnessAudience": "K–12 science teachers, curriculum leaders, coaches, assessors, and supervisors",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "ngss-quality-examples",
@@ -1299,10 +1299,10 @@ const steelsResources = [
       "nextgenscience-org",
       "openscied"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "NextGenScience quality examples earn 4/5 because the site combines a concrete review rubric with publicly posted examples and criterion-based feedback, giving educators a practical way to examine the design of lessons and units rather than relying on a label alone. The EQuIP tools address three-dimensional design, instructional supports, and monitoring student progress. It is not 5/5 because this is primarily a materials-evaluation and professional-learning resource, not a ready-to-teach curriculum; reliable use requires reviewer knowledge, team time, and careful distinction between quality-design evidence and student-outcome evidence.",
+    "usefulnessAudience": "Science teachers, instructional coaches, curriculum leaders, and reviewers selecting or improving NGSS-style lessons and units",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "stem-teaching-tools",
@@ -1347,10 +1347,10 @@ const steelsResources = [
       "ambitious-science-teaching",
       "wonder-of-science"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "STEM Teaching Tools earns 4/5 as a professional-learning and instructional decision resource because the inspected site organizes concise tools around specific STEM teaching issues and connects them to research and practice, with short courses and practice briefs that can be used in coaching or team planning. It is useful when an educator needs a focused lens on equity, inquiry, assessment, or implementation. It is not 5/5 because the materials are briefs and facilitation supports, not a sequenced curriculum or turnkey classroom resource; value depends on selecting the right issue and translating the guidance into local practice.",
+    "usefulnessAudience": "K–12 STEM teachers, teacher educators, instructional coaches, and leaders working on equity, inquiry, assessment, and implementation",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "openscied",
@@ -1405,10 +1405,10 @@ const steelsResources = [
       "ngss-quality-examples",
       "stem-teaching-tools"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "OpenSciEd earns 4/5 because the official documentation describes unusually complete, openly licensed curriculum materials across grade bands: teacher procedures, instructional strategies, example questions/responses, labs, editable slides, student editions, handouts, assessments, and selected simulations. Professional-learning and support materials improve implementation potential. It is not 5/5 because this is a substantial curriculum adoption rather than a quick lesson download; teachers need planning, materials, professional learning, local sequencing, and version control.",
+    "usefulnessAudience": "K–12 science teachers, instructional coaches, curriculum directors, and districts adopting phenomenon-based science curriculum",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "wonder-of-science",
@@ -1550,10 +1550,10 @@ const steelsResources = [
       "steels-foundation-boxes",
       "nextgenscience-org"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 3,
+    "usefulnessRationale": "Useful for Curriculum directors, science leaders, teacher educators, coaches, and K–12 teachers because Use the Framework to plan coherent progressions and translate three dimensions into units, assessments, and professional learning. It is rated 3/5 because the inspected Framework explains three-dimensional science learning and progressions well, but it is a foundational 2011 report without lessons, assessments, or Pennsylvania implementation materials. It is valuable background for experienced curriculum teams, not an immediately actionable resource for most teachers.",
+    "usefulnessAudience": "Curriculum directors, science leaders, teacher educators, coaches, and K–12 teachers",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "snap-assessments",
@@ -1657,10 +1657,10 @@ const steelsResources = [
       "concord-consortium",
       "codap"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "PhET earns 4/5 as a platform because it combines a large free collection with concrete teacher guidance on facilitation, activity design, pre/post reflection, and inquiry. The inspected research page cautions that simulations support conceptual understanding but do not replace real equipment for every laboratory goal, and the teaching materials emphasize that teacher moves and well-designed activities matter. The platform is broadly useful, but selecting the right simulation, designing the task, ensuring devices/accessibility, and connecting virtual work to physical phenomena still require teacher expertise.",
+    "usefulnessAudience": "Science and mathematics teachers, instructional coaches, and students using guided inquiry in upper elementary through postsecondary settings",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "concord-consortium",
@@ -1705,10 +1705,10 @@ const steelsResources = [
       "phet",
       "stroud-education-curricula"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The Concord Consortium earns 4/5 because the inspected resource finder presents a substantial free collection of virtual labs, models, datasets, assessments, sequences, and teacher resources with grade and resource-type filters. It offers concrete classroom entry points rather than only general links. It is not 5/5 because the platform is a collection rather than one coherent course, teachers must select and sequence activities, and resource quality, grade fit, and digital requirements vary.",
+    "usefulnessAudience": "Middle- and high-school teachers, curriculum planners, and students using technology-rich STEM investigations",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "codap",
@@ -1759,10 +1759,10 @@ const steelsResources = [
       "stroud-wikiwatershed",
       "noaa-data-in-classroom"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "CODAP earns 4/5 because it is a free, browser-based data-analysis environment with guided tutorials, example documents, and inquiry-oriented resources; core use does not require an account. It gives students a practical way to analyze real data and communicate evidence. It is not 5/5 because it is a tool rather than a complete curriculum: teachers must provide meaningful datasets, frame the investigation, and teach data-analysis concepts, and no independent classroom-outcome evidence was established in this review.",
+    "usefulnessAudience": "Middle- and high-school science teachers, instructional coaches, and students learning data analysis",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "teachengineering",
@@ -1862,10 +1862,10 @@ const steelsResources = [
       "stem-teaching-tools",
       "ambitious-science-teaching"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "NSTA earns 4/5 as a broad professional association resource: Daily Do lessons/playlists/units and publications offer useful planning depth. It is not one coherent curriculum and access varies.",
+    "usefulnessAudience": "K–12 science teachers, coaches, curriculum leaders, teacher educators, and informal educators",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pblworks",
@@ -1908,10 +1908,10 @@ const steelsResources = [
       "teachengineering",
       "ngss-storylines"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "PBLWorks earns 4/5 because the Gold Standard model translates PBL into concrete elements, rubrics, planning tools, and examples. It supports design, not a complete STEELS curriculum.",
+    "usefulnessAudience": "K–12 teachers, coaches, school leaders, and curriculum/PD teams",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "project-learning-tree",
@@ -1953,10 +1953,10 @@ const steelsResources = [
       "dcnr-educator-pd",
       "schuylkill-conservation-district"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "PLT earns 4/5 because the K–8 guide contains 50 activities with timing, materials, procedures, student pages, assessments, standards, and outdoor adaptations. It is supplementary rather than a complete science sequence.",
+    "usefulnessAudience": "K–8 teachers, nonformal/natural-resource educators, and environmental-literacy coordinators",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "exploratorium-tinkering",
@@ -1998,10 +1998,10 @@ const steelsResources = [
       "smithsonian-makerspaces",
       "teachengineering"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Exploratorium Tinkering and Science Snacks earn 4/5 because the inspected collection provides accessible, low-cost activities with detailed instructions, images, explanations, grade/subject filters, and NGSS planning tools; the Tinkering Studio adds design and facilitation principles. It is not 5/5 because activities are modular rather than a complete course, and teachers still need to select, prepare, facilitate, and adapt them.",
+    "usefulnessAudience": "Elementary through high-school teachers, makerspace educators, informal educators, and science facilitators",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "pbs-learningmedia",
@@ -2047,10 +2047,10 @@ const steelsResources = [
       "wonder-of-science",
       "hhmi-biointeractive"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 3,
+    "usefulnessRationale": "Useful for PreK–12 teachers, students, instructional coaches, and educators seeking media-rich supplemental lessons because A teacher can use grade/standards filters, open a teacher guide, and combine a media item with investigations, design challenges, discussion prompts, or assessment. It is rated 3/5 because the inspected platform and representative teacher guides show useful filters and workflows, but the collection is not a coherent curriculum and media often requires additional hands-on, assessment, licensing, and age-fit decisions. Its practical value varies substantially by selected item.",
+    "usefulnessAudience": "PreK–12 teachers, students, instructional coaches, and educators seeking media-rich supplemental lessons",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "mystery-science",
@@ -2092,10 +2092,10 @@ const steelsResources = [
       "wonder-of-science",
       "openscied"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Mystery Science earns 4/5 for practical elementary use because it provides ready-to-teach lessons, simple supplies, discussion, assessments, and sequencing. It is not 5/5 because full access is paid, it is K–5 only, and no independent outcomes evidence was established.",
+    "usefulnessAudience": "K–5 teachers, elementary coordinators, homeschool educators, and generalists",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "hhmi-biointeractive",
@@ -2142,10 +2142,10 @@ const steelsResources = [
       "snap-assessments",
       "pbs-learningmedia"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "HHMI BioInteractive earns 4/5 because its core collection is free, grounded in real research, and developed with scientists and educators. Representative resources provide learning targets, estimated times, standards connections, interactive media, educator materials, worksheets, accessibility information, and downloads. It is not 5/5 because teachers must select and sequence the collection, many materials are strongest for secondary biology, and the unreviewed educator-submitted community collection should not be conflated with HHMI-produced materials.",
+    "usefulnessAudience": "High-school and undergraduate biology teachers, especially AP, IB, honors, and introductory life-science instructors",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "ngss-storylines",
@@ -2190,10 +2190,10 @@ const steelsResources = [
       "openscied",
       "wonder-of-science"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Next Generation Science Storylines earns 4/5 because it provides concrete examples and design tools for three-dimensional inquiry. It requires substantial preparation and some units are under development, so it is not a complete curriculum.",
+    "usefulnessAudience": "K–12 science teachers, curriculum designers, coaches, and PD teams",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "macroinvertebrates-org",
@@ -2240,10 +2240,10 @@ const steelsResources = [
       "pfbc-education-portal",
       "pa-envirothon"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Macroinvertebrates.org earns 4/5 as a specialized field tool because it combines visual identification and training resources for authentic watershed investigations. It is not a complete ecology curriculum or stream-health determination.",
+    "usefulnessAudience": "Grades 3–12 teachers, watershed educators, citizen-science coordinators, students, and biomonitors",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "code-org",
@@ -2288,10 +2288,10 @@ const steelsResources = [
       "scratch",
       "csta-standards"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Code.org earns 4/5 because its catalog offers broad K–12 coverage, complete units, projects, assessments, unplugged options, standards mappings, and PD at no curriculum cost. It is not 5/5 because implementation needs devices/preparation and account requirements vary; privacy review is necessary.",
+    "usefulnessAudience": "K–12 computer-science teachers, classroom teachers, coaches, students, and district CS coordinators",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "cs-unplugged",
@@ -2332,10 +2332,10 @@ const steelsResources = [
       "code-org",
       "scratch"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "CS Unplugged earns 4/5 because it makes foundational computer science accessible through free, adaptable low-tech activities. It is not 5/5 because it is modular and requires teacher sequencing, preparation, facilitation, and assessment.",
+    "usefulnessAudience": "Elementary and middle-school teachers, informal educators, families, and low-technology classrooms",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "scratch",
@@ -2378,10 +2378,10 @@ const steelsResources = [
       "cs-unplugged",
       "phet"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "Scratch earns 4/5 because it provides a free, accessible environment for students to create interactive projects while practicing modeling, computational thinking, communication, and iteration. Official educator materials support classroom and informal use across K–12. It is not 5/5 because teachers must design or sequence the science learning, and saving or sharing projects introduces account, moderation, and privacy considerations.",
+    "usefulnessAudience": "Elementary and middle-school teachers, computer-science educators, informal educators, families, librarians, and museum educators",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "csta-standards",
@@ -2424,10 +2424,10 @@ const steelsResources = [
       "code-org",
       "pdesas-portal"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The CSTA K–12 Computer Science Standards earn 4/5 because the official interactive framework provides coherent PK–12 expectations, grade-band organization, concepts, practices, dispositions, implementation examples, progressions, and connections to disciplines such as science. It is a strong planning and alignment reference, but it is not a curriculum, lesson sequence, assessment system, or turnkey professional-learning program.",
+    "usefulnessAudience": "K–12 computer-science teachers, curriculum leaders, district administrators, teacher educators, and standards-alignment teams",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "steels-vocabulary-appendix",
@@ -2475,10 +2475,10 @@ const steelsResources = [
       "sas-steels-hub",
       "steels-curriculum-frameworks"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The STEELS Vocabulary Appendix earns 4/5 because it provides a current, official K–12 reference organized by grade level, course, disciplinary area, Crosscutting Concepts, and Science and Engineering Practices. It gives curriculum teams a practical way to coordinate academic language and vertical progression. It is not 5/5 because it is a planning appendix rather than a set of lessons, and its value depends on embedding terms in meaningful science experiences.",
+    "usefulnessAudience": "K–12 science, technology, engineering, and environmental-literacy teachers; curriculum leaders; coaches; and assessment or language-planning teams",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "steels-content-progressions-ccc",
@@ -2519,10 +2519,10 @@ const steelsResources = [
       "sas-steels-hub",
       "steels-curriculum-frameworks"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The STEELS Crosscutting Concepts Content Progressions earn 4/5 because the official eight-page framework makes the seven CCCs visible across K–2, 3–5, 6–8, and 9–12 and provides increasingly sophisticated expectations. It is especially useful for vertical alignment and for preventing CCCs from becoming disconnected labels. It is not 5/5 because it remains a planning framework that requires teachers to connect the progressions to phenomena, tasks, and assessments.",
+    "usefulnessAudience": "K–12 science teachers, curriculum leaders, instructional coaches, and district teams implementing Pennsylvania STEELS",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "steels-content-progressions-sep",
@@ -2564,10 +2564,10 @@ const steelsResources = [
       "sas-steels-hub",
       "steels-curriculum-frameworks"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The STEELS Science and Engineering Practices Content Progressions earn 4/5 because the official 28-page framework describes the eight SEPs and shows how expectations develop from K–2 through 9–12. It supports vertical planning and helps teams distinguish doing science and engineering from merely recalling facts. It is not 5/5 because it is a reference framework, not a ready-to-teach sequence, and meaningful use requires alignment with phenomena, disciplinary content, materials, and assessment.",
+    "usefulnessAudience": "K–12 science and engineering teachers, curriculum leaders, instructional coaches, and district implementation teams",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "steels-classroom-implementation-descriptors",
@@ -2663,10 +2663,10 @@ const steelsResources = [
       "steels-classroom-implementation-descriptors",
       "steels-coaching-tool-guidance"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The STEELS Classroom Implementation Descriptors Guidance earns 4/5 because it translates the standards into concrete descriptions of teacher and student behaviors across phenomena or problems, multidimensional learning, reaching all students, student-centered culture, and multidimensional assessment. Its Innovation Configuration Map and classroom snapshots give teams a practical shared language for reflection. It is not 5/5 because it is guidance for diagnosis and professional learning, not a lesson sequence, formal evaluation instrument, or proof of classroom effectiveness.",
+    "usefulnessAudience": "K–12 teachers, instructional coaches, school leaders, district implementation teams, and professional-learning facilitators",
+    "usefulnessReviewedAt": "2026-12-22"
   },
   {
     "id": "steels-coaching-tool",
@@ -2756,10 +2756,10 @@ const steelsResources = [
       "steels-coaching-tool",
       "steels-classroom-implementation-descriptors"
     ],
-    "usefulnessRating": null,
-    "usefulnessRationale": null,
-    "usefulnessAudience": null,
-    "usefulnessReviewedAt": null
+    "usefulnessRating": 4,
+    "usefulnessRationale": "The STEELS Coaching Tool Guidance earns 4/5 because it provides a concise, actionable coaching protocol anchored in the Classroom Implementation Descriptors. It clearly defines the three-part coaching cycle, emphasizes teacher agency and student evidence, and explains that the tool is supportive and non-evaluative. It is not 5/5 because it assumes prior knowledge of STEELS, instructional materials, the descriptor map, and collaborative coaching practice; it is guidance for using the tool rather than a complete coaching program.",
+    "usefulnessAudience": "Instructional coaches, school leaders, teacher leaders, and others who support K–12 science teachers",
+    "usefulnessReviewedAt": "2026-12-22"
   }
 ];
 

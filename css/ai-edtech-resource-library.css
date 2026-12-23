@@ -15,6 +15,92 @@
   border: 0;
 }
 
+/* Keep the AI library's introduction focused; supporting context lives in the
+   compact summary strip immediately below the hero. */
+.ai-library-page .page-hero {
+  padding: 30px 0 32px;
+}
+
+.ai-library-page .page-hero-content {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.ai-library-page .page-hero .breadcrumb {
+  margin-bottom: 10px;
+}
+
+.ai-library-page .page-hero-label {
+  margin-bottom: 10px;
+}
+
+.ai-library-page .page-hero-title {
+  max-width: 800px;
+  margin: 0 auto 10px;
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  line-height: 1.1;
+}
+
+.ai-library-page .page-hero-subtitle {
+  max-width: 760px;
+  margin: 0 auto 18px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.ai-library-page .ai-hero-explore {
+  margin-top: 2px;
+}
+
+.ai-library-page .library-summary {
+  padding: 16px 0 20px;
+  border-bottom: 1px solid var(--gray-200);
+  background: var(--gray-50);
+}
+
+.ai-library-page .library-summary .library-stats {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.ai-library-page .library-summary .library-stats div {
+  min-height: 70px;
+  padding: 10px 12px;
+}
+
+.ai-library-page .library-summary .library-stats dt {
+  font-size: clamp(1.1rem, 2vw, 1.55rem);
+}
+
+.ai-library-page .library-summary .library-stats .review-date dt {
+  font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+}
+
+.ai-library-page .library-summary-notices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 960px;
+  margin: 14px auto 0;
+}
+
+.ai-library-page .library-summary .library-trust,
+.ai-library-page .library-summary .library-disclaimer {
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  padding: 11px 14px;
+  border-left-width: 3px;
+  background: var(--white);
+  color: var(--gray-700);
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.ai-library-page #collectionsHeading {
+  scroll-margin-top: 96px;
+}
+
 .ai-library-page .library-trust,
 .ai-library-page .library-disclaimer {
   max-width: 900px;
@@ -767,6 +853,24 @@
 
   .ai-library-page .curation-panel ul {
     columns: 1;
+  }
+}
+
+@media (max-width: 700px) {
+  .ai-library-page .page-hero {
+    padding: 24px 0 26px;
+  }
+
+  .ai-library-page .page-hero-title {
+    font-size: clamp(1.85rem, 9vw, 2.5rem);
+  }
+
+  .ai-library-page .page-hero-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .ai-library-page .library-summary-notices {
+    grid-template-columns: 1fr;
   }
 }
 

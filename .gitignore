@@ -10,3 +10,4 @@ docs/steels-library-data/USEFULNESS_REVIEW_WORKSHEET.md
 docs/resource-library-ratings/*
 !docs/resource-library-ratings/PUBLIC_RATINGS.json
 !docs/resource-library-ratings/README.md
+.env.local

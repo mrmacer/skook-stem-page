@@ -1,0 +1,1248 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Public canonical editorial usefulness ratings for the STEM@Skook29 resource libraries. Ratings are contextual curator assessments, not evidence of effectiveness, user voting, district approval, or endorsement.",
+  "records": [
+    {
+      "library": "AI & EdTech",
+      "id": "acc-aem",
+      "title": "National AEM Center at CAST",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The National AEM Center earns 4/5 because its inspected materials move beyond general accessibility principles into actionable district planning: Quality Indicators, self-study tools, AEM Navigator, role-based resources, and sample RFP/contract language support coordinated systems, timely provision, procurement, data collection, and resource allocation. It is not 5/5 because it is systems-level guidance rather than a classroom lesson bank or product certification; effective use requires cross-functional teams, local policy knowledge, procurement authority, and current legal review.",
+      "usefulnessAudience": "District administrators, special-education leaders, accessibility coordinators, instructional-material teams, procurement committees, teachers, and families",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "acc-cast-udl",
+      "title": "CAST Universal Design for Learning Guidelines 3.0",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The UDL Guidelines 3.0 framework gives educators a reusable planning lens for reducing barriers and designing multiple ways to engage, represent learning, and demonstrate understanding. It is a planning framework, not a lesson bank; impact depends on deliberate local application.",
+      "usefulnessAudience": "Teachers, coaches, and curriculum leaders",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "acc-ciddl",
+      "title": "CIDDL (Center for Innovation, Design, and Digital Learning)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "CIDDL earns 4/5 because its inspected materials combine special-education technology research, accessibility, AI ethics, responsible-integration guidance, professional learning, and implementation support. It is not turnkey curriculum and requires local IEP, accessibility, privacy, and instructional translation.",
+      "usefulnessAudience": "Special-education teachers, curriculum directors, coaches, teacher educators, and district administrators",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "acc-immersive-reader",
+      "title": "Microsoft Immersive Reader and Learning Tools",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "A reading-access layer with familiar tools can be applied directly to classroom text to support decoding, focus, and language access. Availability and feature behavior depend on the host product, and it should complement rather than replace broader accessibility design.",
+      "usefulnessAudience": "Teachers supporting reading access and multilingual learners",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "acc-pattan",
+      "title": "PaTTAN (Pennsylvania Training and Technical Assistance Network)",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "PaTTAN is valuable as a Pennsylvania professional-learning and technical-assistance network for special education, assistive technology, and implementation guidance. Its usefulness is need-dependent, and finding the right current training or resource may require navigation rather than a single ready-made lesson.",
+      "usefulnessAudience": "Pennsylvania special-education teachers, coaches, and administrators",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "ct-appinventor",
+      "title": "MIT App Inventor (with AI extensions)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "MIT App Inventor earns 4/5 because it provides a free browser-based construction environment with step-by-step tutorials at multiple levels and a dedicated AI curriculum that includes lessons, slides, unit outlines, assessments, and standards alignment. Students produce tangible artifacts rather than only discussing AI. It is not 5/5 because successful implementation still requires teacher preparation, device/testing support, and careful treatment of student data, mobile permissions, and AI services; the platform is strongest for computing and project-based AI learning rather than general AI literacy.",
+      "usefulnessAudience": "Middle- and high-school students, computer-science teachers, makerspace educators, and introductory AI/coding programs",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "ct-ml4kids",
+      "title": "Machine Learning for Kids",
+      "usefulnessRating": null,
+      "usefulnessRationale": null,
+      "usefulnessAudience": null,
+      "usefulnessReviewedAt": null
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "ct-scratch",
+      "title": "Scratch",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Scratch provides a familiar creative environment for iterative construction and expression, and it can serve as a foundation for AI-creation projects through extensions and companion tools. Account and child-privacy choices require district review, and AI-specific learning requires a carefully designed project.",
+      "usefulnessAudience": "Elementary through high-school teachers and students building creative-computing projects",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "ct-teachable-machine",
+      "title": "Teachable Machine",
+      "usefulnessRating": 5,
+      "usefulnessRationale": "Browser-based image, sound, and pose training makes an abstract machine-learning concept immediately tangible in a short, hands-on activity without requiring an account. Camera and microphone permissions, dataset bias, and device policy still need explicit classroom handling.",
+      "usefulnessAudience": "Teachers and students exploring machine learning through a bounded project",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "cur-aiedu",
+      "title": "aiEDU: The AI Education Project",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "aiEDU earns 4/5 because the official curriculum portal offers multiple usable formats, from short low-tech activities to multi-day sequences and projects, with grade bands, subject/topic browsing, scaffolded learning, and practice-based assessments. It is designed for integration across existing subjects and does not require prior AI knowledge. It is not 5/5 because the materials require a free account, current resource availability and quality vary across a large portal, and the evidence inspected was primarily the publisher's curriculum documentation rather than independent classroom evaluation.",
+      "usefulnessAudience": "K–12 teachers, instructional coaches, after-school leaders, and school teams building AI readiness across subjects",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "cur-codeorg-ai",
+      "title": "Code.org AI Curriculum (How AI Works, AI Foundations, Generative AI lessons)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Structured curriculum and teacher-managed platform support a multi-grade progression from how AI works to ethics and hands-on activity, especially where a district already uses Code.org. Student accounts, platform setup, and the multi-week scope require local implementation and privacy review.",
+      "usefulnessAudience": "Elementary through high-school teachers and computer-science leads",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "cur-commonsense-ai",
+      "title": "Common Sense Education AI Literacy Lessons",
+      "usefulnessRating": 5,
+      "usefulnessRationale": "Free, short, classroom-ready lessons address how AI works, bias, deepfakes, and responsible use with little preparation. They are close to a Monday-morning classroom resource, although local teachers should still check grade fit and sequence.",
+      "usefulnessAudience": "Middle and high school teachers and instructional coaches",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "cur-dayofai",
+      "title": "Day of AI",
+      "usefulnessRating": 5,
+      "usefulnessRationale": "Day of AI has the strongest practical breadth in this wave: the current curriculum page exposes a PreK–12 progression with concrete grade-band units, standalone lessons, student senate guides, and a 7–12 project-based course. Representative unit pages specify lesson flows, time, materials, and activities such as training a model, examining bias, and evaluating when human judgment should override AI. It earns 5/5 for intended AI-literacy use because it is free, adaptable, developmentally sequenced, and close to classroom-ready. The score is contextual and does not claim independent evidence of learning outcomes; teachers still need an account and local adaptation.",
+      "usefulnessAudience": "PreK–12 classroom teachers, instructional coaches, school leaders, and educators without a computer-science background",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "cur-experience-ai",
+      "title": "Experience AI",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Free lessons, plans, slides, worksheets, videos, and educator training supply a technically grounded path for teaching machine-learning concepts without student accounts. The technical focus may need adaptation for younger learners, non-CS classes, or local standards.",
+      "usefulnessAudience": "Middle and high school teachers and instructional coaches",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "cur-mit-daily",
+      "title": "DAILy Curriculum (Developing AI Literacy)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "DAILy earns 4/5 because the official curriculum is purpose-built for AI literacy rather than generic technology use, with lessons developed by MIT researchers and educators, age-banded materials, hands-on activities, and critical examination of real-world AI. It is practical for educators who need a coherent starting point for AI literacy. It is not 5/5 because the teacher must still review the current download path, adapt examples to local context, and provide facilitation; the research evidence inspected describes the curriculum and design more clearly than independent classroom outcomes.",
+      "usefulnessAudience": "K–12 teachers and students introducing AI concepts, social impact, bias, and responsible use",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "dc-cai",
+      "title": "Content Authenticity Initiative / Content Credentials",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "The Content Authenticity Initiative earns 3/5 as an educational resource because it combines adaptable K–12 media-literacy curricula with a concrete technical concept: cryptographically signed provenance metadata and tools for generating or inspecting Content Credentials. It is useful for advanced media-literacy, journalism, and creative-technology contexts, but it is not a general misinformation curriculum and the technical ecosystem is evolving. The CAI itself warns that credentials do not say whether content is real or fake, identities may be absent, and platform support varies; those limits make a higher score inappropriate for broad classroom usefulness.",
+      "usefulnessAudience": "Media-literacy educators, journalism/creative-arts teachers, digital-media students, and technically inclined educators teaching provenance and authenticity",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "dc-checkology",
+      "title": "Checkology",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Checkology earns 4/5 because it provides a structured, student-facing environment rather than a loose collection of articles: lessons, interactive practice, real-world examples, and assessment materials are designed around repeatable news-literacy skills. The reviewed program materials identify middle and high school as the primary audience and describe flexible lesson selection. It does not earn 5/5 because access, current licensing/registration terms, teacher onboarding, and the fit of individual lessons to local curriculum need confirmation; the available outcome reports are publisher-provided and should not be treated as independent evidence of learning gains.",
+      "usefulnessAudience": "Middle- and high-school teachers, librarians, instructional coaches, and students learning news/media literacy",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "dc-commonsense-digcit",
+      "title": "Common Sense Digital Citizenship Curriculum",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The free grade-banded curriculum provides a broad foundation for privacy, communication, media balance, digital footprints, and online behavior that should precede tool-specific AI instruction. It is not an AI-specific scope and sequence, so teachers must select relevant lessons.",
+      "usefulnessAudience": "K–12 teachers and instructional coaches",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "dc-cor",
+      "title": "Civic Online Reasoning",
+      "usefulnessRating": 5,
+      "usefulnessRationale": "Free lessons and assessments built around lateral reading give teachers a concrete, repeatable way to help students evaluate sources and synthetic or misleading media. It is exceptionally actionable for information evaluation, while remaining narrower than a complete AI-literacy curriculum.",
+      "usefulnessAudience": "Middle and high school teachers and instructional coaches",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "dc-mediawise",
+      "title": "MediaWise",
+      "usefulnessRating": null,
+      "usefulnessRationale": null,
+      "usefulnessAudience": null,
+      "usefulnessReviewedAt": null
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "dc-rumorguard",
+      "title": "RumorGuard",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "RumorGuard earns 3/5 because its entries are concrete, current, and teach a repeatable way to analyze misinformation rather than asking students to memorize a verdict. The official process page documents a curated collection, verification analysis, fact-check links, and technique resources; the site also exposes lessons and quizzes. Its value is situational: it is an example bank and practice layer, not a complete grade-banded curriculum, and the beta/current-event format requires teacher selection, currency checks, and care around sensitive political or health claims.",
+      "usefulnessAudience": "Middle- and high-school teachers, librarians, families, and learners practicing news and misinformation evaluation",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "eval-1edtech-trusted",
+      "title": "1EdTech TrustEd Apps Program",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "Useful for Technology directors, privacy officers, administrators, procurement teams, and app-review committees because Use public rubrics and TrustEd Apps materials to structure vendor questions, review policies, compare documentation, and coordinate local vetting. It is rated 3/5 because the public rubrics and questions are useful, but detailed vetting and management features are member-access benefits and supplier self-assessments are not independent approval. Districts still need local legal, security, accessibility, procurement, and contract work.",
+      "usefulnessAudience": "Technology directors, privacy officers, administrators, procurement teams, and app-review committees",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "eval-commonsense-ai-ratings",
+      "title": "Common Sense AI Ratings",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Common Sense AI Ratings earns 4/5 because the inspected methodology, product index, and representative assessment document hands-on testing, expert review, eight principles, limitations, and current product assessments. It is a risk-screening layer, not a classroom-usefulness score or approval.",
+      "usefulnessAudience": "Technology directors, administrators, teachers, privacy officers, families, and tool-review committees",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "fam-commonsense-family-ai",
+      "title": "Common Sense Media: AI Resources for Families",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The toolkit earns 4/5 because it provides concrete family-engagement materials on AI, privacy, fairness, responsibility, and school success. It is not a K–12 curriculum or independently evaluated intervention.",
+      "usefulnessAudience": "Families, caregivers, community partners, and building administrators",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "fw-ai4k12",
+      "title": "AI4K12: Five Big Ideas in Artificial Intelligence",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The Five Big Ideas and grade-band progression charts give educators a usable spine for deciding what AI literacy means across grades and for mapping lessons to concepts. It is a framework and resource directory, not a complete curriculum or turnkey sequence.",
+      "usefulnessAudience": "Teachers, curriculum directors, and instructional coaches",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "fw-digitalpromise-ai-literacy",
+      "title": "Digital Promise AI Literacy: A Framework to Understand, Evaluate, and Use Emerging Technology",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Digital Promise's current AI and emerging-technology work gives educators and systems leaders a practical way to organize AI-literacy conversations, research, and district use cases without reducing the work to tool training. Local alignment and current-page verification remain necessary.",
+      "usefulnessAudience": "Curriculum directors, coaches, and teachers",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "fw-nist-ai-rmf",
+      "title": "NIST AI Risk Management Framework",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "NIST AI RMF is valuable as a durable risk-management vocabulary and structure, but it is not education-specific and it does not supply school policy language, classroom activities, or a ready-made assessment. The inspected 1.0 publication describes a voluntary, rights-preserving, use-case-agnostic framework; the core and GenAI Profile add lifecycle functions, suggested actions, and profile concepts that can support procurement and governance. It earns 3/5 for district practical usefulness because translation effort is substantial and education teams will need complementary resources to make the framework operational in a school context.",
+      "usefulnessAudience": "District technology leaders, privacy officers, procurement teams, administrators, and organizations building an AI risk-management process",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "fw-pa-ai-k12-guidance",
+      "title": "AI in K–12 Education",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Pennsylvania AI in K–12 Education earns 4/5 because the inspected pages are unusually practical for a state guidance resource: they identify inappropriate uses, inaccurate outputs, privacy, bias, cheating, cybersecurity, vendor misuse, teacher review, accessibility, and concrete questions about purpose, success, data, and equity. It is not 5/5 because it remains guidance rather than a lesson sequence, procurement checklist, or full implementation toolkit, and no independent outcome evidence was established.",
+      "usefulnessAudience": "Classroom teachers, district administrators, families, students, and technology directors",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "fw-pa-ai-literacy-toolkit",
+      "title": "Pennsylvania AI and Digital Media Literacy",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "Pennsylvania AI and Digital Media Literacy earns 3/5 because it is a useful state-level starting point that consolidates practical guidance for families, educators, and students. It is a broad public information hub rather than a sequenced instructional toolkit: the inspected pages provide appropriate-use examples, warnings about public-tool data entry and unsupervised AI grading, and questions for evaluating tools, but do not provide one coherent grade-band progression or implementation plan.",
+      "usefulnessAudience": "District administrators, classroom teachers, families, caregivers, and students",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "fw-pde-implementing-ai",
+      "title": "Implementing AI in Schools",
+      "usefulnessRating": 5,
+      "usefulnessRationale": "A strong first working document for a Pennsylvania district because it turns AI adoption into concrete questions about vendor terms, data control, accessibility, policy, professional learning, and human review. It is immediately useful for framing a leadership meeting or procurement conversation.",
+      "usefulnessAudience": "PA district and building administrators, technology and curriculum leaders",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "fw-teachai-toolkit",
+      "title": "AI Guidance for Schools Toolkit",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The toolkit provides adaptable sample language, communication templates, and policy considerations, shortening the path from a blank page to a reviewable district draft. It requires local legal, stakeholder, and implementation review and is not a finished policy.",
+      "usefulnessAudience": "District administrators, curriculum leaders, coaches, and boards",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "fw-unesco-students",
+      "title": "UNESCO AI Competency Framework for Students",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The UNESCO student framework is a strong curriculum-planning reference because it defines a coherent progression rather than a list of tools: four competency dimensions and three levels of mastery, with pedagogical guidance and a roadmap for adapting to local readiness. It earns 4/5 because it gives curriculum teams a useful common language and helps prevent AI literacy from collapsing into tool training. It is not a turnkey curriculum, lesson bank, or assessment package, so the implementation burden remains significant and local systems must translate the global framework into age-specific instruction.",
+      "usefulnessAudience": "Curriculum authorities, curriculum directors, AI-literacy planners, teacher educators, and teachers designing age-appropriate AI learning",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "fw-unesco-teachers",
+      "title": "UNESCO AI Competency Framework for Teachers",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The teacher framework earns 4/5 because it gives professional learning designers a concrete, balanced structure for teacher growth: 15 competencies across five dimensions and three progression levels. The inspected publication also emphasizes that teachers must retain agency and that AI should complement, not replace, educators. It is not a training course, observation rubric, or implementation plan, so leaders still have to create learning experiences, measures, and local policy around it.",
+      "usefulnessAudience": "Teacher educators, instructional coaches, curriculum leaders, professional-learning designers, and teachers building AI competence",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "fw-used-2023-report",
+      "title": "Artificial Intelligence and the Future of Teaching and Learning",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "The 2023 report earns 3/5 as foundational policy research. It covers people-in-the-loop, equity, safety/privacy, educator involvement, and effectiveness research, but is not a current implementation toolkit, classroom curriculum, or procurement checklist.",
+      "usefulnessAudience": "District administrators, curriculum and technology directors, researchers, and policy teams",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "fw-used-ai-toolkit",
+      "title": "Empowering Education Leaders: A Toolkit for Safe, Ethical, and Equitable AI Integration",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The toolkit is unusually actionable for district-level AI governance because its ten modules move from risk safeguards to instructional strategy, educator literacy, policy, and an organization-wide plan. The PDF includes discussion questions, activities, scenario prompts, and a clear audience beyond technology staff. It earns 4/5 rather than 5/5 because it is non-regulatory guidance that requires substantial local interpretation, legal review, and facilitation; it is a planning backbone, not a ready-to-adopt policy or classroom curriculum.",
+      "usefulnessAudience": "District administrators, curriculum and technology leaders, principals, instructional coaches, teachers, families, and community partners",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "fw-used-dcl-2025",
+      "title": "Dear Colleague Letter: Responsible Integration of AI in Federally Funded Education Programs",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "The 2025 Dear Colleague Letter earns 3/5 as a concise federal funding reference. It identifies permitted examples and principles, but does not provide implementation, procurement, classroom sequence, or outcome evidence.",
+      "usefulnessAudience": "District administrators, curriculum and technology directors, and grant staff",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "fw-used-ocr-ai",
+      "title": "Avoiding the Discriminatory Use of Artificial Intelligence",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "Useful for District administrators, privacy officers, and school boards because Use the official examples to examine bias, disability access, protected groups, and AI-related harm. It is rated 3/5 because the inspected OCR guidance supplies concrete civil-rights examples but explicitly has no force of law and is neither an implementation checklist nor instructional material. Its value is real but narrower and more advisory than the ready-to-use district tools retained as stronger alternatives.",
+      "usefulnessAudience": "District administrators, privacy officers, and school boards",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "fw-used-responsible-edtech-2026",
+      "title": "Responsible Use of Education Technology in the Classroom (2026)",
+      "usefulnessRating": null,
+      "usefulnessRationale": null,
+      "usefulnessAudience": null,
+      "usefulnessReviewedAt": null
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "int-aias",
+      "title": "The AI Assessment Scale (AIAS)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The five-level scale, downloadable templates, worked example, and implementation guide give educators an immediately usable way to declare permitted AI use and align assessment criteria to what students must demonstrate. It is a transparency framework, not a complete assessment system, and adoption claims are publisher-reported.",
+      "usefulnessAudience": "Teachers and curriculum leaders designing transparent AI-use expectations",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "int-detector-research",
+      "title": "GPT Detectors Are Biased Against Non-Native English Writers (Liang et al., Patterns, 2023)",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "Useful for Administrators, high-school teachers, curriculum directors, and academic-integrity teams because Use the study in policy review, staff training, student-support decisions, and assessment-redesign discussions. It is rated 3/5 because the inspected 2023 study is a valuable warning about detector bias, but it is one research paper rather than a current assessment framework or classroom workflow. Its practical use is policy and staff discussion, with substantial translation required.",
+      "usefulnessAudience": "Administrators, high-school teachers, curriculum directors, and academic-integrity teams",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "int-mla-cccc",
+      "title": "MLA-CCCC Joint Task Force on Writing and AI",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "The joint task force offers a useful discussion and policy starting point for writing assignments, authorship, and responsible AI use where teachers need language and assessment guidance rather than a tool. It is not a turnkey sequence and is more directly relevant to writing instruction than to elementary or technical courses.",
+      "usefulnessAudience": "Secondary and higher-education writing teachers and curriculum leaders",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "iu-ai-literacy-framework",
+      "title": "AI Literacy Framework for K-12 Educators (STEM@Skook29 original — planned)",
+      "usefulnessRating": null,
+      "usefulnessRationale": null,
+      "usefulnessAudience": null,
+      "usefulnessReviewedAt": null
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "iu-aup-template",
+      "title": "AI Acceptable Use Policy Template for PA Districts (STEM@Skook29 original — planned)",
+      "usefulnessRating": null,
+      "usefulnessRationale": null,
+      "usefulnessAudience": null,
+      "usefulnessReviewedAt": null
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "iu-edtech-concierge",
+      "title": "EdTech Concierge (STEM@Skook29 original — planned)",
+      "usefulnessRating": null,
+      "usefulnessRationale": null,
+      "usefulnessAudience": null,
+      "usefulnessReviewedAt": null
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "iu-genai-starter-kit",
+      "title": "Generative AI in the Classroom Starter Kit (STEM@Skook29 original — planned)",
+      "usefulnessRating": null,
+      "usefulnessRationale": null,
+      "usefulnessAudience": null,
+      "usefulnessReviewedAt": null
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "iu-steels-hook-generator",
+      "title": "STEELS Lesson Hook Generator (STEM@Skook29 original — planned)",
+      "usefulnessRating": null,
+      "usefulnessRationale": null,
+      "usefulnessAudience": null,
+      "usefulnessReviewedAt": null
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "pa-sas-steels",
+      "title": "PDE Standards Aligned System (SAS) and the STEELS Hub",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The PDE hub earns 4/5 as a Pennsylvania-specific planning and professional-learning gateway connecting standards to materials, assessment, phenomena, coaching, and safety. It is not one curriculum and linked materials require individual review.",
+      "usefulnessAudience": "Pennsylvania teachers, curriculum directors, coaches, and administrators",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "pd-google-genai-educators",
+      "title": "Generative AI for Educators",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The course earns 4/5 because it is free, self-paced, beginner-friendly, hands-on with Gemini/NotebookLM, and offers a certificate. It is Google-centered and was not independently evaluated here, so it is not 5/5.",
+      "usefulnessAudience": "Middle/high-school teachers and instructional coaches",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "pd-iste-ai",
+      "title": "ISTE AI Resources and Courses",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "ISTE earns 4/5 as a professional-learning collection because it includes free lessons, AI-literacy initiatives, leader guidance, student competencies, communities, and structured courses. It is not one coherent course and some deep materials are paid or gated.",
+      "usefulnessAudience": "Teachers, instructional coaches, curriculum directors, and district administrators",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "pd-kti",
+      "title": "Keystone Technology Innovators (KTI)",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "KTI earns 3/5 as a useful Pennsylvania professional-learning community with clear networking value, but access is selective and it is not a public curriculum or complete implementation sequence.",
+      "usefulnessAudience": "Pennsylvania teachers, instructional coaches, building leaders, and district technology leaders",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "pd-microsoft-ai-educators",
+      "title": "Microsoft Learn Educator Center: AI for Educators",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The Microsoft path earns 4/5 because it provides a concrete approximately four-hour sequence on AI, generative AI, prompting, responsible use, classroom applications, Copilot, and critical evaluation. It is vendor-produced and not independently outcome-tested.",
+      "usefulnessAudience": "Teachers, instructional coaches, technology directors, and K–12/higher-ed educators",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "pol-aifored-tracker",
+      "title": "State AI Guidance for Education Tracker",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "Useful for District administrators, curriculum directors, school boards, and technology directors because Compare privacy, procurement, human oversight, integrity, equity, and literacy themes, then inspect original documents. It is rated 3/5 because the inspected tracker is a secondary commercial synthesis. It helps a team find original state guidance, but the educator must verify every summary against authoritative documents; the tracker itself is not policy or implementation guidance.",
+      "usefulnessAudience": "District administrators, curriculum directors, school boards, and technology directors",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "pol-cosn-ai",
+      "title": "CoSN AI in Education Resources",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The CoSN collection earns 4/5 because its checklist and maturity tool provide concrete planning domains and next steps. It is not 5/5 because it requires local facilitation and is not a classroom curriculum or complete legal/privacy program.",
+      "usefulnessAudience": "Technology directors, district administrators, superintendents, and AI planning teams",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "pol-cosn-cgcs-checklist",
+      "title": "K-12 Generative AI Readiness Checklist",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The checklist earns 4/5 because it turns a vague AI-readiness conversation into a concrete cross-functional question set. The inspected PDF includes questions about curriculum integration, educator professional learning, ethical policy, privacy, procurement, security, and evaluating impact; the current CoSN page links the checklist and a 2026 maturity tool that expands it into seven domains. It is practical for a district kickoff or gap analysis, but not a complete assessment instrument: the checklist requires honest local answers, facilitation, and follow-through, and it does not validate a district’s answers or produce implementation capacity by itself.",
+      "usefulnessAudience": "Superintendents, district technology leaders, curriculum leaders, legal/privacy staff, and cross-functional AI planning teams",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "pol-cosn-responsible-technology-2026",
+      "title": "Setting Conditions for Success: Guidelines for Responsible Use of Technology for Schools (2026)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "CoSN's 2026 guidelines earn 4/5 because the inspected PDF translates responsible technology expectations into plain-language principles and provides concrete elementary and secondary Responsible Use Agreement templates. It is immediately useful for policy conversations and family/student communication. It is not 5/5 because it complements rather than replaces district policy, legal review, privacy procedures, or procurement controls, and it does not demonstrate improved student outcomes.",
+      "usefulnessAudience": "District administrators, technology directors, school boards, teachers, and families",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "pol-psba",
+      "title": "PSBA Guidance and Policy Services on Artificial Intelligence",
+      "usefulnessRating": null,
+      "usefulnessRationale": null,
+      "usefulnessAudience": null,
+      "usefulnessReviewedAt": null
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "pol-sreb",
+      "title": "SREB Commission on Artificial Intelligence in Education",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The SREB Commission on AI in Education earns 4/5 as a policy and planning collection because the inspected current pages contain recommendations on guidance, professional learning, standards, capacity, resource allocation, risk management, procurement, safety, and evaluation, plus a K–12 checklist. It is useful for broad planning but not 5/5 because it is a collection rather than one implementation sequence, is primarily policy guidance rather than classroom instruction, and requires local legal, privacy, procurement, funding, and stakeholder decisions.",
+      "usefulnessAudience": "District administrators, school boards, curriculum and technology directors, state education agencies, and postsecondary leaders",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "pr-aifored-prompts",
+      "title": "AI for Education Prompt Library",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "Useful for Teachers, instructional coaches, and education leaders because Start with a structured prompt, replace local information, test the output, and revise with professional judgment. It is rated 3/5 because direct inspection confirmed a substantial publisher-created prompt library, but no independent prompt-quality or classroom-outcome evidence was established and every output requires model, fact, standards, accessibility, and privacy review. It is useful for experienced users but not a strong default for all educators.",
+      "usefulnessAudience": "Teachers, instructional coaches, and education leaders",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "priv-commonsense-privacy",
+      "title": "Common Sense Privacy Program",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "Independent product evaluations provide a practical first screen for data collection, sharing, advertising, and safety before a tool pilot. This is a procurement and triage resource, not a classroom activity; coverage and evaluation dates vary by product.",
+      "usefulnessAudience": "Technology directors, privacy officers, district leaders, and teachers",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "priv-fpf-compass",
+      "title": "Student Privacy Compass",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "FPF earns 4/5 because its inspected collection translates complex privacy issues into training, scenarios, educator guides, and an eight-area technology-adoption framework. It is not a Pennsylvania-specific compliance system or legal advice.",
+      "usefulnessAudience": "Privacy officers, technology directors, district administrators, and teachers",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "priv-ftc-coppa",
+      "title": "FTC Children's Online Privacy Protection Act (COPPA) Guidance",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "The FTC guidance earns 3/5 as a practical privacy reference because it resolves a common operational question—school consent is not a blanket permission and educational purpose matters—and directs districts to review vendor privacy and security practices with legal and technical staff. Its value is important but narrow: it explains COPPA-related responsibilities and does not provide a complete student-privacy program, FERPA analysis, Pennsylvania contract language, or a classroom workflow.",
+      "usefulnessAudience": "District administrators, privacy officers, technology leaders, school counsel, and educators responsible for vetting student-facing services",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "priv-ptac",
+      "title": "Student Privacy at the U.S. Department of Education (PTAC)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "PTAC earns 4/5 for its intended privacy-support purpose because it offers more than static guidance: the official site describes free online or onsite technical assistance, customized agendas, FERPA 101 training with real-life scenarios, and additional courses such as FERPA 201. This is directly useful to a district team that needs help interpreting data-sharing questions. It is not a self-contained vendor-vetting checklist, does not make local legal decisions, and access to customized assistance depends on requesting and scheduling support.",
+      "usefulnessAudience": "District privacy officers, administrators, technology leaders, data stewards, school counsel, and education organizations needing FERPA support",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "priv-sdpc",
+      "title": "Student Data Privacy Consortium and the PA Student Data Privacy Alliance",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The SDPC earns 4/5 because it provides practical privacy-procurement infrastructure. It is not 5/5 because registry functions may require membership and listed agreements are not automatic local approval.",
+      "usefulnessAudience": "Technology directors, privacy officers, district administrators, procurement and legal teams",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "res-hai-index",
+      "title": "Stanford HAI Artificial Intelligence Index Report",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "Useful for Technology directors, district administrators, curriculum directors, high-school teachers, policymakers, and researchers because Prepare briefings, identify trends, compare readiness, and frame local AI-planning questions with current data. It is rated 3/5 because the inspected AI Index provides extensive chapters, visualizations, and public data but requires users to interpret definitions, years, and methods. It supports briefings and context-setting rather than an immediately actionable school implementation.",
+      "usefulnessAudience": "Technology directors, district administrators, curriculum directors, high-school teachers, policymakers, and researchers",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "res-pew-teens-ai",
+      "title": "Pew Research Center: Teens and AI/ChatGPT",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "Pew’s teen-AI research earns 3/5 as a credible but narrow research reference. It provides high-quality survey evidence about reported behavior and attitudes, but is not curriculum, policy guidance, or evidence that a practice improves learning.",
+      "usefulnessAudience": "District administrators, teachers, families, caregivers, and school boards",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "res-rand-ai",
+      "title": "RAND American Educator Panels: AI in Schools Reports",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "RAND AEP earns 4/5 as an independent evidence resource because its inspected report provides nationally representative survey findings about teacher/principal use, privacy concerns, professional learning, and uneven guidance. It describes conditions rather than providing classroom materials or an implementation plan.",
+      "usefulnessAudience": "District administrators, curriculum directors, school boards, principals, and policy teams",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "res-rel-ai-planning-protocols-2026",
+      "title": "AI Planning Protocols for District Leaders",
+      "usefulnessRating": 5,
+      "usefulnessRationale": "AI Planning Protocols for District Leaders earn 5/5 for their intended governance use because the inspected suite converts broad AI questions into facilitated team work with five linked protocols, a navigator, sequencing guidance, worksheets, decision matrices, family-survey materials, and monitoring steps. It is unusually actionable for district leaders: teams can document decisions rather than only read recommendations. The contextual score is not a classroom-effectiveness claim; it requires prework, multiple stakeholders, local data, and time.",
+      "usefulnessAudience": "District administrators, technology and curriculum directors, and school boards",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "stu-assistments",
+      "title": "ASSISTments",
+      "usefulnessRating": 5,
+      "usefulnessRationale": "ASSISTments earns 5/5 for its intended formative-math purpose because the inspected platform combines free access, standards-aligned content, teacher-created assignments, immediate feedback, misconception reports, LMS connections, and a substantial independent evidence base. AIR describes multi-site randomized research examining generalization across diverse settings, making this proposal unusually evidence-supported. The score is scoped to formative math practice and does not claim every AI-supported feature or classroom will produce the same result.",
+      "usefulnessAudience": "Grades 1–12 math teachers, instructional coaches, and math-intervention teams, especially middle school",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "stu-khanmigo",
+      "title": "Khanmigo",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "Khanmigo earns 3/5 because its teacher workflow is useful and tied to Khan Academy content, but student access is restricted and varies by district, parent access, age, and feature. The Socratic/hint-oriented framing may support thinking, yet the combined resource is not broadly available as a normal classroom student tutor. The score is not a judgment on Khan Academy's general content library and is not based on independent Khanmigo outcome evidence.",
+      "usefulnessAudience": "Teachers, district partners, families, adult learners, and students with eligible access",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "tool-adobe-express-edu",
+      "title": "Adobe Express for Education",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Adobe Express for Education earns 4/5 because the inspected official materials document an education-specific creation and assignment workflow with templates, guided activities, classrooms, collaboration, comments, progress monitoring, and student invitations. It supports authentic communication and media-production work across subjects. It is not 5/5 because provisioning, regional features, LMS integration, AI availability, and accessibility need local verification; the score reflects practical creation workflow, not independent learning-outcome evidence.",
+      "usefulnessAudience": "K–12 teachers, students, media-literacy educators, and school technology administrators",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "tool-brisk",
+      "title": "Brisk Teaching",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Its extension-based workflow makes common planning, feedback, and differentiation tasks available where educators already work, which is a clear low-friction pilot advantage. Extension permissions, generated-output quality, detector limitations, and free-plan changes require review.",
+      "usefulnessAudience": "Teachers using browser-based planning and feedback tools",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "tool-canva-edu",
+      "title": "Canva for Education",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Canva for Education earns 4/5 when evaluated as a classroom creation and collaboration environment, not as a standalone AI curriculum. The official help and safety pages document thousands of templates, real-time feedback, teacher invitations, school-controlled AI, external-sharing restrictions, audit logs, data export, and no training on Canva Education content. It does not earn 5/5 because eligibility verification, teacher invitation, parental consent for children under 13, school configuration, and the breadth of the toolset create implementation work; creative production value is not the same as instructional effectiveness.",
+      "usefulnessAudience": "Eligible K–12 teachers, school librarians, curriculum specialists, schools, districts, and invited K–12 students",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "tool-chatgpt-teachers",
+      "title": "ChatGPT for Teachers",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "A teacher-facing workspace can support planning, drafting, and adaptation without positioning students as direct users, making it useful for bounded teacher workflows. Eligibility, pricing, data handling, and district approval require current confirmation; it is not a student platform.",
+      "usefulnessAudience": "Individual teachers and instructional coaches",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "tool-claude-teachers",
+      "title": "Claude for Teachers",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Verified educators have concrete workflows for lesson planning, differentiation, standards-connected drafting, and teacher-only preparation, while schools can evaluate a separate school or district offering. The evidence is provider documentation and early feedback rather than independent classroom-outcome evidence.",
+      "usefulnessAudience": "Individual teachers and school or district teams evaluating teacher-facing AI",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "tool-copilot-edu",
+      "title": "Microsoft Copilot for Education",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Copilot for Education earns 4/5 because the official offering combines everyday educator/staff assistance with institution-grounded workflows and explicit IT controls. Copilot Chat is available at no additional cost for eligible A1/A3/A5 accounts, while licensed Microsoft 365 Copilot can securely ground responses in school context and support agents. The score is not 5/5 because licensing and configuration are material barriers, K–12 student access has age-group rules, and a broad assistant/agent platform still requires educators to verify outputs and districts to govern use.",
+      "usefulnessAudience": "Teachers, school staff, district technology leaders, and eligible students in Microsoft 365 Education tenants",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "tool-curipod",
+      "title": "Curipod",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Curipod earns 4/5 because the official workflow is concrete and teacher-led: lesson generation, live student joining, moderation, structured feedback, and revision are integrated rather than leaving students in an unsupervised chatbot. It is not 5/5 because free-plan limits, internet dependence, teacher moderation, generated-content review, and accessibility gaps matter; the accessibility report notes partial keyboard support and an inaccessible drawing canvas. No independent classroom-outcome evidence was established.",
+      "usefulnessAudience": "K–12 teachers, instructional coaches, and students participating in teacher-led lessons",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "tool-diffit",
+      "title": "Diffit",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Diffit earns 4/5 because the inspected workflow is unusually direct for a teacher: input existing content, generate scaffolds, refine reading level/activities/translation, and print or export. The free tier supports editing and PDF/print output, while the school tier adds standards/MTSS/DOK alignment, curriculum grounding, and platform exports. The resource is strong for teacher productivity and differentiation, but not 5/5 because output quality still requires teacher verification, the free tier is limited to recent content/history and PDF-style outputs, and the evidence reviewed is largely vendor documentation plus a vendor-reported survey.",
+      "usefulnessAudience": "Classroom teachers, instructional coaches, and school leaders supporting differentiation, ELL, SPED, intervention, and MTSS work",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "tool-eduaide",
+      "title": "Eduaide.ai",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "Useful for Teachers, instructional coaches, and curriculum teams because A teacher can select a structured template, draft a lesson or assessment, translate or differentiate it, and export a first draft for human review and local adaptation. It is rated 3/5 because the inspected workflow is structured and useful, but the free plan is limited, important features require Pro, and no independent classroom-outcome evidence was established. The generated materials still require substantial teacher verification before use.",
+      "usefulnessAudience": "Teachers, instructional coaches, and curriculum teams",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "tool-gemini-edu",
+      "title": "Gemini for Education (Google Workspace for Education)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Gemini for Education earns 4/5 because its current offering covers a broad set of real educator workflows inside a familiar education ecosystem: lesson and assessment drafting, re-leveling, translation, feedback suggestions, study guides, and administrative tasks. Google documents institution controls, enterprise-grade data protection, and an explicit instruction to check and refine output. It is not 5/5 because the product surface is rapidly changing, access differs by edition, role, age, and admin configuration, and the platform’s broad generative capability shifts substantial quality and instructional judgment back to the educator.",
+      "usefulnessAudience": "Educators, school staff, instructional leaders, and eligible students in institutions with Google Workspace for Education",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "tool-magicschool",
+      "title": "MagicSchool AI",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "A broad set of teacher workflows can reduce preparation time and support differentiation when an educator keeps review and judgment in the loop. Outputs need accuracy and bias review, and privacy terms, free limits, and district requirements can change.",
+      "usefulnessAudience": "Teachers, coaches, and districts piloting teacher-facing AI",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "tool-notebooklm",
+      "title": "NotebookLM (Workspace for Education)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Source-grounded notebooks can help a teacher synthesize a selected packet of documents and prepare questions or summaries without relying on an open-ended knowledge base. Outputs can flatten nuance, and Workspace service settings and district controls must be checked before sensitive use.",
+      "usefulnessAudience": "Teachers and approved district users working from bounded source sets",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "AI & EdTech",
+      "id": "tool-schoolai",
+      "title": "SchoolAI",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Teacher-created Spaces and monitoring controls offer a practical route for structured, teacher-mediated AI activity rather than unbounded student tool use. Chat quality depends on teacher design, and current compliance documentation and learning-outcome evidence need district review.",
+      "usefulnessAudience": "Teachers and districts piloting monitored AI spaces",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "ambitious-science-teaching",
+      "title": "Ambitious Science Teaching",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Its four practice sets—planning, eliciting, supporting, and pressing—give a usable structure for making student ideas and changing explanations visible.",
+      "usefulnessAudience": "K–12 teachers, teacher educators, and professional-learning teams",
+      "usefulnessReviewedAt": "2026-12-21"
+    },
+    {
+      "library": "STEELS",
+      "id": "codap",
+      "title": "CODAP (Common Online Data Analysis Platform)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "CODAP earns 4/5 because it is a free, browser-based data-analysis environment with guided tutorials, example documents, and inquiry-oriented resources; core use does not require an account. It gives students a practical way to analyze real data and communicate evidence. It is not 5/5 because it is a tool rather than a complete curriculum: teachers must provide meaningful datasets, frame the investigation, and teach data-analysis concepts, and no independent classroom-outcome evidence was established in this review.",
+      "usefulnessAudience": "Middle- and high-school science teachers, instructional coaches, and students learning data analysis",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "code-org",
+      "title": "Code.org",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Code.org earns 4/5 because its catalog offers broad K–12 coverage, complete units, projects, assessments, unplugged options, standards mappings, and PD at no curriculum cost. It is not 5/5 because implementation needs devices/preparation and account requirements vary; privacy review is necessary.",
+      "usefulnessAudience": "K–12 computer-science teachers, classroom teachers, coaches, students, and district CS coordinators",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "concord-consortium",
+      "title": "Concord Consortium STEM Resource Finder",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The Concord Consortium earns 4/5 because the inspected resource finder presents a substantial free collection of virtual labs, models, datasets, assessments, sequences, and teacher resources with grade and resource-type filters. It offers concrete classroom entry points rather than only general links. It is not 5/5 because the platform is a collection rather than one coherent course, teachers must select and sequence activities, and resource quality, grade fit, and digital requirements vary.",
+      "usefulnessAudience": "Middle- and high-school teachers, curriculum planners, and students using technology-rich STEM investigations",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "cs-unplugged",
+      "title": "CS Unplugged",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "CS Unplugged earns 4/5 because it makes foundational computer science accessible through free, adaptable low-tech activities. It is not 5/5 because it is modular and requires teacher sequencing, preparation, facilitation, and assessment.",
+      "usefulnessAudience": "Elementary and middle-school teachers, informal educators, families, and low-technology classrooms",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "csta-standards",
+      "title": "CSTA K-12 Computer Science Standards",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The CSTA K–12 Computer Science Standards earn 4/5 because the official interactive framework provides coherent PK–12 expectations, grade-band organization, concepts, practices, dispositions, implementation examples, progressions, and connections to disciplines such as science. It is a strong planning and alignment reference, but it is not a curriculum, lesson sequence, assessment system, or turnkey professional-learning program.",
+      "usefulnessAudience": "K–12 computer-science teachers, curriculum leaders, district administrators, teacher educators, and standards-alignment teams",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "da-vinci-steels-pd",
+      "title": "Da Vinci Science Center STEELS Professional Development",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Da Vinci Science Center STEELS Professional Development earns 4/5 because the inspected educator page provides concrete PA STEELS preparation, Act 48 status, hands-on investigations, modeling, productive talk, three-dimensional lesson evaluation, assessment, equity, engineering, and leadership pathways. BNGST, PLANS, and Inquiry Institute descriptions make the participant experience more tangible than a generic PD listing. It is not 5/5 because it is a paid, scheduled service requiring booking, budget, and often travel; the evidence is provider documentation rather than independent outcome research.",
+      "usefulnessAudience": "K–12 science teachers, instructional coaches, administrators, district teams, and school leaders implementing PA STEELS",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "dcnr-educator-pd",
+      "title": "PA State Parks Educator Professional Development",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "PA State Parks Educator Professional Development earns 4/5 because the inspected pages describe concrete curricula, hands-on field investigations, standards connections, Act 48 eligibility, equipment support, and curriculum access through training. The Watershed Education program is especially actionable because it links classroom lessons, stream monitoring, data interpretation, portfolios, and stewardship projects. It is not 5/5 because access depends on scheduled training and may involve travel, fees, group requirements, equipment, and site permissions.",
+      "usefulnessAudience": "Pennsylvania teachers, preservice teachers, nonformal environmental educators, and district teams, especially grades 6–12 for Watershed Education",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "dcnr-watershed-education",
+      "title": "DCNR Watershed Education Program",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The program combines watershed curriculum, field investigation, equipment, and an educator workshop pathway for sustained environmental learning.",
+      "usefulnessAudience": "Pennsylvania middle- and high-school educators planning watershed learning",
+      "usefulnessReviewedAt": "2026-12-21"
+    },
+    {
+      "library": "STEELS",
+      "id": "epa-students-educators",
+      "title": "EPA Students & Educators Resources",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "EPA Students & Educators earns 4/5 as a curated federal portal because it provides a large, practical starting point with topic filters, lesson plans, teacher guides, activity books, projects, and student resources across environmental education. The official pages contain concrete examples and grade/type labels, not only a homepage description. It is not 5/5 because the portal aggregates many resources of different ages and origins, requires teacher curation, and does not provide one coherent progression or guarantee local standards alignment.",
+      "usefulnessAudience": "K–12 teachers, environmental educators, students, and schools seeking environmental lesson plans, projects, and topic collections",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "exploratorium-tinkering",
+      "title": "Exploratorium Tinkering Studio & Science Snacks",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Exploratorium Tinkering and Science Snacks earn 4/5 because the inspected collection provides accessible, low-cost activities with detailed instructions, images, explanations, grade/subject filters, and NGSS planning tools; the Tinkering Studio adds design and facilitation principles. It is not 5/5 because activities are modular rather than a complete course, and teachers still need to select, prepare, facilitate, and adapt them.",
+      "usefulnessAudience": "Elementary through high-school teachers, makerspace educators, informal educators, and science facilitators",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "globe-program",
+      "title": "GLOBE Program",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "GLOBE earns 4/5 because it connects step-by-step protocols and learning activities to authentic data collection, international collaboration, and student research. The official materials describe guest accounts, teacher training, data-entry workflows, campaigns, databases, and research symposia; the implementation guide specifies purposes, time, materials, prerequisites, and activities. It is not 5/5 because equipment, protocol training, teacher time, outdoor access, and account/data-management decisions can be significant barriers, especially for schools with limited resources.",
+      "usefulnessAudience": "K–12 teachers, students, informal educators, and environmental/STEM programs able to support field observation and data analysis",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "hawk-mountain",
+      "title": "Hawk Mountain Sanctuary Education Programs",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Hawk Mountain Sanctuary Education Programs earn 4/5 because the inspected teacher resources include directly usable guides, classroom lessons, field-trip notebooks, Spanish materials, authentic migration data, technology activities, and standards connections. The resource is more than general nature information: its curricula support ecology, geography, mathematics, and data analysis. It is not 5/5 because the content is specialized around raptors and Appalachian ecology, some activities need Google Earth, R, webcams, or field context, and the current distance-education page says that program is not being offered.",
+      "usefulnessAudience": "Elementary through high-school teachers, environmental educators, field-trip planners, and students studying raptor biology, ecology, migration, conservation, or data analysis",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "hhmi-biointeractive",
+      "title": "HHMI BioInteractive",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "HHMI BioInteractive earns 4/5 because its core collection is free, grounded in real research, and developed with scientists and educators. Representative resources provide learning targets, estimated times, standards connections, interactive media, educator materials, worksheets, accessibility information, and downloads. It is not 5/5 because teachers must select and sequence the collection, many materials are strongest for secondary biology, and the unreviewed educator-submitted community collection should not be conflated with HHMI-produced materials.",
+      "usefulnessAudience": "High-school and undergraduate biology teachers, especially AP, IB, honors, and introductory life-science instructors",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "macroinvertebrates-org",
+      "title": "Macroinvertebrates.org",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Macroinvertebrates.org earns 4/5 as a specialized field tool because it combines visual identification and training resources for authentic watershed investigations. It is not a complete ecology curriculum or stream-health determination.",
+      "usefulnessAudience": "Grades 3–12 teachers, watershed educators, citizen-science coordinators, students, and biomonitors",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "mystery-science",
+      "title": "Mystery Science",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Mystery Science earns 4/5 for practical elementary use because it provides ready-to-teach lessons, simple supplies, discussion, assessments, and sequencing. It is not 5/5 because full access is paid, it is K–5 only, and no independent outcomes evidence was established.",
+      "usefulnessAudience": "K–5 teachers, elementary coordinators, homeschool educators, and generalists",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "nap-framework",
+      "title": "A Framework for K-12 Science Education",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "Useful for Curriculum directors, science leaders, teacher educators, coaches, and K–12 teachers because Use the Framework to plan coherent progressions and translate three dimensions into units, assessments, and professional learning. It is rated 3/5 because the inspected Framework explains three-dimensional science learning and progressions well, but it is a foundational 2011 report without lessons, assessments, or Pennsylvania implementation materials. It is valuable background for experienced curriculum teams, not an immediately actionable resource for most teachers.",
+      "usefulnessAudience": "Curriculum directors, science leaders, teacher educators, coaches, and K–12 teachers",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "nasa-learning-resources",
+      "title": "NASA STEM Learning Resources",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "NASA STEM Learning resources earn 4/5 because the official lesson collection is organized by grade band and time, includes hands-on/design-based activities, mini-lessons, lesson plans, and interactives, and connects science learning to authentic NASA work. This is practical for teachers who need a high-quality starting point or enrichment activity. It is not 5/5 because the portal is a large collection rather than one coherent curriculum; teachers still need to vet alignment, accessibility, technology, and the amount of preparation for each item.",
+      "usefulnessAudience": "K–12 teachers, informal educators, students, and STEM programs seeking space, Earth, climate, and engineering resources",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "nextgenscience-org",
+      "title": "NextGenScience (nextgenscience.org)",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "Useful for K–12 science teachers, curriculum leaders, coaches, assessors, and supervisors because Use evidence statements, sample tasks, EQuIP tools, and quality examples to judge or revise lessons and units. It is rated 3/5 because the inspected hub offers evidence statements, sample tasks, EQuIP tools, and quality examples, but it is NGSS-oriented rather than Pennsylvania-specific and is not turnkey instruction. Local STEELS crosswalking and design work remain necessary.",
+      "usefulnessAudience": "K–12 science teachers, curriculum leaders, coaches, assessors, and supervisors",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "ngss-quality-examples",
+      "title": "Examples of Quality NGSS Design (incl. EQuIP Rubric)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "NextGenScience quality examples earn 4/5 because the site combines a concrete review rubric with publicly posted examples and criterion-based feedback, giving educators a practical way to examine the design of lessons and units rather than relying on a label alone. The EQuIP tools address three-dimensional design, instructional supports, and monitoring student progress. It is not 5/5 because this is primarily a materials-evaluation and professional-learning resource, not a ready-to-teach curriculum; reliable use requires reviewer knowledge, team time, and careful distinction between quality-design evidence and student-outcome evidence.",
+      "usefulnessAudience": "Science teachers, instructional coaches, curriculum leaders, and reviewers selecting or improving NGSS-style lessons and units",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "ngss-storylines",
+      "title": "NextGen Science Storylines",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Next Generation Science Storylines earns 4/5 because it provides concrete examples and design tools for three-dimensional inquiry. It requires substantial preparation and some units are under development, so it is not a complete curriculum.",
+      "usefulnessAudience": "K–12 science teachers, curriculum designers, coaches, and PD teams",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "noaa-data-in-classroom",
+      "title": "NOAA Data in the Classroom",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "NOAA Data in the Classroom earns 4/5 because the inspected materials make data literacy an actual student workflow rather than a data portal alone. The modules include scaffolded levels, teacher guides, worksheets, and an explicit progression toward student-generated questions, data collection, and claim-evidence-reasoning. Its limitations keep it below 5/5: the domain focus is narrower than a general science curriculum, authentic-data interpretation takes teacher preparation, and available modules vary in current technology and local fit.",
+      "usefulnessAudience": "Middle- and high-school science teachers and students learning to ask questions, analyze authentic ocean/climate data, and build evidence-based explanations",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "noaa-education",
+      "title": "NOAA Education Resource Collections",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "Useful for K–12 teachers, informal educators, parents, and STEM programs seeking marine, weather, climate, and Earth-system resources because An educator can filter by audience, resource type, topic, or NGSS disciplinary core idea, then select a classroom-ready lesson or NOAA data activity for a weather, climate, ocean, freshwater, or marine-life investigation. It is rated 3/5 because the inspected filters and topic collections make discovery useful, but the portal aggregates many formats and partner materials with variable preparation, currency, accessibility, and grade fit. Teachers must curate representative lessons individually.",
+      "usefulnessAudience": "K–12 teachers, informal educators, parents, and STEM programs seeking marine, weather, climate, and Earth-system resources",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "nsta",
+      "title": "National Science Teaching Association (NSTA)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "NSTA earns 4/5 as a broad professional association resource: Daily Do lessons/playlists/units and publications offer useful planning depth. It is not one coherent curriculum and access varies.",
+      "usefulnessAudience": "K–12 science teachers, coaches, curriculum leaders, teacher educators, and informal educators",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "openscied",
+      "title": "OpenSciEd",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "OpenSciEd earns 4/5 because the official documentation describes unusually complete, openly licensed curriculum materials across grade bands: teacher procedures, instructional strategies, example questions/responses, labs, editable slides, student editions, handouts, assessments, and selected simulations. Professional-learning and support materials improve implementation potential. It is not 5/5 because this is a substantial curriculum adoption rather than a quick lesson download; teachers need planning, materials, professional learning, local sequencing, and version control.",
+      "usefulnessAudience": "K–12 science teachers, instructional coaches, curriculum directors, and districts adopting phenomenon-based science curriculum",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "pa-envirothon",
+      "title": "Pennsylvania Envirothon",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Pennsylvania Envirothon earns 4/5 for coached environmental-science use because its inspected materials provide unusually concrete objectives, standards correlations, reference lists, teacher tips, hands-on station formats, and current-issue integration. It can also supply substantial natural-resource content for a course or club. It is not 5/5 because it is competition-centered and demanding rather than a general classroom sequence; annual materials change and sustained coaching, field practice, and identification resources are required.",
+      "usefulnessAudience": "High-school students, Envirothon coaches, science teachers, conservation clubs, and county conservation-district partners",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "pa-gateway-to-green",
+      "title": "Pennsylvania Gateway to Green",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Pennsylvania Gateway to Green earns 4/5 as a state-specific environmental-literacy planning hub because the inspected pages provide MWEE resources, educator materials, provider discovery, and planning support rather than only a directory. Its practical value is strongest for place-based investigations and school/community planning. It is not 5/5 because it is a curated hub rather than one curriculum, many links lead to external organizations, and implementation still requires local planning, field access, standards decisions, and provider availability.",
+      "usefulnessAudience": "Pennsylvania K–12 teachers, nonformal educators, environmental-literacy coordinators, and school/community planners",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "pblworks",
+      "title": "PBLWorks",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "PBLWorks earns 4/5 because the Gold Standard model translates PBL into concrete elements, rubrics, planning tools, and examples. It supports design, not a complete STEELS curriculum.",
+      "usefulnessAudience": "K–12 teachers, coaches, school leaders, and curriculum/PD teams",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "pbs-learningmedia",
+      "title": "PBS LearningMedia",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "Useful for PreK–12 teachers, students, instructional coaches, and educators seeking media-rich supplemental lessons because A teacher can use grade/standards filters, open a teacher guide, and combine a media item with investigations, design challenges, discussion prompts, or assessment. It is rated 3/5 because the inspected platform and representative teacher guides show useful filters and workflows, but the collection is not a coherent curriculum and media often requires additional hands-on, assessment, licensing, and age-fit decisions. Its practical value varies substantially by selected item.",
+      "usefulnessAudience": "PreK–12 teachers, students, instructional coaches, and educators seeking media-rich supplemental lessons",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "pde-science-standards-page",
+      "title": "PDE Science Standards Page",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "Useful for Pennsylvania educators, curriculum directors, administrators, and families seeking the state science/STEELS standards context because A curriculum leader can use the page as an authoritative orientation, then follow its STEELS Hub links to standards, implementation materials, and supporting frameworks when planning local adoption. It is rated 3/5 because the inspected page is a reliable orientation and gateway to STEELS materials, but it does not itself provide a curriculum, lesson, assessment, or local implementation sequence. Its function overlaps with the stronger SAS/STEELS Hub entry retained as stronger alternatives.",
+      "usefulnessAudience": "Pennsylvania educators, curriculum directors, administrators, and families seeking the state science/STEELS standards context",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "pdesas-portal",
+      "title": "SAS Portal (Standards Aligned System)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The SAS Portal earns 4/5 because it is an unusually broad state infrastructure resource: the inspected pages document searchable standards, curriculum frameworks, aligned materials, learning progressions, assessment tools, and a STEELS Hub. The portal can connect standards to resources and assessment rather than leaving educators with isolated PDFs. It is not 5/5 because navigation and account/portal complexity require learning, linked resources vary, and the portal is infrastructure rather than a coherent curriculum or guarantee that every resource is current and locally suitable.",
+      "usefulnessAudience": "Pennsylvania educators, curriculum leaders, administrators, and district teams using standards-aligned resources and assessments",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "pfbc-education-portal",
+      "title": "PFBC Activities & Education Portal",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "PFBC Activities & Education Portal earns 4/5 because the inspected Commonwealth portal provides a free, state-specific collection spanning aquatic habitats, watersheds, pollution, macroinvertebrates, fishing, and water safety. The representative Basic Fishing Fundamentals package includes an activity booklet and sequenced videos, making the portal more actionable than a general agency page. It is not 5/5 because it is a mixed collection rather than a coherent curriculum, some PDFs are older, and recreation content may be more prominent than inquiry-based environmental science.",
+      "usefulnessAudience": "Elementary and middle-school teachers, informal educators, families, fishing and boating programs, and educators teaching Pennsylvania aquatic habitats or water safety",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "phet",
+      "title": "PhET Interactive Simulations",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "PhET earns 4/5 as a platform because it combines a large free collection with concrete teacher guidance on facilitation, activity design, pre/post reflection, and inquiry. The inspected research page cautions that simulations support conceptual understanding but do not replace real equipment for every laboratory goal, and the teaching materials emphasize that teacher moves and well-designed activities matter. The platform is broadly useful, but selecting the right simulation, designing the task, ensuring devices/accessibility, and connecting virtual work to physical phenomena still require teacher expertise.",
+      "usefulnessAudience": "Science and mathematics teachers, instructional coaches, and students using guided inquiry in upper elementary through postsecondary settings",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "project-learning-tree",
+      "title": "Project Learning Tree",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "PLT earns 4/5 because the K–8 guide contains 50 activities with timing, materials, procedures, student pages, assessments, standards, and outdoor adaptations. It is supplementary rather than a complete science sequence.",
+      "usefulnessAudience": "K–8 teachers, nonformal/natural-resource educators, and environmental-literacy coordinators",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "sas-steels-hub",
+      "title": "PDE STEELS Hub (SAS)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The PDE STEELS Hub earns 4/5 as an official implementation starting point because it brings together the adopted standards, implementation map, foundation boxes, and curriculum frameworks in one state resource. The inspected hub explicitly frames these materials for implementation and curriculum design rather than merely listing standards. It is not 5/5 because the hub is a framework/navigation resource, not a coherent classroom curriculum or a complete local implementation plan; districts still need curriculum mapping, professional learning, assessment design, and local decisions.",
+      "usefulnessAudience": "Pennsylvania K–12 science, technology, engineering, and environmental-literacy educators; curriculum leaders; administrators; and district teams",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "schuylkill-conservation-district",
+      "title": "Schuylkill Conservation District Environmental Education",
+      "usefulnessRating": null,
+      "usefulnessRationale": null,
+      "usefulnessAudience": null,
+      "usefulnessReviewedAt": null
+    },
+    {
+      "library": "STEELS",
+      "id": "scratch",
+      "title": "Scratch",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Scratch earns 4/5 because it provides a free, accessible environment for students to create interactive projects while practicing modeling, computational thinking, communication, and iteration. Official educator materials support classroom and informal use across K–12. It is not 5/5 because teachers must design or sequence the science learning, and saving or sharing projects introduces account, moderation, and privacy considerations.",
+      "usefulnessAudience": "Elementary and middle-school teachers, computer-science educators, informal educators, families, librarians, and museum educators",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "smithsonian-makerspaces",
+      "title": "Smithsonian Science for Makerspaces",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Smithsonian Science for Makerspaces earns 4/5 because the official series offers concrete engineering design challenges rather than only general makerspace advice. It includes free lesson plans and 3-D models and explicitly structures student work around observing, making, designing, and testing. It is not 5/5 because the inspected series is a collection of challenges rather than a full progression, implementation depends on materials and facilitator skill, and several pages are older enough that teachers should verify current files, accessibility, and equipment demands.",
+      "usefulnessAudience": "K–12 teachers, makerspace facilitators, informal educators, and STEAM programs with access to design/build materials",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "snap-assessments",
+      "title": "Stanford NGSS Assessment Project (SNAP)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "SNAP offers short and instructionally embedded performance assessments with rubrics that help teams practice collecting evidence of integrated dimensions.",
+      "usefulnessAudience": "Assessment teams, instructional coaches, and teachers building three-dimensional assessments",
+      "usefulnessReviewedAt": "2026-12-21"
+    },
+    {
+      "library": "STEELS",
+      "id": "steels-assessment-toolkit",
+      "title": "STEELS Assessment Toolkit",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The toolkit earns 4/5 because the inspected Module 1 guide is a real facilitation resource, not merely a standards summary: it specifies audience, timing, preparation, session goals, leader notes, example task analysis, and evaluation questions. It gives teams a practical route into phenomenon/problem-based and multidimensional assessment. It is not a bank of ready-to-administer assessments and requires a trained facilitator, substantial time, prior understanding of phenomena and three-dimensional learning, and access to the other modules/materials.",
+      "usefulnessAudience": "K–12 science, technology and engineering, and environmental-literacy teachers; curriculum coordinators; school leaders; and professional-learning facilitators",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "steels-classroom-implementation-descriptors",
+      "title": "STEELS Classroom Implementation Descriptors for Students and Teachers",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The descriptors provide shared teacher-and-student language for recognizing phenomenon-driven, multidimensional, and student-centered STEELS practice.",
+      "usefulnessAudience": "Instructional coaches, school leaders, and teacher teams",
+      "usefulnessReviewedAt": "2026-12-21"
+    },
+    {
+      "library": "STEELS",
+      "id": "steels-coaching-tool",
+      "title": "STEELS Coaching Tool",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Its pre-observation, observation, and post-observation cycle gives coaches a concrete structure for evidence-based, non-evaluative reflection on STEELS instruction.",
+      "usefulnessAudience": "Instructional coaches, school leaders, and teacher leaders",
+      "usefulnessReviewedAt": "2026-12-21"
+    },
+    {
+      "library": "STEELS",
+      "id": "steels-coaching-tool-guidance",
+      "title": "Guidance Document: STEELS Coaching Tool",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The STEELS Coaching Tool Guidance earns 4/5 because it provides a concise, actionable coaching protocol anchored in the Classroom Implementation Descriptors. It clearly defines the three-part coaching cycle, emphasizes teacher agency and student evidence, and explains that the tool is supportive and non-evaluative. It is not 5/5 because it assumes prior knowledge of STEELS, instructional materials, the descriptor map, and collaborative coaching practice; it is guidance for using the tool rather than a complete coaching program.",
+      "usefulnessAudience": "Instructional coaches, school leaders, teacher leaders, and others who support K–12 science teachers",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "steels-content-progressions-ccc",
+      "title": "STEELS Crosscutting Concepts Content Progressions (Revised 8/2026)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The STEELS Crosscutting Concepts Content Progressions earn 4/5 because the official eight-page framework makes the seven CCCs visible across K–2, 3–5, 6–8, and 9–12 and provides increasingly sophisticated expectations. It is especially useful for vertical alignment and for preventing CCCs from becoming disconnected labels. It is not 5/5 because it remains a planning framework that requires teachers to connect the progressions to phenomena, tasks, and assessments.",
+      "usefulnessAudience": "K–12 science teachers, curriculum leaders, instructional coaches, and district teams implementing Pennsylvania STEELS",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "steels-content-progressions-sep",
+      "title": "STEELS Science and Engineering Practices Content Progressions (Revised 8/2026)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The STEELS Science and Engineering Practices Content Progressions earn 4/5 because the official 28-page framework describes the eight SEPs and shows how expectations develop from K–2 through 9–12. It supports vertical planning and helps teams distinguish doing science and engineering from merely recalling facts. It is not 5/5 because it is a reference framework, not a ready-to-teach sequence, and meaningful use requires alignment with phenomena, disciplinary content, materials, and assessment.",
+      "usefulnessAudience": "K–12 science and engineering teachers, curriculum leaders, instructional coaches, and district implementation teams",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "steels-curriculum-frameworks",
+      "title": "STEELS Curriculum Frameworks",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The Curriculum Frameworks deserve 4/5 when judged for curriculum planning, not as classroom lessons. The official STEELS Hub exposes grade-level and discipline-specific science frameworks, Technology & Engineering and Environmental Literacy frameworks, long-term transfer goals, vocabulary, crosscutting-concept and science/engineering-practice progressions, and Foundation Boxes with Pennsylvania context. The SAS definitions make the planning logic concrete: key understandings, driving questions, practices, core ideas, and crosscutting concepts. It earns 4/5 because it is a substantial, locally authoritative planning spine; it is not a turnkey curriculum, unit sequence, or assessment package, and the volume of documents requires skilled interpretation and collaborative planning.",
+      "usefulnessAudience": "Pennsylvania curriculum directors, science and technology/engineering coordinators, teacher teams, instructional coaches, and school leaders mapping K–12 STEELS curricula",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "steels-foundation-boxes",
+      "title": "STEELS Foundation Boxes & Webinar",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The Foundation Boxes unpack a standard’s practices, core ideas, crosscutting concepts, and context so teachers can see what a three-dimensional expectation is asking for.",
+      "usefulnessAudience": "Teachers and coaches who are new to a STEELS standard",
+      "usefulnessReviewedAt": "2026-12-21"
+    },
+    {
+      "library": "STEELS",
+      "id": "steels-implementation-descriptors-guidance",
+      "title": "Guidance Document: Pennsylvania STEELS Classroom Implementation Descriptors",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The STEELS Classroom Implementation Descriptors Guidance earns 4/5 because it translates the standards into concrete descriptions of teacher and student behaviors across phenomena or problems, multidimensional learning, reaching all students, student-centered culture, and multidimensional assessment. Its Innovation Configuration Map and classroom snapshots give teams a practical shared language for reflection. It is not 5/5 because it is guidance for diagnosis and professional learning, not a lesson sequence, formal evaluation instrument, or proof of classroom effectiveness.",
+      "usefulnessAudience": "K–12 teachers, instructional coaches, school leaders, district implementation teams, and professional-learning facilitators",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "steels-safety-guide",
+      "title": "STEELS Safety Guide",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The guide earns 4/5 as a practical hands-on STEELS reference because it addresses classroom, lab, field, training, inspection, supervision, and accessibility. It is not a standalone legal/compliance program or lesson sequence.",
+      "usefulnessAudience": "Science/technology teachers, teacher educators, administrators, and supervisors",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "steels-vocabulary-appendix",
+      "title": "K–12 Science Curriculum Framework Vocabulary Appendix (Revised 10/2026)",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "The STEELS Vocabulary Appendix earns 4/5 because it provides a current, official K–12 reference organized by grade level, course, disciplinary area, Crosscutting Concepts, and Science and Engineering Practices. It gives curriculum teams a practical way to coordinate academic language and vertical progression. It is not 5/5 because it is a planning appendix rather than a set of lessons, and its value depends on embedding terms in meaningful science experiences.",
+      "usefulnessAudience": "K–12 science, technology, engineering, and environmental-literacy teachers; curriculum leaders; coaches; and assessment or language-planning teams",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "stem-teaching-tools",
+      "title": "STEM Teaching Tools",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "STEM Teaching Tools earns 4/5 as a professional-learning and instructional decision resource because the inspected site organizes concise tools around specific STEM teaching issues and connects them to research and practice, with short courses and practice briefs that can be used in coaching or team planning. It is useful when an educator needs a focused lens on equity, inquiry, assessment, or implementation. It is not 5/5 because the materials are briefs and facilitation supports, not a sequenced curriculum or turnkey classroom resource; value depends on selecting the right issue and translating the guidance into local practice.",
+      "usefulnessAudience": "K–12 STEM teachers, teacher educators, instructional coaches, and leaders working on equity, inquiry, assessment, and implementation",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "stroud-education-curricula",
+      "title": "Stroud Water Research Center Curricula (WATERS, Shared Waters & more)",
+      "usefulnessRating": 5,
+      "usefulnessRationale": "Stroud Water Research Center’s curricula earn 5/5 for the intended watershed-education purpose because the inspected collection combines free standards-aligned, classroom-tested or purpose-built units with local field investigation, digital watershed modeling, UDL/accessibility, and student action. Shared Waters provides a 10-lesson grades 3–6 unit; WATERS provides a 10-lesson place-based middle-school unit with schoolyard assessment, stream study, Model My Watershed modeling, and action planning. The score is contextual: teachers still need local access, field materials, time, and account setup, and the publisher’s classroom-tested claim is not an independent comparative outcome study.",
+      "usefulnessAudience": "Grades 3–12 teachers, watershed educators, environmental clubs, and schools seeking place-based freshwater investigations",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "stroud-wikiwatershed",
+      "title": "WikiWatershed / Model My Watershed",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Model My Watershed and related tools let students analyze real geospatial, runoff, monitoring, and stream-health data in investigations with a clear environmental context.",
+      "usefulnessAudience": "Middle- and high-school teachers planning data-rich watershed investigations",
+      "usefulnessReviewedAt": "2026-12-21"
+    },
+    {
+      "library": "STEELS",
+      "id": "teachengineering",
+      "title": "TeachEngineering",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Its searchable library supports a practical path from grade, topic, or standard to activities with materials, procedures, and engineering-design context.",
+      "usefulnessAudience": "K–12 teachers looking for adaptable engineering activities",
+      "usefulnessReviewedAt": "2026-12-21"
+    },
+    {
+      "library": "STEELS",
+      "id": "usgs-water-science-school",
+      "title": "USGS Water Science School",
+      "usefulnessRating": 3,
+      "usefulnessRationale": "Useful for K–12 teachers and students seeking water-science background, data, diagrams, interactive activities, and lesson materials because A teacher can pair a USGS lesson/worksheet with a local stream or watershed question, use the Water World grades 4–6 project lesson, and draw on public-domain diagrams/data to support student explanations and research. It is rated 3/5 because the inspected Water World lesson and public-domain reference material provide useful entry points, but the broader Water Science School is not a coherent sequence. Teachers must select, sequence, and localize materials rather than adopt a ready curriculum.",
+      "usefulnessAudience": "K–12 teachers and students seeking water-science background, data, diagrams, interactive activities, and lesson materials",
+      "usefulnessReviewedAt": "2026-12-22"
+    },
+    {
+      "library": "STEELS",
+      "id": "wonder-of-science",
+      "title": "The Wonder of Science",
+      "usefulnessRating": 4,
+      "usefulnessRationale": "Its standard-organized phenomena, inquiry resources, and CER tools give teachers a fast way to connect an observable event to student reasoning.",
+      "usefulnessAudience": "K–12 teachers planning phenomena and sensemaking",
+      "usefulnessReviewedAt": "2026-12-21"
+    }
+  ]
+}

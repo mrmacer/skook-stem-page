@@ -1,12 +1,12 @@
 # STATS — STEM@Skook29 EdTech & AI Resource Library
 
-Generated 2026-12-21 by build_dataset.py. Do not hand-edit.
+Generated 2026-12-31 by build_dataset.py. Do not hand-edit.
 
-**Total records: 82**  |  **Collections: 17**  |  **Excluded (documented): 9**
+**Total records: 83**  |  **Collections: 17**  |  **Excluded (documented): 9**
 
 ## Records by class
 
-- framework-guidance: 14
+- framework-guidance: 15
 - teacher-tool: 13
 - curriculum: 6
 - digcit-media: 6
@@ -25,16 +25,16 @@ Generated 2026-12-21 by build_dataset.py. Do not hand-edit.
 
 ## Records by category (multi-tag)
 
-- AI Literacy Foundations: 25
+- AI Literacy Foundations: 26
 - District Policy and Governance: 21
-- Classroom Integration: 18
+- Classroom Integration: 19
 - Privacy and Student Data: 15
 - Teacher Planning and Productivity: 15
 - Pennsylvania-Specific Resources: 13
 - Research and Evidence: 13
+- Administrator Resources: 12
 - Digital Citizenship: 12
 - Technology Director Resources: 12
-- Administrator Resources: 11
 - Professional Learning: 11
 - Understanding How AI Works: 11
 - Computational Thinking: 10
@@ -53,17 +53,17 @@ Generated 2026-12-21 by build_dataset.py. Do not hand-edit.
 
 ## Records by audience (multi-tag)
 
-- Classroom Teacher: 52
-- District Administrator: 39
+- Classroom Teacher: 53
+- District Administrator: 40
 - Technology Director: 29
-- Instructional Coach: 26
+- Instructional Coach: 27
+- Curriculum Director: 23
 - High School Teacher: 23
-- Curriculum Director: 22
 - Middle School Teacher: 21
 - School Board: 14
 - Data Privacy Officer: 12
 - Student: 11
-- Building Administrator: 9
+- Building Administrator: 10
 - Elementary Teacher: 8
 - Family / Caregiver: 8
 - Special Education Teacher: 8
@@ -71,30 +71,30 @@ Generated 2026-12-21 by build_dataset.py. Do not hand-edit.
 
 ## Records by grade band (multi-tag)
 
-- Educator / Adult: 52
+- Educator / Adult: 53
 - District / System Level: 34
 - 9-12: 23
 - 6-8: 21
-- K-12 Adaptable: 13
+- K-12 Adaptable: 14
 - 3-5: 10
 - K-2: 5
 
 ## Records by access
 
-- free: 62
+- free: 63
 - freemium: 11
 - planned: 5
 - registration: 4
 
 ## Records by confidence
 
-- high: 53
+- high: 54
 - medium: 29
 
 ## Records by verification method
 
 - catalog-review: 63
-- live-check: 19
+- live-check: 20
 
 ## Key slices
 

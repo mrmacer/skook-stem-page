@@ -173,7 +173,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
 
-    window.matchMedia('(min-width: 769px)').addEventListener('change', event => {
+    window.matchMedia('(min-width: 980px)').addEventListener('change', event => {
       if (event.matches) setMobileNavState(false);
     });
   }

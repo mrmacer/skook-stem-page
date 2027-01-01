@@ -620,7 +620,15 @@ section {
   background: var(--purple-100);
 }
 
-@media (min-width: 769px) {
+/* Navigation breakpoint. The desktop links, logos and padding need 962px of
+   layout width; 980px also leaves room for a classic scrollbar, which media
+   queries count but the layout cannot use. Keep in step with js/main.js. */
+@media (max-width: 979.98px) {
+  .nav-links { display: none; }
+  .nav-hamburger { display: flex; }
+}
+
+@media (min-width: 980px) {
   .mobile-nav,
   .mobile-nav.open {
     display: none !important;
@@ -1586,8 +1594,6 @@ section {
     --section-pad-sm: 48px;
   }
 
-  .nav-links { display: none; }
-  .nav-hamburger { display: flex; }
   .site-logo { height: 40px; }
   .footer-logo { max-height: 44px; height: auto; max-width: 140px; }
 

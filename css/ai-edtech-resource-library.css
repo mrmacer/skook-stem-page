@@ -953,6 +953,7 @@
 .ai-library-page .resource-expanded .resource-meta { margin-top: 16px; margin-bottom: 0; }
 .ai-library-page .resource-expanded .resource-actions { margin-top: 18px; padding-top: 0; }
 .ai-library-page .results-pagination { display: flex; justify-content: center; margin-top: 28px; }
+.ai-library-page .results-pagination[hidden] { display: none; }
 
 @media (min-width: 861px) {
   .ai-library-page .filter-panel > summary { display: flex; }

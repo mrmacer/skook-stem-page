@@ -151,6 +151,52 @@
       transform: translateY(-2px);
     }
 
+    /* ---- Featured framework spotlight (EdTech & AI card) ---- */
+    a.framework-spotlight {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+      margin-bottom: 20px;
+      padding: 14px 16px;
+      background: var(--gradient-subtle);
+      border: 1px solid rgba(139,26,46,0.22);
+      border-radius: var(--radius-md);
+      text-decoration: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    a.framework-spotlight:hover {
+      border-color: var(--purple-600);
+      box-shadow: var(--shadow-md);
+    }
+    a.framework-spotlight:focus-visible {
+      outline: 3px solid var(--purple-500);
+      outline-offset: 3px;
+    }
+    .framework-spotlight .card-tag {
+      margin-bottom: 2px;
+      color: var(--white);
+      background: var(--purple-600);
+      font-size: 0.65rem;
+    }
+    .framework-spotlight-title {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--gray-900);
+    }
+    .framework-spotlight-text {
+      font-size: 0.875rem;
+      line-height: 1.55;
+      color: var(--gray-700);
+    }
+    .framework-spotlight-action {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--purple-600);
+    }
+
   </style>
 </head>
 <body>
@@ -503,6 +549,12 @@
             <span class="card-tag">Innovation</span>
             <h3 class="card-title">EdTech & AI</h3>
             <p class="card-text">Practical AI literacy, classroom technology integration, and future-ready digital tools for teachers and students across the region.</p>
+            <a class="framework-spotlight" href="ai-edtech-resource-library.html?search=AI-Ready%20Graduate#resource-fw-iste-ai-ready-graduate">
+              <span class="card-tag">Featured AI Framework</span>
+              <span class="framework-spotlight-title">Profile of an AI-Ready Graduate</span>
+              <span class="framework-spotlight-text">Discover six ways students can use AI to think, create, collaborate, and solve problems.</span>
+              <span class="framework-spotlight-action">Explore the Framework <span aria-hidden="true">→</span></span>
+            </a>
             <div style="display:flex; flex-wrap:wrap; gap:10px;">
               <a href="edtech-ai.html" class="btn btn-secondary btn-sm">Learn More →</a>
               <a href="ai-edtech-resource-library.html" class="btn btn-secondary btn-sm">Browse the Resource Library</a>

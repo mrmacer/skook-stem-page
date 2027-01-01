@@ -25,7 +25,7 @@ import subprocess
 import sys
 from collections import Counter
 
-TODAY = "2026-12-21"
+TODAY = "2026-12-31"
 DEFAULT_VERIFIED_DATE = "2026-07-24"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dist")
 BROWSER_OUT = os.path.abspath(os.path.join(OUT, "..", "..", "..", "js", "ai-edtech-library"))
@@ -1448,6 +1448,28 @@ R("fw-used-responsible-edtech-2026", "Responsible Use of Education Technology in
   evidenceSummary="Official U.S. Department of Education press release and guidance reference.",
   curatorNote="The linked page is a release/landing page; follow its full-letter link before citing detailed requirements.",
   relatedResources=["fw-used-ai-toolkit","fw-pde-implementing-ai","res-rel-ai-planning-protocols-2026"]),
+
+R("fw-iste-ai-ready-graduate", "Profile of an AI-Ready Graduate",
+  "ISTE+ASCD",
+  "https://iste.org/ai-ready-graduate",
+  "framework-guidance",
+  "An ISTE+ASCD framework describing six roles of an AI-ready graduate—Learner, Researcher, Synthesizer, Problem Solver, Connector, and Storyteller—and how students can use AI to strengthen thinking, creativity, inquiry, problem-solving, communication, and collaboration.",
+  ["AI Literacy Foundations", "Classroom Integration", "Administrator Resources"],
+  ["Classroom Teacher", "Instructional Coach", "Curriculum Director", "Building Administrator", "District Administrator"],
+  ["Educator / Adult", "K-12 Adaptable"],
+  "Useful resource, not a classroom tool", "high", "live-check",
+  verifiedDate="2026-12-31", featured=True,
+  pricingSummary="Free to view; the official page links a downloadable PDF.",
+  instructionalPurpose=["Help educators move beyond introductory AI tool use toward student-centered AI capabilities and meaningful human-AI collaboration."],
+  classroomUseCase="Use the six roles as a planning and reflection framework when designing AI-supported learning experiences, helping students identify how AI can strengthen rather than replace their own thinking.",
+  districtUseCase="Support discussion of AI readiness, graduation competencies, curriculum integration, professional learning, and workforce preparation.",
+  evidenceSummary="ISTE+ASCD states the profile builds on the ISTE Standards for Students and was developed with support from Britebound. This library has not independently evaluated classroom outcomes.",
+  knownLimitations=["This is a framework, not a ready-to-teach curriculum.",
+    "Districts must determine appropriate grade-level implementation.",
+    "It is not an independent evaluation of AI tools or vendors.",
+    "Student use of specific AI platforms still requires applicable district review."],
+  curatorNote="Separate from the broader ISTE AI resources hub record. Inclusion does not imply that ISTE+ASCD endorses IU29 or STEM@Skook29.",
+  relatedResources=["pd-iste-ai"]),
 
 R("pol-cosn-responsible-technology-2026", "Setting Conditions for Success: Guidelines for Responsible Use of Technology for Schools (2026)",
   "CoSN, ATLIS, ISTE+ASCD, and Digital Citizenship Coalition",

@@ -275,6 +275,7 @@
 .steels-library-page .resource-expanded .metadata-block { margin-top: 16px; }
 .steels-library-page .resource-expanded .resource-actions { margin-top: 18px; }
 .steels-library-page .results-pagination { display: flex; justify-content: center; margin-top: 28px; }
+.steels-library-page .results-pagination[hidden] { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
   .steels-library-page .filter-panel > summary::after,

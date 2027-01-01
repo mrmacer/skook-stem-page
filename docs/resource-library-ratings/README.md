@@ -13,9 +13,9 @@ JavaScript copies; they never load files from this directory.
 
 Current release coverage:
 
-- AI & EdTech: 82 resources, 73 rated, 9 intentionally unrated
+- AI & EdTech: 83 resources, 73 rated, 10 intentionally unrated
 - STEELS: 56 resources, 55 rated, 1 intentionally unrated
-- Combined: 138 resources, 128 rated, 10 intentionally unrated
+- Combined: 139 resources, 128 rated, 11 intentionally unrated
 
 Practical usefulness ratings are contextual editorial assessments. They are
 not classroom-outcome evidence, community votes, district approval, or an

@@ -238,6 +238,15 @@
     },
     {
       "library": "AI & EdTech",
+      "id": "fw-iste-ai-ready-graduate",
+      "title": "Profile of an AI-Ready Graduate",
+      "usefulnessRating": null,
+      "usefulnessRationale": null,
+      "usefulnessAudience": null,
+      "usefulnessReviewedAt": null
+    },
+    {
+      "library": "AI & EdTech",
       "id": "fw-nist-ai-rmf",
       "title": "NIST AI Risk Management Framework",
       "usefulnessRating": 3,

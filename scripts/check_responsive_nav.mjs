@@ -1,8 +1,8 @@
 /*
  * Browser regression check for the shared header: exactly one navigation mode
- * at each width, nothing in the header off screen, and the hamburger menu,
- * audience accordions and desktop dropdowns working by pointer, keyboard and
- * touch on every page.
+ * at each width, nothing in the header off screen, a 44px hamburger target, the
+ * hamburger menu, audience accordions and desktop dropdowns working by pointer,
+ * keyboard and touch on every page, and aria-expanded matching what is shown.
  *
  *   node scripts/check_responsive_nav.mjs
  *
@@ -146,7 +146,9 @@ const LAYOUT = `(() => {
   }).map((element) => element.className || element.tagName);
   const brand = header.querySelector(".nav-brand").getBoundingClientRect();
   const linkBox = links.getBoundingClientRect();
+  const button = header.querySelector(".nav-hamburger").getBoundingClientRect();
   return {
+    target: [button.width, button.height],
     desktop: shown(links),
     hamburger: shown(header.querySelector(".nav-hamburger")),
     mobileMenu: shown(header.querySelector(".mobile-nav")),
@@ -179,6 +181,26 @@ const MENU = `(() => {
     openGroups: [...menu.querySelectorAll(".mobile-nav-panel")].filter((panel) => !panel.hidden).map((panel) => panel.id),
     focus: document.activeElement.getAttribute("aria-controls") || document.activeElement.getAttribute("href") || document.activeElement.tagName,
   };
+})()`;
+
+/* [aria-expanded, actually visible] for each desktop dropdown. */
+const DROPDOWNS = `[...document.querySelectorAll(".nav-dropdown")].map((dropdown) => {
+  const menu = dropdown.querySelector(".nav-dropdown-menu");
+  return [
+    dropdown.querySelector(".nav-dropdown-toggle").getAttribute("aria-expanded") === "true",
+    menu.getClientRects().length > 0 && getComputedStyle(menu).visibility !== "hidden",
+  ];
+})`;
+
+/* The whole 44px square around the hamburger's centre reaches the button. */
+const HAMBURGER_EDGES = `(() => {
+  const button = document.querySelector(".nav-hamburger");
+  const box = button.getBoundingClientRect();
+  const x = box.x + box.width / 2;
+  const y = box.y + box.height / 2;
+  return [[-21, -21], [21, -21], [-21, 21], [21, 21]].map(([dx, dy]) => ({
+    x: x + dx, y: y + dy, hit: button.contains(document.elementFromPoint(x + dx, y + dy)),
+  }));
 })()`;
 
 /* Every visible menu control can be scrolled to and is what a finger would hit. */
@@ -233,6 +255,7 @@ async function main() {
     check(!state.mobileMenu, `${label}: mobile menu shows while closed`);
     check(state.offscreen.length === 0, `${label}: header elements off screen: ${state.offscreen.slice(0, 3).join(", ")}`);
     check(!state.crowded, `${label}: desktop links are squeezed or overlap the logos`);
+    if (!desktop) check(state.target[0] >= 44 && state.target[1] >= 44, `${label}: hamburger target is ${state.target.join("x")}px`);
     return state;
   };
 
@@ -270,6 +293,14 @@ async function main() {
     await browser.click(".nav-hamburger");
     await browser.evaluate(`document.querySelector("main").dispatchEvent(new MouseEvent("click", { bubbles: true }))`);
     check(!(await menu()).open, `${at}: outside click did not close the menu`);
+
+    // The edges of the 44px target work, not only the icon.
+    for (const edge of await browser.evaluate(HAMBURGER_EDGES)) {
+      check(edge.hit, `${at}: a corner of the hamburger target is not clickable`);
+      for (const type of ["mousePressed", "mouseReleased"]) await browser.send("Input.dispatchMouseEvent", { type, button: "left", clickCount: 1, x: edge.x, y: edge.y });
+      await sleep(30);
+    }
+    check(!(await menu()).open, `${at}: four corner clicks should leave the menu closed`);
 
     // Keyboard: Enter and Space, then Escape from an accordion and from the menu.
     await focus(".nav-hamburger");
@@ -366,6 +397,91 @@ async function main() {
     await browser.send("Input.dispatchMouseEvent", { type: "mouseMoved", x: 1, y: 800 });
   };
 
+  const moveTo = async (selector) => {
+    const point = await browser.evaluate(`(() => { const box = document.querySelector(${JSON.stringify(selector)}).getBoundingClientRect(); return { x: box.x + box.width / 2, y: box.y + box.height / 2 }; })()`);
+    await browser.send("Input.dispatchMouseEvent", { type: "mouseMoved", ...point });
+    await sleep(30);
+  };
+  const moveAway = async () => {
+    await browser.send("Input.dispatchMouseEvent", { type: "mouseMoved", x: 1, y: 800 });
+    await sleep(30);
+  };
+  // Dropdown `index` is open or shut as given, every other one is shut, and
+  // each aria-expanded agrees with what is on screen.
+  const expectDropdown = async (label, index, isOpen) => {
+    const states = await browser.evaluate(DROPDOWNS);
+    const right = states.every(([expanded, visible], i) => expanded === visible && visible === (isOpen && i === index));
+    check(right, `${label}: expected ${isOpen ? "open" : "closed"}, [aria-expanded, visible] = ${JSON.stringify(states)}`);
+  };
+
+  const testDropdownPointer = async (page) => {
+    await browser.resize(DESKTOP_FROM, 900);
+    await open(page);
+    const ids = ["nav-students-menu", "nav-teachers-menu", "nav-districts-menu", "nav-community-menu"];
+    for (const [index, id] of ids.entries()) {
+      const at = `${page} ${id}`;
+      const toggle = `[aria-controls="${id}"]`;
+      const blur = () => browser.evaluate(`document.activeElement.blur()`);
+      await blur();
+      await moveAway();
+
+      await moveTo(toggle);
+      await expectDropdown(`${at}, hover`, index, true);
+      await moveAway();
+      await expectDropdown(`${at}, pointer leaves a hover-opened menu`, index, false);
+
+      await moveTo(toggle);
+      await browser.click(toggle);
+      await expectDropdown(`${at}, click on a hover-opened menu`, index, true);
+      await blur(); // Safari does not focus a clicked button.
+      await moveAway();
+      await expectDropdown(`${at}, pointer leaves a clicked menu`, index, true);
+      await browser.click(toggle);
+      await expectDropdown(`${at}, second click`, index, false);
+      await moveAway();
+
+      // Focus left on the button by the mouse must not hold a hover menu open.
+      await moveTo(toggle);
+      await moveAway();
+      await expectDropdown(`${at}, hover after clicking`, index, false);
+
+      await blur();
+      await moveTo(toggle);
+      await browser.press("Escape");
+      await expectDropdown(`${at}, Escape while hovering`, index, false);
+      await browser.click(toggle);
+      await expectDropdown(`${at}, click after Escape`, index, true);
+      await browser.evaluate(`document.querySelector("main").dispatchEvent(new MouseEvent("click", { bubbles: true }))`);
+      await expectDropdown(`${at}, outside click`, index, false);
+      await moveAway();
+
+      await focus(toggle);
+      await moveTo(toggle);
+      await browser.press("Enter");
+      await expectDropdown(`${at}, Enter on a hover-opened menu`, index, false);
+      await browser.press("Space");
+      await expectDropdown(`${at}, Space`, index, true);
+      await moveAway();
+      await expectDropdown(`${at}, pointer leaves a keyboard-opened menu`, index, true);
+      await focus(`#${id} a`);
+      await browser.press("Escape");
+      await expectDropdown(`${at}, Escape from a menu link`, index, false);
+      check(await browser.evaluate(`document.activeElement === document.querySelector('${toggle}')`), `${at}: Escape did not return focus to the toggle`);
+
+      await browser.click(toggle);
+      const other = (index + 1) % ids.length;
+      await moveTo(`[aria-controls="${ids[other]}"]`);
+      await expectDropdown(`${at}, hovering the next dropdown`, other, true);
+    }
+    // Links in a hover-opened menu still navigate.
+    await browser.evaluate(`document.activeElement.blur()`);
+    await moveAway();
+    await moveTo('[aria-controls="nav-teachers-menu"]');
+    await browser.waitForLoad(() => browser.click('#nav-teachers-menu a[href="steels-support.html"]'));
+    check(await browser.evaluate(`location.pathname`) === "/steels-support.html", `${page}: dropdown link did not navigate`);
+    await moveAway();
+  };
+
   try {
     for (const width of WIDTHS) {
       await browser.resize(width);
@@ -384,6 +500,7 @@ async function main() {
     for (const page of PAGES) {
       await testMobile(page, 820);
       await testDesktop(page, DESKTOP_FROM);
+      await testDropdownPointer(page);
     }
     await testMobile("index.html", 320);
     await testMobile("index.html", DESKTOP_FROM - 1);
@@ -419,6 +536,17 @@ async function main() {
       check(same((await menu()).openGroups, ["mobile-community-menu"]), `touch @${width}px: tap did not open the accordion`);
       await browser.tap(".nav-hamburger");
       check(!(await menu()).open, `touch @${width}px: tap did not close the menu`);
+    }
+    // Touch-only tablets in landscape get the desktop bar: tap opens and closes.
+    for (const width of [1024, 1180]) {
+      await browser.resize(width, 820);
+      await open("teachers.html");
+      for (const [index, id] of ["nav-students-menu", "nav-teachers-menu"].entries()) {
+        await browser.tap(`[aria-controls="${id}"]`);
+        await expectDropdown(`touch @${width}px ${id}, first tap`, index, true);
+        await browser.tap(`[aria-controls="${id}"]`);
+        await expectDropdown(`touch @${width}px ${id}, second tap`, index, false);
+      }
     }
     await browser.send("Emulation.setTouchEmulationEnabled", { enabled: false });
 

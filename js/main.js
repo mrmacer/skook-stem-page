@@ -30,10 +30,13 @@ document.addEventListener('DOMContentLoaded', () => {
   const desktopDropdowns = Array.from(document.querySelectorAll('.nav-dropdown'));
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
 
-  const setDesktopDropdownState = (dropdown, open) => {
+  // Hover opens a menu temporarily (is-hover-open); a click or key press opens
+  // it until it is dismissed.
+  const setDesktopDropdownState = (dropdown, open, byHover = false) => {
     const toggle = dropdown.querySelector('.nav-dropdown-toggle');
     if (!toggle) return;
     dropdown.classList.toggle('is-open', open);
+    dropdown.classList.toggle('is-hover-open', open && byHover);
     toggle.setAttribute('aria-expanded', String(open));
   };
 
@@ -46,22 +49,27 @@ document.addEventListener('DOMContentLoaded', () => {
   desktopDropdowns.forEach(dropdown => {
     const toggle = dropdown.querySelector('.nav-dropdown-toggle');
     if (!toggle) return;
+    dropdown.classList.add('is-enhanced');
 
     toggle.addEventListener('click', event => {
       event.stopPropagation();
-      const willOpen = toggle.getAttribute('aria-expanded') !== 'true';
+      const isOpen = toggle.getAttribute('aria-expanded') === 'true';
+      // A mouse or tap click on a menu that hover just opened keeps it open
+      // rather than closing it. Keyboard clicks (detail 0) always toggle.
+      const keepOpen = event.detail > 0 && dropdown.classList.contains('is-hover-open');
       closeDesktopDropdowns(dropdown);
-      setDesktopDropdownState(dropdown, willOpen);
+      setDesktopDropdownState(dropdown, keepOpen || !isOpen);
     });
 
     dropdown.addEventListener('mouseenter', () => {
       if (!finePointer.matches) return;
       closeDesktopDropdowns(dropdown);
-      setDesktopDropdownState(dropdown, true);
+      if (!dropdown.classList.contains('is-open')) setDesktopDropdownState(dropdown, true, true);
     });
 
     dropdown.addEventListener('mouseleave', () => {
-      if (!finePointer.matches || dropdown.contains(document.activeElement)) return;
+      // Keyboard focus inside keeps it open; focus left behind by a mouse does not.
+      if (!dropdown.classList.contains('is-hover-open') || dropdown.querySelector(':focus-visible')) return;
       setDesktopDropdownState(dropdown, false);
     });
 
@@ -173,7 +181,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
 
-    window.matchMedia('(min-width: 769px)').addEventListener('change', event => {
+    window.matchMedia('(min-width: 980px)').addEventListener('change', event => {
       if (event.matches) setMobileNavState(false);
     });
   }

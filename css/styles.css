@@ -372,12 +372,26 @@ section {
 .nav-hamburger {
   display: none;
   flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  /* Keeps the icon where it sat in the narrower button. */
+  margin-right: -2px;
   gap: 5px;
   cursor: pointer;
   padding: 8px;
   border-radius: var(--radius-sm);
   border: none;
   background: none;
+  position: relative;
+}
+
+/* The rounded corners shape the focus ring; the whole square stays clickable. */
+.nav-hamburger::before {
+  content: '';
+  position: absolute;
+  inset: 0;
 }
 
 .nav-hamburger span {
@@ -586,8 +600,10 @@ section {
   display: flex;
 }
 
+/* Hover fallback only until js/main.js takes over. After that .is-open alone
+   controls visibility, so aria-expanded always matches what is on screen. */
 @media (hover: hover) and (pointer: fine) {
-  .nav-dropdown:hover .nav-dropdown-menu {
+  .nav-dropdown:not(.is-enhanced):hover .nav-dropdown-menu {
     display: flex;
   }
 }
@@ -620,7 +636,15 @@ section {
   background: var(--purple-100);
 }
 
-@media (min-width: 769px) {
+/* Navigation breakpoint. The desktop links, logos and padding need 962px of
+   layout width; 980px also leaves room for a classic scrollbar, which media
+   queries count but the layout cannot use. Keep in step with js/main.js. */
+@media (max-width: 979.98px) {
+  .nav-links { display: none; }
+  .nav-hamburger { display: flex; }
+}
+
+@media (min-width: 980px) {
   .mobile-nav,
   .mobile-nav.open {
     display: none !important;
@@ -1268,6 +1292,11 @@ section {
   gap: 16px;
 }
 
+/* Two feature items cannot fit side by side on phones without overflowing. */
+@media (max-width: 520px) {
+  .feature-grid { grid-template-columns: 1fr; }
+}
+
 /* =========================================
    CTA BANNER
    ========================================= */
@@ -1581,8 +1610,6 @@ section {
     --section-pad-sm: 48px;
   }
 
-  .nav-links { display: none; }
-  .nav-hamburger { display: flex; }
   .site-logo { height: 40px; }
   .footer-logo { max-height: 44px; height: auto; max-width: 140px; }
 

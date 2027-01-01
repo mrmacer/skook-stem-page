@@ -1268,6 +1268,11 @@ section {
   gap: 16px;
 }
 
+/* Two feature items cannot fit side by side on phones without overflowing. */
+@media (max-width: 520px) {
+  .feature-grid { grid-template-columns: 1fr; }
+}
+
 /* =========================================
    CTA BANNER
    ========================================= */
